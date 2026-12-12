@@ -1,0 +1,66 @@
+name: Submit a Nano Banana 3 Prompt Case
+description: Share a verified Nano Banana 3 prompt with real visual output and original creator attribution.
+title: "[Case]: "
+labels: ["new-case", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for contributing to **awesome-nano-banana-3-prompts**!
+        Need to test your prompt first? Try **Nano Banana 3** online at [Nereo](https://www.nereo.io/nano-banana-3?utm_source=github&utm_medium=issue_template&utm_campaign=oss_nano_banana_3).
+  - type: input
+    id: title
+    attributes:
+      label: Case Title
+      description: Short descriptive English title (4-10 words).
+      placeholder: "Luxury Glass Perfume Editorial Poster"
+    validations:
+      required: true
+  - type: input
+    id: category
+    attributes:
+      label: Category
+      description: e.g. E-commerce & Product, Poster & Typography, Commercial Photography, Character & Concept Design.
+      placeholder: "E-commerce & Product"
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Complete Prompt
+      description: Paste the full reproducible prompt. Use {{PLACEHOLDER}} for customizable parts.
+    validations:
+      required: true
+  - type: input
+    id: author_handle
+    attributes:
+      label: Original Creator Handle (X / GitHub)
+      placeholder: "@creator_handle"
+    validations:
+      required: true
+  - type: input
+    id: tweet_url
+    attributes:
+      label: Source Post URL
+      description: Link to the original X post or showcase URL.
+      placeholder: "https://x.com/creator/status/..."
+    validations:
+      required: true
+  - type: textarea
+    id: media
+    attributes:
+      label: Sample Image / Preview
+      description: Drag & drop the generated image here or link to the preview image.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Quality Checklist
+      options:
+        - label: Verified to be generated with Nano Banana 3 (not an older model)
+          required: true
+        - label: Prompt is complete, reproducible, and SFW (no NSFW or watermarked spam)
+          required: true
+        - label: Original creator attribution is accurate
+          required: true

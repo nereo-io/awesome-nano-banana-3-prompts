@@ -1,0 +1,43 @@
+NOTICE — Awesome Nano Banana 3 Prompts
+======================================
+
+Curated and maintained by Nereo (https://www.nereo.io).
+
+1. License Scope
+----------------
+The curation structure, taxonomy, documentation, localized READMEs,
+and metadata in this repository are licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0). See LICENSE for the
+full legal text.
+
+2. Third-Party Creator Attribution & Media Rights
+-------------------------------------------------
+Every prompt and visual showcase in this repository is collected from
+public posts shared by independent creators on X (formerly Twitter) and
+other public platforms.
+
+- Each entry explicitly credits the original creator (`@handle`) and
+  links directly to the original public post.
+- A full directory of credited creators is maintained in CREDITS.md.
+- Preview images stored in `assets/cases/` are compressed WebP
+  thumbnails provided solely for educational reference, prompt
+  engineering study, and attribution to the original creators.
+- Copyright and any underlying rights in individual images and original
+  prompt texts remain with their respective creators.
+
+3. Takedown & Attribution Correction Requests
+---------------------------------------------
+If you are an original creator featured in this repository and would
+like your attribution updated, your link modified, or your work removed:
+
+- Open an issue in this repository referencing the case ID, or
+- Contact the maintainers via https://www.nereo.io
+
+Verified removal or attribution update requests are honored promptly.
+
+4. Trademarks & Independence Disclaimer
+---------------------------------------
+"Nano Banana 3" and "Gemini" are trademarks or model names of Google
+LLC. This repository is an independent, community-oriented prompt
+library curated by Nereo and is not officially affiliated with,
+sponsored by, or endorsed by Google LLC.

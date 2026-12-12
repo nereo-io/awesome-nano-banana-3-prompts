@@ -1,0 +1,3367 @@
+{
+  "updated_at": "2026-12-12T13:43:05Z",
+  "tweet_ids": [
+    "2130181131735859646",
+    "2130184563087347898",
+    "2130262843811393997",
+    "2130313532365525173",
+    "2130334067002372222",
+    "2130334358170968540",
+    "2130337478460469424",
+    "2130346171570814993",
+    "2130346683296866778",
+    "2130346748652466320",
+    "2130347755377737913",
+    "2130348451422757125",
+    "2130349228375544302",
+    "2130349328946381234",
+    "2130350292956782975",
+    "2130352597064466925",
+    "2130352934609437093",
+    "2130353009989234771",
+    "2130355228239122825",
+    "2130356523385962886",
+    "2130358628163174476",
+    "2130359211519295490",
+    "2130359915789046167",
+    "2130360895830380781",
+    "2130361532446081089",
+    "2130362794126315938",
+    "2130363655913136316",
+    "2130364028698693911",
+    "2130369157715661141",
+    "2130371677091750151",
+    "2130373266980433953",
+    "2130373826408226819",
+    "2130379048442593657",
+    "2130380324228247739",
+    "2130381504899666001",
+    "2130381902729331107",
+    "2130390632728592874",
+    "2130392121224081425",
+    "2130394231827222575",
+    "2130394632865665423",
+    "2130400129177788587",
+    "2130401456436171011",
+    "2130404448833085563",
+    "2130408540271726957",
+    "2130408983269867594",
+    "2130411009047490569",
+    "2130414427497226318",
+    "2130415359991963655",
+    "2130415468095955172",
+    "2130415519933092216",
+    "2130417041039310905",
+    "2130419164871549109",
+    "2130419433113886833",
+    "2130424124073984498",
+    "2130424959302598856",
+    "2130431738749055058",
+    "2130433715729989868",
+    "2130436880030384323",
+    "2130447292528210099",
+    "2130453600354923006",
+    "2130454584988737640",
+    "2130460308007469369",
+    "2130462511225061814",
+    "2130462895842754830",
+    "2130463689384108142",
+    "2130468549370187948",
+    "2130478100332917141",
+    "2130479142126961037",
+    "2130486265703465150",
+    "2130487678047252565",
+    "2130487737019170938",
+    "2130492933501858000",
+    "2130493103387836729",
+    "2130494154224570380",
+    "2130496792487960952",
+    "2130499401110163941",
+    "2130504047459500429",
+    "2130505203246059977",
+    "2130507587972206899",
+    "2130507611695092069",
+    "2130508869231394948",
+    "2130514411542696435",
+    "2130515288827592842",
+    "2130516889487200373",
+    "2130526893984403503",
+    "2130528977622311152",
+    "2130530483931082888",
+    "2130532836033851774",
+    "2130536708731023682",
+    "2130540337697591797",
+    "2130540372036362417",
+    "2130540884399894868",
+    "2130544286194385396",
+    "2130546112713179347",
+    "2130546971274612864",
+    "2130547888573075822",
+    "2130552236455670152",
+    "2130557285881499841",
+    "2130560247588909539",
+    "2130562405218607276",
+    "2130563240472244288",
+    "2130565604759552226",
+    "2130569388952879281",
+    "2130569867442971100",
+    "2130573178472640517",
+    "2130573417447371148",
+    "2130574174662115745",
+    "2130577690709078390",
+    "2130586268786405560",
+    "2130595970018902369",
+    "2130597176036479375",
+    "2130601495242383741",
+    "2130604040182735337",
+    "2130604596611448976",
+    "2130607533358448991",
+    "2130610035050901701",
+    "2130611053646033376",
+    "2130615980825227460",
+    "2130618479279759549",
+    "2130619657623072783",
+    "2130621055534518283",
+    "2130623292306489801",
+    "2130628220387275124",
+    "2130629678868357519",
+    "2130630291593281683",
+    "2130638571602116904",
+    "2130639669029413253",
+    "2130642381813043593",
+    "2130643084069503233",
+    "2130645595161526736",
+    "2130645999504765098",
+    "2130648663739244660",
+    "2130648949430317336",
+    "2130650597867319487",
+    "2130650736467775721",
+    "2130650908677529849",
+    "2130656207828623719",
+    "2130656248475627739",
+    "2130656374011138060",
+    "2130661040425955351",
+    "2130663015251067052",
+    "2130665073681322183",
+    "2130665805176037528",
+    "2130670708003111051",
+    "2130670762952630538",
+    "2130674767967477776",
+    "2130675406177026164",
+    "2130676690930262091",
+    "2130679541551214604",
+    "2130680105458442440",
+    "2130686860368150661",
+    "2130688817254355291",
+    "2130691872880316562",
+    "2130693247307850024",
+    "2130693967356563956",
+    "2130702303342813614",
+    "2130704471000834083",
+    "2130706539279200423",
+    "2130708673668538776",
+    "2130709430236819612",
+    "2130709570469413176",
+    "2130711561324945765",
+    "2130711614831624510",
+    "2130714622210589025",
+    "2130715402737168438",
+    "2130715884339798319",
+    "2130726301963080111",
+    "2130726818907148755",
+    "2130732954255245644",
+    "2130735698944868620",
+    "2130738282782969989",
+    "2130739805227257983",
+    "2130742061485711704",
+    "2130743934439789037",
+    "2130743938755842410",
+    "2130750261769773226",
+    "2130754837079875588",
+    "2130764420649242816",
+    "2130765755528659166",
+    "2130767469191262368",
+    "2130773019799019550",
+    "2130779951263531138",
+    "2130780779412422873",
+    "2130784951721214413",
+    "2130797590870647183",
+    "2130802364919451969",
+    "2130802788535845104",
+    "2130805762167644368",
+    "2130806023518605485",
+    "2130814752318443968",
+    "2130820991182069784",
+    "2130836354535678168",
+    "2130839500750459072",
+    "2130870901730324527",
+    "2130871291351880010",
+    "2130871771062849774",
+    "2130878584906735851",
+    "2130885347974537320",
+    "2130890333160374667",
+    "2130898322408009911",
+    "2130899120600842693",
+    "2130914689484022123",
+    "2130920479884185646",
+    "2130921647888802302",
+    "2130930714959106262",
+    "2130931625492156466",
+    "2130939533277696158",
+    "2130948682598211789",
+    "2130952486173426081",
+    "2130952524450709934",
+    "2130955776978276533",
+    "2130958100924358889",
+    "2130974429807333786",
+    "2130974799258362202",
+    "2130974831050891358",
+    "2130974894313898388",
+    "2130975816670687258",
+    "2130983385736823225",
+    "2130983628637409326",
+    "2130988353315369211",
+    "2130992122794750196",
+    "2131010003129798787",
+    "2131015656334307779",
+    "2131020609782235646",
+    "2131021615638954344",
+    "2131039072353165659",
+    "2131049777466843541",
+    "2131051563544137886",
+    "2131055835656995208",
+    "2131060849360171275",
+    "2131063910937870479",
+    "2131065907455594899",
+    "2131068881422667867",
+    "2131073301275627712",
+    "2131077614882418966",
+    "2131079490788794383",
+    "2131085963816251727",
+    "2131086552386490478",
+    "2131087666003452140",
+    "2131088674636837327",
+    "2131089028770648271",
+    "2131089410519351641",
+    "2131090026805219643",
+    "2131090991625146406",
+    "2131091489749098815",
+    "2131092018827067499",
+    "2131092238549889357",
+    "2131093554927919604",
+    "2131094385261785102",
+    "2131100347531981116",
+    "2131103404835451378",
+    "2131104341637677396",
+    "2131106650081669542",
+    "2131108595215503571",
+    "2131110977617957035",
+    "2131115232672235799",
+    "2131121133529465177",
+    "2131124034054103340",
+    "2131126553040109693",
+    "2131126892531216622",
+    "2131131371724959961",
+    "2131140398840234369",
+    "2131143185564905690",
+    "2131156413300814327",
+    "2131156494397870112",
+    "2131157570375287061",
+    "2131158061243105457",
+    "2131161544595828844",
+    "2131163638689902798",
+    "2131170681215991845",
+    "2131171247836836025",
+    "2131176134167691461",
+    "2131187482423107717",
+    "2131189401749459095",
+    "2131192885295100232",
+    "2131199035155304532",
+    "2131207325381783958",
+    "2131210583156690983",
+    "2131211114822152592",
+    "2131215342710194259",
+    "2131224394257305760",
+    "2131227947449319591",
+    "2131230493089694150",
+    "2131230730705588254",
+    "2131231033005854761",
+    "2131231310874091598",
+    "2131232442564665522",
+    "2131233770514829418",
+    "2131242966635425976",
+    "2131248386225348948",
+    "2131251700518486171",
+    "2131254981562929302",
+    "2131257729536884924",
+    "2131257991374786854",
+    "2131259163041026150",
+    "2131260492417249537",
+    "2131260890632835507",
+    "2131262371620323464",
+    "2131265448310112667",
+    "2131275339825635522",
+    "2131280569623613641",
+    "2131281262933651645",
+    "2131287150834676043",
+    "2131290868216983897",
+    "2131291714761683041",
+    "2131298504945422833",
+    "2131304205487075678",
+    "2131304664968917020",
+    "2131307528763961787",
+    "2131313051450122372",
+    "2131319525916512504",
+    "2131319591381176338",
+    "2131320378425508330",
+    "2131321772717006900",
+    "2131322432552407275",
+    "2131329375396049315",
+    "2131330757063033114",
+    "2131343683006190064",
+    "2131348025826300325",
+    "2131348742297280647",
+    "2131349872930705675",
+    "2131356112238842012",
+    "2131358352819257385",
+    "2131362343640830214",
+    "2131368983618109572",
+    "2131381864707342539",
+    "2131382112347640102",
+    "2131386445902315979",
+    "2131387535943495824",
+    "2131395665515151542",
+    "2131398103211331888",
+    "2131400986660934062",
+    "2131401610198941727",
+    "2131404851288723649",
+    "2131405647035990087",
+    "2131413068647469110",
+    "2131418508915257450",
+    "2131420104349102398",
+    "2131424197087780887",
+    "2131426309981282776",
+    "2131430324353777997",
+    "2131431566534660483",
+    "2131434359031001579",
+    "2131437284725530798",
+    "2131443605936226371",
+    "2131448671833407997",
+    "2131450360258793606",
+    "2131450692892262846",
+    "2131456486920663391",
+    "2131456666440777733",
+    "2131459792191258943",
+    "2131461738709283015",
+    "2131479130420166990",
+    "2131483012239851720",
+    "2131491668268306534",
+    "2131492416670585185",
+    "2131493518442951034",
+    "2131498108605616250",
+    "2131500093870092736",
+    "2131502807354155245",
+    "2131508843301765427",
+    "2131509463471509651",
+    "2131513206040678697",
+    "2131516883295719930",
+    "2131520131557896669",
+    "2131536317888549007",
+    "2131537025945993320",
+    "2131538269800456392",
+    "2131553071977353410",
+    "2131553295822963095",
+    "2131553413980627348",
+    "2131556911442973000",
+    "2131557177550950536",
+    "2131566818816922109",
+    "2131568243034738929",
+    "2131577004873142523",
+    "2131579240025911381",
+    "2131583323281773011",
+    "2131583905987969268",
+    "2131595199172551026",
+    "2131597781957787902",
+    "2131603707913781385",
+    "2131605273102127389",
+    "2131607478169124932",
+    "2131613144229314738",
+    "2131629458398322756",
+    "2131640435672277211",
+    "2131644596144984546",
+    "2131644608421732829",
+    "2131645239215669690",
+    "2131649079289540787",
+    "2131651342779457699",
+    "2131656905739186543",
+    "2131659368097550731",
+    "2131660330321547647",
+    "2131660331474710967",
+    "2131662628673978786",
+    "2131664363102621789",
+    "2131665357404512641",
+    "2131667875601809913",
+    "2131672453344551326",
+    "2131672975342764281",
+    "2131680108096475540",
+    "2131690319246950531",
+    "2131690797208641960",
+    "2131694672846430554",
+    "2131701334436880869",
+    "2131714330068693458",
+    "2131718703209410951",
+    "2131723075494588909",
+    "2131723250338275650",
+    "2131726904755646824",
+    "2131728309813731691",
+    "2131734006823846331",
+    "2131736363615567952",
+    "2131738943833960762",
+    "2131741557774844316",
+    "2131742490143400151",
+    "2131743527893942528",
+    "2131745119250285047"
+  ],
+  "records": {
+    "2131158061243105457": {
+      "status": "accepted",
+      "case_id": "nb3-001-luxury-brand-concept-product",
+      "author_handle": "@AmirMushich",
+      "tweet_url": "https://x.com/AmirMushich/status/2131158061243105457",
+      "processed_at": "2026-12-12"
+    },
+    "2130711561324945765": {
+      "status": "accepted",
+      "case_id": "nb3-002-brand-identity-8k-3x3-grid",
+      "author_handle": "@azed_ai",
+      "tweet_url": "https://x.com/azed_ai/status/2130711561324945765",
+      "processed_at": "2026-12-12"
+    },
+    "2131039072353165659": {
+      "status": "rejected",
+      "author_handle": "@_guillecasaus",
+      "tweet_url": "https://x.com/_guillecasaus/status/2131039072353165659",
+      "processed_at": "2026-12-12",
+      "reason": "non_generation_card_or_text_screenshot"
+    },
+    "2131049777466843541": {
+      "status": "accepted",
+      "case_id": "nb3-003-liquid-chrome-logo-retexture",
+      "author_handle": "@egeberkina",
+      "tweet_url": "https://x.com/egeberkina/status/2131049777466843541",
+      "processed_at": "2026-12-12"
+    },
+    "2131387535943495824": {
+      "status": "accepted",
+      "case_id": "nb3-004-luxury-product-3x3-ad-campaign",
+      "author_handle": "@azed_ai",
+      "tweet_url": "https://x.com/azed_ai/status/2131387535943495824",
+      "processed_at": "2026-12-12"
+    },
+    "2130675406177026164": {
+      "status": "accepted",
+      "case_id": "nb3-005-packaging-portfolio-3x3-storyboard",
+      "author_handle": "@firatbilal",
+      "tweet_url": "https://x.com/firatbilal/status/2130675406177026164",
+      "processed_at": "2026-12-12"
+    },
+    "2131595199172551026": {
+      "status": "accepted",
+      "case_id": "nb3-006-winter-eyewear-knitwear-campaign",
+      "author_handle": "@Ziha_ai",
+      "tweet_url": "https://x.com/Ziha_ai/status/2131595199172551026",
+      "processed_at": "2026-12-12"
+    },
+    "2130353009989234771": {
+      "status": "accepted",
+      "case_id": "nb3-007-transparent-cutout-three-studio-shots",
+      "author_handle": "@TeslaFanNewsX",
+      "tweet_url": "https://x.com/TeslaFanNewsX/status/2130353009989234771",
+      "processed_at": "2026-12-12"
+    },
+    "2131424197087780887": {
+      "status": "rejected",
+      "author_handle": "@GilbertMizrahi",
+      "tweet_url": "https://x.com/GilbertMizrahi/status/2131424197087780887",
+      "processed_at": "2026-12-12",
+      "reason": "non_generation_card_or_text_screenshot"
+    },
+    "2131131371724959961": {
+      "status": "accepted",
+      "case_id": "nb3-008-hamlet-act3-fulltext-poster",
+      "author_handle": "@emollick",
+      "tweet_url": "https://x.com/emollick/status/2131131371724959961",
+      "processed_at": "2026-12-12"
+    },
+    "2130750261769773226": {
+      "status": "accepted",
+      "case_id": "nb3-009-mini-cooper-small-loud-poster",
+      "author_handle": "@Just_sharon7",
+      "tweet_url": "https://x.com/Just_sharon7/status/2130750261769773226",
+      "processed_at": "2026-12-12"
+    },
+    "2131257991374786854": {
+      "status": "accepted",
+      "case_id": "nb3-010-retro-polaroid-diptych-poster",
+      "author_handle": "@Just_sharon7",
+      "tweet_url": "https://x.com/Just_sharon7/status/2131257991374786854",
+      "processed_at": "2026-12-12"
+    },
+    "2131260492417249537": {
+      "status": "accepted",
+      "case_id": "nb3-011-midcentury-retro-travel-poster",
+      "author_handle": "@Naiknelofar788",
+      "tweet_url": "https://x.com/Naiknelofar788/status/2131260492417249537",
+      "processed_at": "2026-12-12"
+    },
+    "2131413068647469110": {
+      "status": "accepted",
+      "case_id": "nb3-012-papercut-diorama-luxury-travel-poster",
+      "author_handle": "@Goodmanprotocol",
+      "tweet_url": "https://x.com/Goodmanprotocol/status/2131413068647469110",
+      "processed_at": "2026-12-12"
+    },
+    "2130544286194385396": {
+      "status": "accepted",
+      "case_id": "nb3-013-bilingual-swiss-cobalt-scifi-poster",
+      "author_handle": "@lemomo_ai",
+      "tweet_url": "https://x.com/lemomo_ai/status/2130544286194385396",
+      "processed_at": "2026-12-12"
+    },
+    "2130931625492156466": {
+      "status": "accepted",
+      "case_id": "nb3-014-japanese-magazine-depth-masked-city-poster",
+      "author_handle": "@Goodmanprotocol",
+      "tweet_url": "https://x.com/Goodmanprotocol/status/2130931625492156466",
+      "processed_at": "2026-12-12"
+    },
+    "2131085963816251727": {
+      "status": "accepted",
+      "case_id": "nb3-015-optical-illusion-hidden-architecture-word",
+      "author_handle": "@nateherk",
+      "tweet_url": "https://x.com/nateherk/status/2131085963816251727",
+      "processed_at": "2026-12-12"
+    },
+    "2130836354535678168": {
+      "status": "accepted",
+      "case_id": "nb3-016-bauhaus-constructivist-code-review-poster",
+      "author_handle": "@fmontes",
+      "tweet_url": "https://x.com/fmontes/status/2130836354535678168",
+      "processed_at": "2026-12-12"
+    },
+    "2130514411542696435": {
+      "status": "accepted",
+      "case_id": "nb3-017-lowkey-luxury-burgundy-sunglasses-portrait",
+      "author_handle": "@rovvmut_",
+      "tweet_url": "https://x.com/rovvmut_/status/2130514411542696435",
+      "processed_at": "2026-12-12"
+    },
+    "2131224394257305760": {
+      "status": "accepted",
+      "case_id": "nb3-018-selective-color-monochrome-eyewear-editorial",
+      "author_handle": "@rovvmut_",
+      "tweet_url": "https://x.com/rovvmut_/status/2131224394257305760",
+      "processed_at": "2026-12-12"
+    },
+    "2131362343640830214": {
+      "status": "accepted",
+      "case_id": "nb3-019-monochrome-sports-editorial-typography",
+      "author_handle": "@RizwanAly07",
+      "tweet_url": "https://x.com/RizwanAly07/status/2131362343640830214",
+      "processed_at": "2026-12-12"
+    },
+    "2130676690930262091": {
+      "status": "accepted",
+      "case_id": "nb3-020-vogue-sports-oversized-tennis-racket",
+      "author_handle": "@AIwithkhan",
+      "tweet_url": "https://x.com/AIwithkhan/status/2130676690930262091",
+      "processed_at": "2026-12-12"
+    },
+    "2131287150834676043": {
+      "status": "accepted",
+      "case_id": "nb3-021-chocolate-leather-menswear-mocha-studio",
+      "author_handle": "@AaqibVx",
+      "tweet_url": "https://x.com/AaqibVx/status/2131287150834676043",
+      "processed_at": "2026-12-12"
+    },
+    "2131605273102127389": {
+      "status": "accepted",
+      "case_id": "nb3-022-1990s-european-street-fashion-vintage-bmw",
+      "author_handle": "@saniaspeaks_",
+      "tweet_url": "https://x.com/saniaspeaks_/status/2131605273102127389",
+      "processed_at": "2026-12-12"
+    },
+    "2131656905739186543": {
+      "status": "accepted",
+      "case_id": "nb3-023-impasto-acrylic-paint-splash-portrait",
+      "author_handle": "@Goodmanprotocol",
+      "tweet_url": "https://x.com/Goodmanprotocol/status/2131656905739186543",
+      "processed_at": "2026-12-12"
+    },
+    "2130639669029413253": {
+      "status": "accepted",
+      "case_id": "nb3-024-rainstorm-fantasy-warrior-black-umbrella",
+      "author_handle": "@Goodmanprotocol",
+      "tweet_url": "https://x.com/Goodmanprotocol/status/2130639669029413253",
+      "processed_at": "2026-12-12"
+    },
+    "2130742061485711704": {
+      "status": "accepted",
+      "case_id": "nb3-025-transparent-pixel-cardinal-sprite-spectrogram",
+      "author_handle": "@fofrAI",
+      "tweet_url": "https://x.com/fofrAI/status/2130742061485711704",
+      "processed_at": "2026-12-12"
+    },
+    "2130688817254355291": {
+      "status": "accepted",
+      "case_id": "nb3-026-sleeping-stone-tortoise-overhead-rpg-map",
+      "author_handle": "@javilopen",
+      "tweet_url": "https://x.com/javilopen/status/2130688817254355291",
+      "processed_at": "2026-12-12"
+    },
+    "2130805762167644368": {
+      "status": "accepted",
+      "case_id": "nb3-027-point-and-click-adventure-pixel-background",
+      "author_handle": "@javilopen",
+      "tweet_url": "https://x.com/javilopen/status/2130805762167644368",
+      "processed_at": "2026-12-12"
+    },
+    "2131321772717006900": {
+      "status": "accepted",
+      "case_id": "nb3-028-vintage-cel-animation-moth-tailor",
+      "author_handle": "@Diplomeme",
+      "tweet_url": "https://x.com/Diplomeme/status/2131321772717006900",
+      "processed_at": "2026-12-12"
+    },
+    "2130184563087347898": {
+      "status": "accepted",
+      "case_id": "nb3-029-vintage-cmyk-screenprint-lighthouse",
+      "author_handle": "@hakmgpt",
+      "tweet_url": "https://x.com/hakmgpt/status/2130184563087347898",
+      "processed_at": "2026-12-12"
+    },
+    "2130381902729331107": {
+      "status": "accepted",
+      "case_id": "nb3-030-collectors-guide-character-breakdown-poster",
+      "author_handle": "@craftian_keskin",
+      "tweet_url": "https://x.com/craftian_keskin/status/2130381902729331107",
+      "processed_at": "2026-12-12"
+    },
+    "2131230493089694150": {
+      "status": "accepted",
+      "case_id": "nb3-031-boutique-3d-collectible-manga-sculptures",
+      "author_handle": "@Gdgtify",
+      "tweet_url": "https://x.com/Gdgtify/status/2131230493089694150",
+      "processed_at": "2026-12-12"
+    },
+    "2131187482423107717": {
+      "status": "accepted",
+      "case_id": "nb3-032-2d-concept-painting-to-3d-animal-totem",
+      "author_handle": "@NateGio",
+      "tweet_url": "https://x.com/NateGio/status/2131187482423107717",
+      "processed_at": "2026-12-12"
+    },
+    "2130494154224570380": {
+      "status": "accepted",
+      "case_id": "nb3-033-calculus-derivative-math-infographic",
+      "author_handle": "@hqmank",
+      "tweet_url": "https://x.com/hqmank/status/2130494154224570380",
+      "processed_at": "2026-12-12"
+    },
+    "2130709570469413176": {
+      "status": "rejected",
+      "author_handle": "@godofprompt",
+      "tweet_url": "https://x.com/godofprompt/status/2130709570469413176",
+      "processed_at": "2026-12-12",
+      "reason": "non_generation_card_or_text_screenshot"
+    },
+    "2131405647035990087": {
+      "status": "accepted",
+      "case_id": "nb3-034-ar-culinary-spatial-ui-flavor-radar",
+      "author_handle": "@Gdgtify",
+      "tweet_url": "https://x.com/Gdgtify/status/2131405647035990087",
+      "processed_at": "2026-12-12"
+    },
+    "2131140398840234369": {
+      "status": "accepted",
+      "case_id": "nb3-035-radial-editorial-atlas-infographic",
+      "author_handle": "@Gdgtify",
+      "tweet_url": "https://x.com/Gdgtify/status/2131140398840234369",
+      "processed_at": "2026-12-12"
+    },
+    "2131665357404512641": {
+      "status": "accepted",
+      "case_id": "nb3-036-medical-neuroscience-nociceptive-diagram",
+      "author_handle": "@yourdoc99",
+      "tweet_url": "https://x.com/yourdoc99/status/2131665357404512641",
+      "processed_at": "2026-12-12"
+    },
+    "2130638571602116904": {
+      "status": "accepted",
+      "case_id": "nb3-037-ugc-character-6view-turnaround-json",
+      "author_handle": "@DeRonin_",
+      "tweet_url": "https://x.com/DeRonin_/status/2130638571602116904",
+      "processed_at": "2026-12-12"
+    },
+    "2130532836033851774": {
+      "status": "accepted",
+      "case_id": "nb3-038-five-frame-sunset-storyboard-series",
+      "author_handle": "@harboriis",
+      "tweet_url": "https://x.com/harboriis/status/2130532836033851774",
+      "processed_at": "2026-12-12"
+    },
+    "2131420104349102398": {
+      "status": "accepted",
+      "case_id": "nb3-039-everyday-adventures-4x4-doodle-collage",
+      "author_handle": "@MrDasCreates",
+      "tweet_url": "https://x.com/MrDasCreates/status/2131420104349102398",
+      "processed_at": "2026-12-12"
+    },
+    "2131437284725530798": {
+      "status": "accepted",
+      "case_id": "nb3-040-behind-the-scenes-photoshoot-reconstruction",
+      "author_handle": "@icreatelife",
+      "tweet_url": "https://x.com/icreatelife/status/2131437284725530798",
+      "processed_at": "2026-12-12"
+    },
+    "2131395665515151542": {
+      "status": "accepted",
+      "case_id": "nb3-041-six-view-reference-sheet-pose-transfer",
+      "author_handle": "@brestho",
+      "tweet_url": "https://x.com/brestho/status/2131395665515151542",
+      "processed_at": "2026-12-12"
+    },
+    "2130610035050901701": {
+      "status": "accepted",
+      "case_id": "nb3-042-8k-crystal-clear-glass-object-museum",
+      "author_handle": "@egeberkina",
+      "tweet_url": "https://x.com/egeberkina/status/2130610035050901701",
+      "processed_at": "2026-12-12"
+    },
+    "2130528977622311152": {
+      "status": "accepted",
+      "case_id": "nb3-043-macro-vintage-camera-lens-landmark",
+      "author_handle": "@Naiknelofar788",
+      "tweet_url": "https://x.com/Naiknelofar788/status/2130528977622311152",
+      "processed_at": "2026-12-12"
+    },
+    "2130526893984403503": {
+      "status": "accepted",
+      "case_id": "nb3-044-8k-miniature-self-tailoring-workbench",
+      "author_handle": "@aniyaintel",
+      "tweet_url": "https://x.com/aniyaintel/status/2130526893984403503",
+      "processed_at": "2026-12-12"
+    },
+    "2130975816670687258": {
+      "status": "accepted",
+      "case_id": "nb3-045-unretouched-elderly-documentary-portrait",
+      "author_handle": "@ShamsAmin56",
+      "tweet_url": "https://x.com/ShamsAmin56/status/2130975816670687258",
+      "processed_at": "2026-12-12"
+    },
+    "2131662628673978786": {
+      "status": "accepted",
+      "case_id": "nb3-046-golden-dew-extreme-macro-skincare-8k",
+      "author_handle": "@Ozayrr_irl",
+      "tweet_url": "https://x.com/Ozayrr_irl/status/2131662628673978786",
+      "processed_at": "2026-12-12"
+    },
+    "2130334358170968540": {
+      "status": "accepted",
+      "case_id": "nb3-047-watchmaker-workshop-optical-refraction-test",
+      "author_handle": "@Inmerson",
+      "tweet_url": "https://x.com/Inmerson/status/2130334358170968540",
+      "processed_at": "2026-12-12"
+    },
+    "2130352597064466925": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@maxxmalist",
+      "tweet_url": "https://x.com/maxxmalist/status/2130352597064466925",
+      "processed_at": "2026-12-12"
+    },
+    "2130546112713179347": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@misakagogogo",
+      "tweet_url": "https://x.com/misakagogogo/status/2130546112713179347",
+      "processed_at": "2026-12-12"
+    },
+    "2130704471000834083": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@GoogleAIStudio",
+      "tweet_url": "https://x.com/GoogleAIStudio/status/2130704471000834083",
+      "processed_at": "2026-12-12"
+    },
+    "2130334067002372222": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Angaisb_",
+      "tweet_url": "https://x.com/Angaisb_/status/2130334067002372222",
+      "processed_at": "2026-12-12"
+    },
+    "2130392121224081425": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@AmirMushich",
+      "tweet_url": "https://x.com/AmirMushich/status/2130392121224081425",
+      "processed_at": "2026-12-12"
+    },
+    "2130515288827592842": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@iamai_omni",
+      "tweet_url": "https://x.com/iamai_omni/status/2130515288827592842",
+      "processed_at": "2026-12-12"
+    },
+    "2130346748652466320": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@lyraxana",
+      "tweet_url": "https://x.com/lyraxana/status/2130346748652466320",
+      "processed_at": "2026-12-12"
+    },
+    "2130431738749055058": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@arena",
+      "tweet_url": "https://x.com/arena/status/2130431738749055058",
+      "processed_at": "2026-12-12"
+    },
+    "2130738282782969989": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@linlin454136",
+      "tweet_url": "https://x.com/linlin454136/status/2130738282782969989",
+      "processed_at": "2026-12-12"
+    },
+    "2130381504899666001": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@ZondarkAI",
+      "tweet_url": "https://x.com/ZondarkAI/status/2130381504899666001",
+      "processed_at": "2026-12-12"
+    },
+    "2130358628163174476": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@fofrAI",
+      "tweet_url": "https://x.com/fofrAI/status/2130358628163174476",
+      "processed_at": "2026-12-12"
+    },
+    "2130560247588909539": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@capcutapp",
+      "tweet_url": "https://x.com/capcutapp/status/2130560247588909539",
+      "processed_at": "2026-12-12"
+    },
+    "2130702303342813614": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@acream_1",
+      "tweet_url": "https://x.com/acream_1/status/2130702303342813614",
+      "processed_at": "2026-12-12"
+    },
+    "2131126553040109693": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@AIByLeo",
+      "tweet_url": "https://x.com/AIByLeo/status/2131126553040109693",
+      "processed_at": "2026-12-12"
+    },
+    "2130463689384108142": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@shion_takk",
+      "tweet_url": "https://x.com/shion_takk/status/2130463689384108142",
+      "processed_at": "2026-12-12"
+    },
+    "2130349228375544302": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Conor_D_Dart",
+      "tweet_url": "https://x.com/Conor_D_Dart/status/2130349228375544302",
+      "processed_at": "2026-12-12"
+    },
+    "2131121133529465177": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@googlecloud",
+      "tweet_url": "https://x.com/googlecloud/status/2131121133529465177",
+      "processed_at": "2026-12-12"
+    },
+    "2130656248475627739": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@patloeber",
+      "tweet_url": "https://x.com/patloeber/status/2130656248475627739",
+      "processed_at": "2026-12-12"
+    },
+    "2130181131735859646": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@pankajkumar_dev",
+      "tweet_url": "https://x.com/pankajkumar_dev/status/2130181131735859646",
+      "processed_at": "2026-12-12"
+    },
+    "2131613144229314738": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@KentonVarda",
+      "tweet_url": "https://x.com/KentonVarda/status/2131613144229314738",
+      "processed_at": "2026-12-12"
+    },
+    "2130983385736823225": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@KeWai386772",
+      "tweet_url": "https://x.com/KeWai386772/status/2130983385736823225",
+      "processed_at": "2026-12-12"
+    },
+    "2130663015251067052": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@EXM7777",
+      "tweet_url": "https://x.com/EXM7777/status/2130663015251067052",
+      "processed_at": "2026-12-12"
+    },
+    "2130400129177788587": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@gingerpreneur1",
+      "tweet_url": "https://x.com/gingerpreneur1/status/2130400129177788587",
+      "processed_at": "2026-12-12"
+    },
+    "2130355228239122825": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@fofrAI",
+      "tweet_url": "https://x.com/fofrAI/status/2130355228239122825",
+      "processed_at": "2026-12-12"
+    },
+    "2130974831050891358": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@javilopen",
+      "tweet_url": "https://x.com/javilopen/status/2130974831050891358",
+      "processed_at": "2026-12-12"
+    },
+    "2131356112238842012": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@xiangxiang103",
+      "tweet_url": "https://x.com/xiangxiang103/status/2131356112238842012",
+      "processed_at": "2026-12-12"
+    },
+    "2130346171570814993": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@LuminaBench",
+      "tweet_url": "https://x.com/LuminaBench/status/2130346171570814993",
+      "processed_at": "2026-12-12"
+    },
+    "2131100347531981116": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@only__amelia",
+      "tweet_url": "https://x.com/only__amelia/status/2131100347531981116",
+      "processed_at": "2026-12-12"
+    },
+    "2130346683296866778": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@GoogleCloudTech",
+      "tweet_url": "https://x.com/GoogleCloudTech/status/2130346683296866778",
+      "processed_at": "2026-12-12"
+    },
+    "2130404448833085563": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@figma",
+      "tweet_url": "https://x.com/figma/status/2130404448833085563",
+      "processed_at": "2026-12-12"
+    },
+    "2131089028770648271": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@viipin8",
+      "tweet_url": "https://x.com/viipin8/status/2131089028770648271",
+      "processed_at": "2026-12-12"
+    },
+    "2130462895842754830": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@maxxmalist",
+      "tweet_url": "https://x.com/maxxmalist/status/2130462895842754830",
+      "processed_at": "2026-12-12"
+    },
+    "2130454584988737640": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@jasonugc",
+      "tweet_url": "https://x.com/jasonugc/status/2130454584988737640",
+      "processed_at": "2026-12-12"
+    },
+    "2130352934609437093": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@amjustadam",
+      "tweet_url": "https://x.com/amjustadam/status/2130352934609437093",
+      "processed_at": "2026-12-12"
+    },
+    "2130784951721214413": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@gillesguerraz",
+      "tweet_url": "https://x.com/gillesguerraz/status/2130784951721214413",
+      "processed_at": "2026-12-12"
+    },
+    "2130411009047490569": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@joshwoodward",
+      "tweet_url": "https://x.com/joshwoodward/status/2130411009047490569",
+      "processed_at": "2026-12-12"
+    },
+    "2131089410519351641": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Diptish09",
+      "tweet_url": "https://x.com/Diptish09/status/2131089410519351641",
+      "processed_at": "2026-12-12"
+    },
+    "2131088674636837327": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@I_amShiti",
+      "tweet_url": "https://x.com/I_amShiti/status/2131088674636837327",
+      "processed_at": "2026-12-12"
+    },
+    "2130379048442593657": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Just_sharon7",
+      "tweet_url": "https://x.com/Just_sharon7/status/2130379048442593657",
+      "processed_at": "2026-12-12"
+    },
+    "2131248386225348948": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@RodmanAi",
+      "tweet_url": "https://x.com/RodmanAi/status/2131248386225348948",
+      "processed_at": "2026-12-12"
+    },
+    "2130373826408226819": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@katedeyneka",
+      "tweet_url": "https://x.com/katedeyneka/status/2130373826408226819",
+      "processed_at": "2026-12-12"
+    },
+    "2131092238549889357": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@jaysmith_ai",
+      "tweet_url": "https://x.com/jaysmith_ai/status/2131092238549889357",
+      "processed_at": "2026-12-12"
+    },
+    "2131104341637677396": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@heyrobinx",
+      "tweet_url": "https://x.com/heyrobinx/status/2131104341637677396",
+      "processed_at": "2026-12-12"
+    },
+    "2130433715729989868": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@soltwagner",
+      "tweet_url": "https://x.com/soltwagner/status/2130433715729989868",
+      "processed_at": "2026-12-12"
+    },
+    "2131251700518486171": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@TedCruz1072676",
+      "tweet_url": "https://x.com/TedCruz1072676/status/2131251700518486171",
+      "processed_at": "2026-12-12"
+    },
+    "2131257729536884924": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@AiwithElisia",
+      "tweet_url": "https://x.com/AiwithElisia/status/2131257729536884924",
+      "processed_at": "2026-12-12"
+    },
+    "2131348025826300325": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Ozayrr_irl",
+      "tweet_url": "https://x.com/Ozayrr_irl/status/2131348025826300325",
+      "processed_at": "2026-12-12"
+    },
+    "2131461738709283015": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@AmeliaLabs",
+      "tweet_url": "https://x.com/AmeliaLabs/status/2131461738709283015",
+      "processed_at": "2026-12-12"
+    },
+    "2131443605936226371": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@alifcoder",
+      "tweet_url": "https://x.com/alifcoder/status/2131443605936226371",
+      "processed_at": "2026-12-12"
+    },
+    "2130486265703465150": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@xxuln1",
+      "tweet_url": "https://x.com/xxuln1/status/2130486265703465150",
+      "processed_at": "2026-12-12"
+    },
+    "2130779951263531138": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@simonecanciello",
+      "tweet_url": "https://x.com/simonecanciello/status/2130779951263531138",
+      "processed_at": "2026-12-12"
+    },
+    "2131281262933651645": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Grummz",
+      "tweet_url": "https://x.com/Grummz/status/2131281262933651645",
+      "processed_at": "2026-12-12"
+    },
+    "2130621055534518283": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Diplomeme",
+      "tweet_url": "https://x.com/Diplomeme/status/2130621055534518283",
+      "processed_at": "2026-12-12"
+    },
+    "2130586268786405560": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@matpuszczynski",
+      "tweet_url": "https://x.com/matpuszczynski/status/2130586268786405560",
+      "processed_at": "2026-12-12"
+    },
+    "2131448671833407997": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@VermaAakash3",
+      "tweet_url": "https://x.com/VermaAakash3/status/2131448671833407997",
+      "processed_at": "2026-12-12"
+    },
+    "2131649079289540787": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@nyla_amaya",
+      "tweet_url": "https://x.com/nyla_amaya/status/2131649079289540787",
+      "processed_at": "2026-12-12"
+    },
+    "2131060849360171275": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@filodyprincess",
+      "tweet_url": "https://x.com/filodyprincess/status/2131060849360171275",
+      "processed_at": "2026-12-12"
+    },
+    "2130890333160374667": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Ithielix",
+      "tweet_url": "https://x.com/Ithielix/status/2130890333160374667",
+      "processed_at": "2026-12-12"
+    },
+    "2131091489749098815": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@sean_wallace_",
+      "tweet_url": "https://x.com/sean_wallace_/status/2131091489749098815",
+      "processed_at": "2026-12-12"
+    },
+    "2131265448310112667": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@artlantiko",
+      "tweet_url": "https://x.com/artlantiko/status/2131265448310112667",
+      "processed_at": "2026-12-12"
+    },
+    "2130780779412422873": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@AiForAmericans",
+      "tweet_url": "https://x.com/AiForAmericans/status/2130780779412422873",
+      "processed_at": "2026-12-12"
+    },
+    "2131434359031001579": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@RonRauwerda",
+      "tweet_url": "https://x.com/RonRauwerda/status/2131434359031001579",
+      "processed_at": "2026-12-12"
+    },
+    "2130650597867319487": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@mmmiyama_D",
+      "tweet_url": "https://x.com/mmmiyama_D/status/2130650597867319487",
+      "processed_at": "2026-12-12"
+    },
+    "2130948682598211789": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@munou_ac",
+      "tweet_url": "https://x.com/munou_ac/status/2130948682598211789",
+      "processed_at": "2026-12-12"
+    },
+    "2131073301275627712": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@HeyToha",
+      "tweet_url": "https://x.com/HeyToha/status/2131073301275627712",
+      "processed_at": "2026-12-12"
+    },
+    "2131210583156690983": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Tech_Apex0",
+      "tweet_url": "https://x.com/Tech_Apex0/status/2131210583156690983",
+      "processed_at": "2026-12-12"
+    },
+    "2131450360258793606": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@mimu_ai1",
+      "tweet_url": "https://x.com/mimu_ai1/status/2131450360258793606",
+      "processed_at": "2026-12-12"
+    },
+    "2130337478460469424": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@ozansihay",
+      "tweet_url": "https://x.com/ozansihay/status/2130337478460469424",
+      "processed_at": "2026-12-12"
+    },
+    "2131426309981282776": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@kimmonismus",
+      "tweet_url": "https://x.com/kimmonismus/status/2131426309981282776",
+      "processed_at": "2026-12-12"
+    },
+    "2131242966635425976": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@MR_Tahsin_",
+      "tweet_url": "https://x.com/MR_Tahsin_/status/2131242966635425976",
+      "processed_at": "2026-12-12"
+    },
+    "2130802788535845104": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@aimikoda",
+      "tweet_url": "https://x.com/aimikoda/status/2130802788535845104",
+      "processed_at": "2026-12-12"
+    },
+    "2130630291593281683": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@ShamsAmin56",
+      "tweet_url": "https://x.com/ShamsAmin56/status/2130630291593281683",
+      "processed_at": "2026-12-12"
+    },
+    "2130468549370187948": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@xulijian1994",
+      "tweet_url": "https://x.com/xulijian1994/status/2130468549370187948",
+      "processed_at": "2026-12-12"
+    },
+    "2131106650081669542": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@AIBuzzNews",
+      "tweet_url": "https://x.com/AIBuzzNews/status/2131106650081669542",
+      "processed_at": "2026-12-12"
+    },
+    "2131553295822963095": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Weeleey6",
+      "tweet_url": "https://x.com/Weeleey6/status/2131553295822963095",
+      "processed_at": "2026-12-12"
+    },
+    "2131491668268306534": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@ArmandasPuckus",
+      "tweet_url": "https://x.com/ArmandasPuckus/status/2131491668268306534",
+      "processed_at": "2026-12-12"
+    },
+    "2131231310874091598": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@0xbisc",
+      "tweet_url": "https://x.com/0xbisc/status/2131231310874091598",
+      "processed_at": "2026-12-12"
+    },
+    "2131192885295100232": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@MissDelulu9",
+      "tweet_url": "https://x.com/MissDelulu9/status/2131192885295100232",
+      "processed_at": "2026-12-12"
+    },
+    "2131553413980627348": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@SirGlavan_",
+      "tweet_url": "https://x.com/SirGlavan_/status/2131553413980627348",
+      "processed_at": "2026-12-12"
+    },
+    "2130629678868357519": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@GoogleIndia",
+      "tweet_url": "https://x.com/GoogleIndia/status/2130629678868357519",
+      "processed_at": "2026-12-12"
+    },
+    "2130814752318443968": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@DDJCXX",
+      "tweet_url": "https://x.com/DDJCXX/status/2130814752318443968",
+      "processed_at": "2026-12-12"
+    },
+    "2131090026805219643": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@zara_tech72",
+      "tweet_url": "https://x.com/zara_tech72/status/2131090026805219643",
+      "processed_at": "2026-12-12"
+    },
+    "2130401456436171011": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@vercel_dev",
+      "tweet_url": "https://x.com/vercel_dev/status/2130401456436171011",
+      "processed_at": "2026-12-12"
+    },
+    "2131320378425508330": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@say_gm_",
+      "tweet_url": "https://x.com/say_gm_/status/2131320378425508330",
+      "processed_at": "2026-12-12"
+    },
+    "2130419433113886833": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@alexutopia",
+      "tweet_url": "https://x.com/alexutopia/status/2130419433113886833",
+      "processed_at": "2026-12-12"
+    },
+    "2130618479279759549": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@shota7180",
+      "tweet_url": "https://x.com/shota7180/status/2130618479279759549",
+      "processed_at": "2026-12-12"
+    },
+    "2130408540271726957": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@aisdk",
+      "tweet_url": "https://x.com/aisdk/status/2130408540271726957",
+      "processed_at": "2026-12-12"
+    },
+    "2130540372036362417": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@0xbiswasweb3",
+      "tweet_url": "https://x.com/0xbiswasweb3/status/2130540372036362417",
+      "processed_at": "2026-12-12"
+    },
+    "2131508843301765427": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@anion_ex",
+      "tweet_url": "https://x.com/anion_ex/status/2131508843301765427",
+      "processed_at": "2026-12-12"
+    },
+    "2131207325381783958": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@AiwithAmeliaa",
+      "tweet_url": "https://x.com/AiwithAmeliaa/status/2131207325381783958",
+      "processed_at": "2026-12-12"
+    },
+    "2131431566534660483": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@ottleyai",
+      "tweet_url": "https://x.com/ottleyai/status/2131431566534660483",
+      "processed_at": "2026-12-12"
+    },
+    "2131092018827067499": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@hey_Jessicaai",
+      "tweet_url": "https://x.com/hey_Jessicaai/status/2131092018827067499",
+      "processed_at": "2026-12-12"
+    },
+    "2130546971274612864": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@YxzRainy",
+      "tweet_url": "https://x.com/YxzRainy/status/2130546971274612864",
+      "processed_at": "2026-12-12"
+    },
+    "2131723250338275650": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@eeelistar",
+      "tweet_url": "https://x.com/eeelistar/status/2131723250338275650",
+      "processed_at": "2026-12-12"
+    },
+    "2130726818907148755": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@0xCarnagee",
+      "tweet_url": "https://x.com/0xCarnagee/status/2130726818907148755",
+      "processed_at": "2026-12-12"
+    },
+    "2130417041039310905": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@aifilmmaker",
+      "tweet_url": "https://x.com/aifilmmaker/status/2130417041039310905",
+      "processed_at": "2026-12-12"
+    },
+    "2131349872930705675": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@zioaxie",
+      "tweet_url": "https://x.com/zioaxie/status/2131349872930705675",
+      "processed_at": "2026-12-12"
+    },
+    "2131398103211331888": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@ShamsAmin56",
+      "tweet_url": "https://x.com/ShamsAmin56/status/2131398103211331888",
+      "processed_at": "2026-12-12"
+    },
+    "2131556911442973000": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@vamsibatchuk",
+      "tweet_url": "https://x.com/vamsibatchuk/status/2131556911442973000",
+      "processed_at": "2026-12-12"
+    },
+    "2131660330321547647": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Nyx_Tech_AI",
+      "tweet_url": "https://x.com/Nyx_Tech_AI/status/2131660330321547647",
+      "processed_at": "2026-12-12"
+    },
+    "2130920479884185646": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@meng_dagg695",
+      "tweet_url": "https://x.com/meng_dagg695/status/2130920479884185646",
+      "processed_at": "2026-12-12"
+    },
+    "2130686860368150661": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@egeberkina",
+      "tweet_url": "https://x.com/egeberkina/status/2130686860368150661",
+      "processed_at": "2026-12-12"
+    },
+    "2130574174662115745": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@pukerrainbrow",
+      "tweet_url": "https://x.com/pukerrainbrow/status/2130574174662115745",
+      "processed_at": "2026-12-12"
+    },
+    "2131348742297280647": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Goodmanprotocol",
+      "tweet_url": "https://x.com/Goodmanprotocol/status/2131348742297280647",
+      "processed_at": "2026-12-12"
+    },
+    "2130507587972206899": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@dgrid_ai",
+      "tweet_url": "https://x.com/dgrid_ai/status/2130507587972206899",
+      "processed_at": "2026-12-12"
+    },
+    "2131583905987969268": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@aki__studio",
+      "tweet_url": "https://x.com/aki__studio/status/2131583905987969268",
+      "processed_at": "2026-12-12"
+    },
+    "2130516889487200373": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Goodmanprotocol",
+      "tweet_url": "https://x.com/Goodmanprotocol/status/2130516889487200373",
+      "processed_at": "2026-12-12"
+    },
+    "2130347755377737913": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@SebJefferies",
+      "tweet_url": "https://x.com/SebJefferies/status/2130347755377737913",
+      "processed_at": "2026-12-12"
+    },
+    "2130577690709078390": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@pictsbyai",
+      "tweet_url": "https://x.com/pictsbyai/status/2130577690709078390",
+      "processed_at": "2026-12-12"
+    },
+    "2131093554927919604": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@saidul_dev",
+      "tweet_url": "https://x.com/saidul_dev/status/2131093554927919604",
+      "processed_at": "2026-12-12"
+    },
+    "2130597176036479375": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Adidotdev",
+      "tweet_url": "https://x.com/Adidotdev/status/2130597176036479375",
+      "processed_at": "2026-12-12"
+    },
+    "2130648949430317336": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@tetumemo",
+      "tweet_url": "https://x.com/tetumemo/status/2130648949430317336",
+      "processed_at": "2026-12-12"
+    },
+    "2130665073681322183": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@AaqibVx",
+      "tweet_url": "https://x.com/AaqibVx/status/2130665073681322183",
+      "processed_at": "2026-12-12"
+    },
+    "2130715402737168438": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Manto_ai",
+      "tweet_url": "https://x.com/Manto_ai/status/2130715402737168438",
+      "processed_at": "2026-12-12"
+    },
+    "2130670762952630538": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@ViralOps_",
+      "tweet_url": "https://x.com/ViralOps_/status/2130670762952630538",
+      "processed_at": "2026-12-12"
+    },
+    "2130479142126961037": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@ChrisSlacker",
+      "tweet_url": "https://x.com/ChrisSlacker/status/2130479142126961037",
+      "processed_at": "2026-12-12"
+    },
+    "2130648663739244660": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Voxyz_ai",
+      "tweet_url": "https://x.com/Voxyz_ai/status/2130648663739244660",
+      "processed_at": "2026-12-12"
+    },
+    "2130460308007469369": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@xiaohu",
+      "tweet_url": "https://x.com/xiaohu/status/2130460308007469369",
+      "processed_at": "2026-12-12"
+    },
+    "2130656207828623719": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@FynCas",
+      "tweet_url": "https://x.com/FynCas/status/2130656207828623719",
+      "processed_at": "2026-12-12"
+    },
+    "2130604596611448976": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@abs_crea8or",
+      "tweet_url": "https://x.com/abs_crea8or/status/2130604596611448976",
+      "processed_at": "2026-12-12"
+    },
+    "2131714330068693458": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@filipugc",
+      "tweet_url": "https://x.com/filipugc/status/2131714330068693458",
+      "processed_at": "2026-12-12"
+    },
+    "2131479130420166990": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@dextune",
+      "tweet_url": "https://x.com/dextune/status/2131479130420166990",
+      "processed_at": "2026-12-12"
+    },
+    "2130424959302598856": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@abs_crea8or",
+      "tweet_url": "https://x.com/abs_crea8or/status/2130424959302598856",
+      "processed_at": "2026-12-12"
+    },
+    "2131313051450122372": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Crownzdesigns",
+      "tweet_url": "https://x.com/Crownzdesigns/status/2131313051450122372",
+      "processed_at": "2026-12-12"
+    },
+    "2130508869231394948": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@mukuingrowth",
+      "tweet_url": "https://x.com/mukuingrowth/status/2130508869231394948",
+      "processed_at": "2026-12-12"
+    },
+    "2130615980825227460": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@lbang_2580",
+      "tweet_url": "https://x.com/lbang_2580/status/2130615980825227460",
+      "processed_at": "2026-12-12"
+    },
+    "2130569388952879281": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@ai_funss",
+      "tweet_url": "https://x.com/ai_funss/status/2130569388952879281",
+      "processed_at": "2026-12-12"
+    },
+    "2131690319246950531": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@AaqibVx",
+      "tweet_url": "https://x.com/AaqibVx/status/2131690319246950531",
+      "processed_at": "2026-12-12"
+    },
+    "2130496792487960952": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@liyue_ai",
+      "tweet_url": "https://x.com/liyue_ai/status/2130496792487960952",
+      "processed_at": "2026-12-12"
+    },
+    "2130415468095955172": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@kaanakz",
+      "tweet_url": "https://x.com/kaanakz/status/2130415468095955172",
+      "processed_at": "2026-12-12"
+    },
+    "2130709430236819612": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@WolfRiccardo",
+      "tweet_url": "https://x.com/WolfRiccardo/status/2130709430236819612",
+      "processed_at": "2026-12-12"
+    },
+    "2131319591381176338": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@KrisAnfalova",
+      "tweet_url": "https://x.com/KrisAnfalova/status/2131319591381176338",
+      "processed_at": "2026-12-12"
+    },
+    "2130607533358448991": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@NeoAIForecast",
+      "tweet_url": "https://x.com/NeoAIForecast/status/2130607533358448991",
+      "processed_at": "2026-12-12"
+    },
+    "2130390632728592874": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@ladprofit",
+      "tweet_url": "https://x.com/ladprofit/status/2130390632728592874",
+      "processed_at": "2026-12-12"
+    },
+    "2130371677091750151": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@patrickassale",
+      "tweet_url": "https://x.com/patrickassale/status/2130371677091750151",
+      "processed_at": "2026-12-12"
+    },
+    "2130974894313898388": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@hynava_",
+      "tweet_url": "https://x.com/hynava_/status/2130974894313898388",
+      "processed_at": "2026-12-12"
+    },
+    "2130562405218607276": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@dropshot_ai",
+      "tweet_url": "https://x.com/dropshot_ai/status/2130562405218607276",
+      "processed_at": "2026-12-12"
+    },
+    "2131536317888549007": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@ashen_one",
+      "tweet_url": "https://x.com/ashen_one/status/2131536317888549007",
+      "processed_at": "2026-12-12"
+    },
+    "2130356523385962886": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@SaiNemani1",
+      "tweet_url": "https://x.com/SaiNemani1/status/2130356523385962886",
+      "processed_at": "2026-12-12"
+    },
+    "2130487678047252565": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@ZenMuxAI",
+      "tweet_url": "https://x.com/ZenMuxAI/status/2130487678047252565",
+      "processed_at": "2026-12-12"
+    },
+    "2131157570375287061": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@MJk9656",
+      "tweet_url": "https://x.com/MJk9656/status/2131157570375287061",
+      "processed_at": "2026-12-12"
+    },
+    "2131660331474710967": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@dextune",
+      "tweet_url": "https://x.com/dextune/status/2131660331474710967",
+      "processed_at": "2026-12-12"
+    },
+    "2130643084069503233": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@knoxtwts",
+      "tweet_url": "https://x.com/knoxtwts/status/2130643084069503233",
+      "processed_at": "2026-12-12"
+    },
+    "2130487737019170938": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Jiao669",
+      "tweet_url": "https://x.com/Jiao669/status/2130487737019170938",
+      "processed_at": "2026-12-12"
+    },
+    "2131644608421732829": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@alicehan_ai",
+      "tweet_url": "https://x.com/alicehan_ai/status/2131644608421732829",
+      "processed_at": "2026-12-12"
+    },
+    "2130665805176037528": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Kel_vinleven",
+      "tweet_url": "https://x.com/Kel_vinleven/status/2130665805176037528",
+      "processed_at": "2026-12-12"
+    },
+    "2131401610198941727": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@MayorKingAI",
+      "tweet_url": "https://x.com/MayorKingAI/status/2131401610198941727",
+      "processed_at": "2026-12-12"
+    },
+    "2130764420649242816": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@spect3ral",
+      "tweet_url": "https://x.com/spect3ral/status/2130764420649242816",
+      "processed_at": "2026-12-12"
+    },
+    "2131358352819257385": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@EcomSapo",
+      "tweet_url": "https://x.com/EcomSapo/status/2131358352819257385",
+      "processed_at": "2026-12-12"
+    },
+    "2131259163041026150": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@jauneclaude",
+      "tweet_url": "https://x.com/jauneclaude/status/2131259163041026150",
+      "processed_at": "2026-12-12"
+    },
+    "2130540884399894868": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@antonyaigc",
+      "tweet_url": "https://x.com/antonyaigc/status/2130540884399894868",
+      "processed_at": "2026-12-12"
+    },
+    "2130767469191262368": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@After_Dark_AI",
+      "tweet_url": "https://x.com/After_Dark_AI/status/2130767469191262368",
+      "processed_at": "2026-12-12"
+    },
+    "2131400986660934062": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@mstockton",
+      "tweet_url": "https://x.com/mstockton/status/2131400986660934062",
+      "processed_at": "2026-12-12"
+    },
+    "2130679541551214604": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Abu0Xgen",
+      "tweet_url": "https://x.com/Abu0Xgen/status/2130679541551214604",
+      "processed_at": "2026-12-12"
+    },
+    "2130691872880316562": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@emmelinevu",
+      "tweet_url": "https://x.com/emmelinevu/status/2130691872880316562",
+      "processed_at": "2026-12-12"
+    },
+    "2130715884339798319": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@howfxr",
+      "tweet_url": "https://x.com/howfxr/status/2130715884339798319",
+      "processed_at": "2026-12-12"
+    },
+    "2130693967356563956": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@eachlabs",
+      "tweet_url": "https://x.com/eachlabs/status/2130693967356563956",
+      "processed_at": "2026-12-12"
+    },
+    "2130540337697591797": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Pranam_mv",
+      "tweet_url": "https://x.com/Pranam_mv/status/2130540337697591797",
+      "processed_at": "2026-12-12"
+    },
+    "2131667875601809913": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@dreamydigiarts",
+      "tweet_url": "https://x.com/dreamydigiarts/status/2131667875601809913",
+      "processed_at": "2026-12-12"
+    },
+    "2130362794126315938": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@ItsNazar17",
+      "tweet_url": "https://x.com/ItsNazar17/status/2130362794126315938",
+      "processed_at": "2026-12-12"
+    },
+    "2131126892531216622": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@howparth_",
+      "tweet_url": "https://x.com/howparth_/status/2131126892531216622",
+      "processed_at": "2026-12-12"
+    },
+    "2130348451422757125": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@ColbyHawker",
+      "tweet_url": "https://x.com/ColbyHawker/status/2130348451422757125",
+      "processed_at": "2026-12-12"
+    },
+    "2130573178472640517": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@dropshot_ai",
+      "tweet_url": "https://x.com/dropshot_ai/status/2130573178472640517",
+      "processed_at": "2026-12-12"
+    },
+    "2131051563544137886": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Gdgtify",
+      "tweet_url": "https://x.com/Gdgtify/status/2131051563544137886",
+      "processed_at": "2026-12-12"
+    },
+    "2130711614831624510": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@youseememiami",
+      "tweet_url": "https://x.com/youseememiami/status/2130711614831624510",
+      "processed_at": "2026-12-12"
+    },
+    "2131260890632835507": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Aimi_kute",
+      "tweet_url": "https://x.com/Aimi_kute/status/2131260890632835507",
+      "processed_at": "2026-12-12"
+    },
+    "2130708673668538776": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@kalamimi27",
+      "tweet_url": "https://x.com/kalamimi27/status/2130708673668538776",
+      "processed_at": "2026-12-12"
+    },
+    "2131103404835451378": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@RockGrokAI",
+      "tweet_url": "https://x.com/RockGrokAI/status/2131103404835451378",
+      "processed_at": "2026-12-12"
+    },
+    "2130898322408009911": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@ai_funss",
+      "tweet_url": "https://x.com/ai_funss/status/2130898322408009911",
+      "processed_at": "2026-12-12"
+    },
+    "2131108595215503571": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@iamsoulAI",
+      "tweet_url": "https://x.com/iamsoulAI/status/2131108595215503571",
+      "processed_at": "2026-12-12"
+    },
+    "2131659368097550731": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@BiancaEzeanodo",
+      "tweet_url": "https://x.com/BiancaEzeanodo/status/2131659368097550731",
+      "processed_at": "2026-12-12"
+    },
+    "2130645999504765098": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@ItsNazar17",
+      "tweet_url": "https://x.com/ItsNazar17/status/2130645999504765098",
+      "processed_at": "2026-12-12"
+    },
+    "2131233770514829418": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@tetumemo",
+      "tweet_url": "https://x.com/tetumemo/status/2131233770514829418",
+      "processed_at": "2026-12-12"
+    },
+    "2130601495242383741": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@danieldmai",
+      "tweet_url": "https://x.com/danieldmai/status/2130601495242383741",
+      "processed_at": "2026-12-12"
+    },
+    "2130743938755842410": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@sawyerfomo",
+      "tweet_url": "https://x.com/sawyerfomo/status/2130743938755842410",
+      "processed_at": "2026-12-12"
+    },
+    "2130419164871549109": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@offxaii",
+      "tweet_url": "https://x.com/offxaii/status/2130419164871549109",
+      "processed_at": "2026-12-12"
+    },
+    "2130674767967477776": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@OpenGatewayai",
+      "tweet_url": "https://x.com/OpenGatewayai/status/2130674767967477776",
+      "processed_at": "2026-12-12"
+    },
+    "2130650908677529849": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@cybrgalaxy",
+      "tweet_url": "https://x.com/cybrgalaxy/status/2130650908677529849",
+      "processed_at": "2026-12-12"
+    },
+    "2130680105458442440": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@tecknewsreport",
+      "tweet_url": "https://x.com/tecknewsreport/status/2130680105458442440",
+      "processed_at": "2026-12-12"
+    },
+    "2130414427497226318": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@PZDesignAI",
+      "tweet_url": "https://x.com/PZDesignAI/status/2130414427497226318",
+      "processed_at": "2026-12-12"
+    },
+    "2130914689484022123": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@GrowthGPTHQ",
+      "tweet_url": "https://x.com/GrowthGPTHQ/status/2130914689484022123",
+      "processed_at": "2026-12-12"
+    },
+    "2131232442564665522": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Nahid_Nitul",
+      "tweet_url": "https://x.com/Nahid_Nitul/status/2131232442564665522",
+      "processed_at": "2026-12-12"
+    },
+    "2131645239215669690": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@tetumemo",
+      "tweet_url": "https://x.com/tetumemo/status/2131645239215669690",
+      "processed_at": "2026-12-12"
+    },
+    "2130773019799019550": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@amlinarev",
+      "tweet_url": "https://x.com/amlinarev/status/2130773019799019550",
+      "processed_at": "2026-12-12"
+    },
+    "2130595970018902369": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@sho_ai_magic",
+      "tweet_url": "https://x.com/sho_ai_magic/status/2130595970018902369",
+      "processed_at": "2026-12-12"
+    },
+    "2131015656334307779": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@RoboNeo_ai",
+      "tweet_url": "https://x.com/RoboNeo_ai/status/2131015656334307779",
+      "processed_at": "2026-12-12"
+    },
+    "2130619657623072783": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@TechSpot",
+      "tweet_url": "https://x.com/TechSpot/status/2130619657623072783",
+      "processed_at": "2026-12-12"
+    },
+    "2130313532365525173": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@SandbaseAI",
+      "tweet_url": "https://x.com/SandbaseAI/status/2130313532365525173",
+      "processed_at": "2026-12-12"
+    },
+    "2131538269800456392": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@CreateWithAVIS",
+      "tweet_url": "https://x.com/CreateWithAVIS/status/2131538269800456392",
+      "processed_at": "2026-12-12"
+    },
+    "2130661040425955351": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@shibaDoggs",
+      "tweet_url": "https://x.com/shibaDoggs/status/2130661040425955351",
+      "processed_at": "2026-12-12"
+    },
+    "2131566818816922109": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@VibloAI",
+      "tweet_url": "https://x.com/VibloAI/status/2131566818816922109",
+      "processed_at": "2026-12-12"
+    },
+    "2131086552386490478": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@mydesignsio",
+      "tweet_url": "https://x.com/mydesignsio/status/2131086552386490478",
+      "processed_at": "2026-12-12"
+    },
+    "2131726904755646824": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Aqsahere_",
+      "tweet_url": "https://x.com/Aqsahere_/status/2131726904755646824",
+      "processed_at": "2026-12-12"
+    },
+    "2130262843811393997": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Freeeman_Gordon",
+      "tweet_url": "https://x.com/Freeeman_Gordon/status/2130262843811393997",
+      "processed_at": "2026-12-12"
+    },
+    "2131603707913781385": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@tetumemo",
+      "tweet_url": "https://x.com/tetumemo/status/2131603707913781385",
+      "processed_at": "2026-12-12"
+    },
+    "2130557285881499841": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@RachelRifx",
+      "tweet_url": "https://x.com/RachelRifx/status/2130557285881499841",
+      "processed_at": "2026-12-12"
+    },
+    "2130507611695092069": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Bohsco",
+      "tweet_url": "https://x.com/Bohsco/status/2130507611695092069",
+      "processed_at": "2026-12-12"
+    },
+    "2131124034054103340": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@bananaprompts",
+      "tweet_url": "https://x.com/bananaprompts/status/2131124034054103340",
+      "processed_at": "2026-12-12"
+    },
+    "2130436880030384323": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@ItsGoharr",
+      "tweet_url": "https://x.com/ItsGoharr/status/2130436880030384323",
+      "processed_at": "2026-12-12"
+    },
+    "2131450692892262846": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@shenghouxuyao",
+      "tweet_url": "https://x.com/shenghouxuyao/status/2131450692892262846",
+      "processed_at": "2026-12-12"
+    },
+    "2131629458398322756": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@DeepBlueX0",
+      "tweet_url": "https://x.com/DeepBlueX0/status/2131629458398322756",
+      "processed_at": "2026-12-12"
+    },
+    "2130373266980433953": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@SandbaseAI",
+      "tweet_url": "https://x.com/SandbaseAI/status/2130373266980433953",
+      "processed_at": "2026-12-12"
+    },
+    "2130623292306489801": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@cyberbose_ai",
+      "tweet_url": "https://x.com/cyberbose_ai/status/2130623292306489801",
+      "processed_at": "2026-12-12"
+    },
+    "2130394632865665423": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@influencer_seo",
+      "tweet_url": "https://x.com/influencer_seo/status/2130394632865665423",
+      "processed_at": "2026-12-12"
+    },
+    "2130939533277696158": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@lala58305",
+      "tweet_url": "https://x.com/lala58305/status/2130939533277696158",
+      "processed_at": "2026-12-12"
+    },
+    "2131672975342764281": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@summertimeog",
+      "tweet_url": "https://x.com/summertimeog/status/2131672975342764281",
+      "processed_at": "2026-12-12"
+    },
+    "2130361532446081089": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@aditya4f",
+      "tweet_url": "https://x.com/aditya4f/status/2130361532446081089",
+      "processed_at": "2026-12-12"
+    },
+    "2131430324353777997": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@rushabh_variya",
+      "tweet_url": "https://x.com/rushabh_variya/status/2131430324353777997",
+      "processed_at": "2026-12-12"
+    },
+    "2131304664968917020": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@ShayGamerD3",
+      "tweet_url": "https://x.com/ShayGamerD3/status/2131304664968917020",
+      "processed_at": "2026-12-12"
+    },
+    "2130628220387275124": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Spinoza_Journal",
+      "tweet_url": "https://x.com/Spinoza_Journal/status/2130628220387275124",
+      "processed_at": "2026-12-12"
+    },
+    "2131382112347640102": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@ner0__chan",
+      "tweet_url": "https://x.com/ner0__chan/status/2131382112347640102",
+      "processed_at": "2026-12-12"
+    },
+    "2131231033005854761": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@LightEchoynqr",
+      "tweet_url": "https://x.com/LightEchoynqr/status/2131231033005854761",
+      "processed_at": "2026-12-12"
+    },
+    "2130363655913136316": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@FramezeroAI",
+      "tweet_url": "https://x.com/FramezeroAI/status/2130363655913136316",
+      "processed_at": "2026-12-12"
+    },
+    "2131672453344551326": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@JohnX812965",
+      "tweet_url": "https://x.com/JohnX812965/status/2131672453344551326",
+      "processed_at": "2026-12-12"
+    },
+    "2131557177550950536": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@xy8590042849845",
+      "tweet_url": "https://x.com/xy8590042849845/status/2131557177550950536",
+      "processed_at": "2026-12-12"
+    },
+    "2130547888573075822": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@only1dreezy",
+      "tweet_url": "https://x.com/only1dreezy/status/2130547888573075822",
+      "processed_at": "2026-12-12"
+    },
+    "2131077614882418966": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Generate_Studio",
+      "tweet_url": "https://x.com/Generate_Studio/status/2131077614882418966",
+      "processed_at": "2026-12-12"
+    },
+    "2131322432552407275": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@tasshowhq",
+      "tweet_url": "https://x.com/tasshowhq/status/2131322432552407275",
+      "processed_at": "2026-12-12"
+    },
+    "2130492933501858000": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@keyword135",
+      "tweet_url": "https://x.com/keyword135/status/2130492933501858000",
+      "processed_at": "2026-12-12"
+    },
+    "2130693247307850024": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@NeuralTrustAI",
+      "tweet_url": "https://x.com/NeuralTrustAI/status/2130693247307850024",
+      "processed_at": "2026-12-12"
+    },
+    "2131701334436880869": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@ksubramanyaa",
+      "tweet_url": "https://x.com/ksubramanyaa/status/2131701334436880869",
+      "processed_at": "2026-12-12"
+    },
+    "2131254981562929302": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Lee1ata",
+      "tweet_url": "https://x.com/Lee1ata/status/2131254981562929302",
+      "processed_at": "2026-12-12"
+    },
+    "2131329375396049315": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@JROSENBERG1",
+      "tweet_url": "https://x.com/JROSENBERG1/status/2131329375396049315",
+      "processed_at": "2026-12-12"
+    },
+    "2131498108605616250": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@metricsmule",
+      "tweet_url": "https://x.com/metricsmule/status/2131498108605616250",
+      "processed_at": "2026-12-12"
+    },
+    "2130802364919451969": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@AdventureGenAI",
+      "tweet_url": "https://x.com/AdventureGenAI/status/2130802364919451969",
+      "processed_at": "2026-12-12"
+    },
+    "2130505203246059977": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Rickhuanglp",
+      "tweet_url": "https://x.com/Rickhuanglp/status/2130505203246059977",
+      "processed_at": "2026-12-12"
+    },
+    "2130765755528659166": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Earth_1729",
+      "tweet_url": "https://x.com/Earth_1729/status/2130765755528659166",
+      "processed_at": "2026-12-12"
+    },
+    "2131513206040678697": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@ymtuanlive",
+      "tweet_url": "https://x.com/ymtuanlive/status/2131513206040678697",
+      "processed_at": "2026-12-12"
+    },
+    "2130921647888802302": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@XiaolongWang_me",
+      "tweet_url": "https://x.com/XiaolongWang_me/status/2130921647888802302",
+      "processed_at": "2026-12-12"
+    },
+    "2131010003129798787": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Debuggerdam",
+      "tweet_url": "https://x.com/Debuggerdam/status/2131010003129798787",
+      "processed_at": "2026-12-12"
+    },
+    "2130958100924358889": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@asheem01",
+      "tweet_url": "https://x.com/asheem01/status/2130958100924358889",
+      "processed_at": "2026-12-12"
+    },
+    "2131418508915257450": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@asheem01",
+      "tweet_url": "https://x.com/asheem01/status/2131418508915257450",
+      "processed_at": "2026-12-12"
+    },
+    "2130878584906735851": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@takeybuilds",
+      "tweet_url": "https://x.com/takeybuilds/status/2130878584906735851",
+      "processed_at": "2026-12-12"
+    },
+    "2130499401110163941": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@hlinhbuilds",
+      "tweet_url": "https://x.com/hlinhbuilds/status/2130499401110163941",
+      "processed_at": "2026-12-12"
+    },
+    "2130359211519295490": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@FlixlyAI",
+      "tweet_url": "https://x.com/FlixlyAI/status/2130359211519295490",
+      "processed_at": "2026-12-12"
+    },
+    "2131694672846430554": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@slimbennejii",
+      "tweet_url": "https://x.com/slimbennejii/status/2131694672846430554",
+      "processed_at": "2026-12-12"
+    },
+    "2130754837079875588": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@kairogen_ai",
+      "tweet_url": "https://x.com/kairogen_ai/status/2130754837079875588",
+      "processed_at": "2026-12-12"
+    },
+    "2130447292528210099": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@andrekerygma",
+      "tweet_url": "https://x.com/andrekerygma/status/2130447292528210099",
+      "processed_at": "2026-12-12"
+    },
+    "2131583323281773011": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@mezdez",
+      "tweet_url": "https://x.com/mezdez/status/2131583323281773011",
+      "processed_at": "2026-12-12"
+    },
+    "2131680108096475540": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@StrategizeLabs",
+      "tweet_url": "https://x.com/StrategizeLabs/status/2131680108096475540",
+      "processed_at": "2026-12-12"
+    },
+    "2131607478169124932": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@jointheidk",
+      "tweet_url": "https://x.com/jointheidk/status/2131607478169124932",
+      "processed_at": "2026-12-12"
+    },
+    "2131742490143400151": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@harboriis",
+      "tweet_url": "https://x.com/harboriis/status/2131742490143400151",
+      "processed_at": "2026-12-12"
+    },
+    "2130930714959106262": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Ivenshao123",
+      "tweet_url": "https://x.com/Ivenshao123/status/2130930714959106262",
+      "processed_at": "2026-12-12"
+    },
+    "2130565604759552226": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@powerfulbotai",
+      "tweet_url": "https://x.com/powerfulbotai/status/2130565604759552226",
+      "processed_at": "2026-12-12"
+    },
+    "2131568243034738929": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@ThePoseidan",
+      "tweet_url": "https://x.com/ThePoseidan/status/2131568243034738929",
+      "processed_at": "2026-12-12"
+    },
+    "2131509463471509651": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@KerabatsosTD",
+      "tweet_url": "https://x.com/KerabatsosTD/status/2131509463471509651",
+      "processed_at": "2026-12-12"
+    },
+    "2131304205487075678": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@glamirkindia",
+      "tweet_url": "https://x.com/glamirkindia/status/2131304205487075678",
+      "processed_at": "2026-12-12"
+    },
+    "2131502807354155245": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@weplash",
+      "tweet_url": "https://x.com/weplash/status/2131502807354155245",
+      "processed_at": "2026-12-12"
+    },
+    "2130642381813043593": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@HSMuseum_JP",
+      "tweet_url": "https://x.com/HSMuseum_JP/status/2130642381813043593",
+      "processed_at": "2026-12-12"
+    },
+    "2130885347974537320": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Mrzxy91",
+      "tweet_url": "https://x.com/Mrzxy91/status/2130885347974537320",
+      "processed_at": "2026-12-12"
+    },
+    "2130569867442971100": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@JackHuang47",
+      "tweet_url": "https://x.com/JackHuang47/status/2130569867442971100",
+      "processed_at": "2026-12-12"
+    },
+    "2130369157715661141": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@pichalabs",
+      "tweet_url": "https://x.com/pichalabs/status/2130369157715661141",
+      "processed_at": "2026-12-12"
+    },
+    "2131553071977353410": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Ankit_patel211",
+      "tweet_url": "https://x.com/Ankit_patel211/status/2131553071977353410",
+      "processed_at": "2026-12-12"
+    },
+    "2130988353315369211": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@blackbear_room",
+      "tweet_url": "https://x.com/blackbear_room/status/2130988353315369211",
+      "processed_at": "2026-12-12"
+    },
+    "2131520131557896669": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@NimEshed",
+      "tweet_url": "https://x.com/NimEshed/status/2131520131557896669",
+      "processed_at": "2026-12-12"
+    },
+    "2130394231827222575": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Ghostaisystems",
+      "tweet_url": "https://x.com/Ghostaisystems/status/2130394231827222575",
+      "processed_at": "2026-12-12"
+    },
+    "2130952524450709934": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@m_ndingo",
+      "tweet_url": "https://x.com/m_ndingo/status/2130952524450709934",
+      "processed_at": "2026-12-12"
+    },
+    "2131640435672277211": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@LiLensss",
+      "tweet_url": "https://x.com/LiLensss/status/2131640435672277211",
+      "processed_at": "2026-12-12"
+    },
+    "2131537025945993320": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@SirCarthy",
+      "tweet_url": "https://x.com/SirCarthy/status/2131537025945993320",
+      "processed_at": "2026-12-12"
+    },
+    "2130493103387836729": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@TechSkillsAnand",
+      "tweet_url": "https://x.com/TechSkillsAnand/status/2130493103387836729",
+      "processed_at": "2026-12-12"
+    },
+    "2131718703209410951": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@punkhuri1",
+      "tweet_url": "https://x.com/punkhuri1/status/2131718703209410951",
+      "processed_at": "2026-12-12"
+    },
+    "2130871771062849774": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Vignesh_rav",
+      "tweet_url": "https://x.com/Vignesh_rav/status/2130871771062849774",
+      "processed_at": "2026-12-12"
+    },
+    "2130380324228247739": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@IsekaiBonds",
+      "tweet_url": "https://x.com/IsekaiBonds/status/2130380324228247739",
+      "processed_at": "2026-12-12"
+    },
+    "2131723075494588909": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@punkhuri1",
+      "tweet_url": "https://x.com/punkhuri1/status/2131723075494588909",
+      "processed_at": "2026-12-12"
+    },
+    "2131597781957787902": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@weiwei2018831",
+      "tweet_url": "https://x.com/weiwei2018831/status/2131597781957787902",
+      "processed_at": "2026-12-12"
+    },
+    "2130870901730324527": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@yovacloud",
+      "tweet_url": "https://x.com/yovacloud/status/2130870901730324527",
+      "processed_at": "2026-12-12"
+    },
+    "2131068881422667867": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@kreavo_ai",
+      "tweet_url": "https://x.com/kreavo_ai/status/2131068881422667867",
+      "processed_at": "2026-12-12"
+    },
+    "2130743934439789037": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@MudaRakshith",
+      "tweet_url": "https://x.com/MudaRakshith/status/2130743934439789037",
+      "processed_at": "2026-12-12"
+    },
+    "2131734006823846331": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@punkhuri1",
+      "tweet_url": "https://x.com/punkhuri1/status/2131734006823846331",
+      "processed_at": "2026-12-12"
+    },
+    "2131456486920663391": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@ciaoalfi",
+      "tweet_url": "https://x.com/ciaoalfi/status/2131456486920663391",
+      "processed_at": "2026-12-12"
+    },
+    "2131664363102621789": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@learnwithcheer",
+      "tweet_url": "https://x.com/learnwithcheer/status/2131664363102621789",
+      "processed_at": "2026-12-12"
+    },
+    "2130536708731023682": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Siegercloud",
+      "tweet_url": "https://x.com/Siegercloud/status/2130536708731023682",
+      "processed_at": "2026-12-12"
+    },
+    "2131644596144984546": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@ayush_sayays",
+      "tweet_url": "https://x.com/ayush_sayays/status/2131644596144984546",
+      "processed_at": "2026-12-12"
+    },
+    "2131298504945422833": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@BixRedx",
+      "tweet_url": "https://x.com/BixRedx/status/2131298504945422833",
+      "processed_at": "2026-12-12"
+    },
+    "2131493518442951034": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Kyujin_d",
+      "tweet_url": "https://x.com/Kyujin_d/status/2131493518442951034",
+      "processed_at": "2026-12-12"
+    },
+    "2131736363615567952": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@punkhuri1",
+      "tweet_url": "https://x.com/punkhuri1/status/2131736363615567952",
+      "processed_at": "2026-12-12"
+    },
+    "2131516883295719930": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@_D1110N",
+      "tweet_url": "https://x.com/_D1110N/status/2131516883295719930",
+      "processed_at": "2026-12-12"
+    },
+    "2131577004873142523": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@SamuelOramJones",
+      "tweet_url": "https://x.com/SamuelOramJones/status/2131577004873142523",
+      "processed_at": "2026-12-12"
+    },
+    "2131161544595828844": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@MudaRakshith",
+      "tweet_url": "https://x.com/MudaRakshith/status/2131161544595828844",
+      "processed_at": "2026-12-12"
+    },
+    "2131741557774844316": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@AIkeyEarn",
+      "tweet_url": "https://x.com/AIkeyEarn/status/2131741557774844316",
+      "processed_at": "2026-12-12"
+    },
+    "2130604040182735337": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@stein_lq",
+      "tweet_url": "https://x.com/stein_lq/status/2130604040182735337",
+      "processed_at": "2026-12-12"
+    },
+    "2131579240025911381": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Goodboykitty",
+      "tweet_url": "https://x.com/Goodboykitty/status/2131579240025911381",
+      "processed_at": "2026-12-12"
+    },
+    "2130563240472244288": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@NexGaze",
+      "tweet_url": "https://x.com/NexGaze/status/2130563240472244288",
+      "processed_at": "2026-12-12"
+    },
+    "2130656374011138060": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@jaesm14774",
+      "tweet_url": "https://x.com/jaesm14774/status/2130656374011138060",
+      "processed_at": "2026-12-12"
+    },
+    "2131690797208641960": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@AI_bakuchi",
+      "tweet_url": "https://x.com/AI_bakuchi/status/2131690797208641960",
+      "processed_at": "2026-12-12"
+    },
+    "2131728309813731691": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@egormerkushev",
+      "tweet_url": "https://x.com/egormerkushev/status/2131728309813731691",
+      "processed_at": "2026-12-12"
+    },
+    "2131651342779457699": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@White792X",
+      "tweet_url": "https://x.com/White792X/status/2131651342779457699",
+      "processed_at": "2026-12-12"
+    },
+    "2130573417447371148": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@motylinskiai",
+      "tweet_url": "https://x.com/motylinskiai/status/2130573417447371148",
+      "processed_at": "2026-12-12"
+    },
+    "2130820991182069784": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@jaesm14774",
+      "tweet_url": "https://x.com/jaesm14774/status/2130820991182069784",
+      "processed_at": "2026-12-12"
+    },
+    "2131738943833960762": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@thisnaeem",
+      "tweet_url": "https://x.com/thisnaeem/status/2131738943833960762",
+      "processed_at": "2026-12-12"
+    },
+    "2131381864707342539": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@crlaze",
+      "tweet_url": "https://x.com/crlaze/status/2131381864707342539",
+      "processed_at": "2026-12-12"
+    },
+    "2131143185564905690": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@slavoartist",
+      "tweet_url": "https://x.com/slavoartist/status/2131143185564905690",
+      "processed_at": "2026-12-12"
+    },
+    "2130952486173426081": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@jasonugc",
+      "tweet_url": "https://x.com/jasonugc/status/2130952486173426081",
+      "processed_at": "2026-12-12"
+    },
+    "2130349328946381234": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@NewsFromGoogle",
+      "tweet_url": "https://x.com/NewsFromGoogle/status/2130349328946381234",
+      "processed_at": "2026-12-12"
+    },
+    "2131189401749459095": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@filipugc",
+      "tweet_url": "https://x.com/filipugc/status/2131189401749459095",
+      "processed_at": "2026-12-12"
+    },
+    "2130462511225061814": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@OrangeOrcaDraws",
+      "tweet_url": "https://x.com/OrangeOrcaDraws/status/2130462511225061814",
+      "processed_at": "2026-12-12"
+    },
+    "2131156494397870112": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@sammgrowth",
+      "tweet_url": "https://x.com/sammgrowth/status/2131156494397870112",
+      "processed_at": "2026-12-12"
+    },
+    "2130797590870647183": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@elle_elle_e",
+      "tweet_url": "https://x.com/elle_elle_e/status/2130797590870647183",
+      "processed_at": "2026-12-12"
+    },
+    "2131110977617957035": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@neviannn",
+      "tweet_url": "https://x.com/neviannn/status/2131110977617957035",
+      "processed_at": "2026-12-12"
+    },
+    "2130974799258362202": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@sammgrowth",
+      "tweet_url": "https://x.com/sammgrowth/status/2130974799258362202",
+      "processed_at": "2026-12-12"
+    },
+    "2130899120600842693": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Naiknelofar788",
+      "tweet_url": "https://x.com/Naiknelofar788/status/2130899120600842693",
+      "processed_at": "2026-12-12"
+    },
+    "2130955776978276533": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Thallo19070520",
+      "tweet_url": "https://x.com/Thallo19070520/status/2130955776978276533",
+      "processed_at": "2026-12-12"
+    },
+    "2131090991625146406": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@heyronir",
+      "tweet_url": "https://x.com/heyronir/status/2131090991625146406",
+      "processed_at": "2026-12-12"
+    },
+    "2130732954255245644": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@KavianCoin",
+      "tweet_url": "https://x.com/KavianCoin/status/2130732954255245644",
+      "processed_at": "2026-12-12"
+    },
+    "2130726301963080111": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@enginner82",
+      "tweet_url": "https://x.com/enginner82/status/2130726301963080111",
+      "processed_at": "2026-12-12"
+    },
+    "2131307528763961787": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@hammertime_one",
+      "tweet_url": "https://x.com/hammertime_one/status/2131307528763961787",
+      "processed_at": "2026-12-12"
+    },
+    "2131262371620323464": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@BusyWorksBeats",
+      "tweet_url": "https://x.com/BusyWorksBeats/status/2131262371620323464",
+      "processed_at": "2026-12-12"
+    },
+    "2130408983269867594": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@ElainaNotes",
+      "tweet_url": "https://x.com/ElainaNotes/status/2130408983269867594",
+      "processed_at": "2026-12-12"
+    },
+    "2130974429807333786": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Ozayrr_irl",
+      "tweet_url": "https://x.com/Ozayrr_irl/status/2130974429807333786",
+      "processed_at": "2026-12-12"
+    },
+    "2130714622210589025": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@sunset_evm",
+      "tweet_url": "https://x.com/sunset_evm/status/2130714622210589025",
+      "processed_at": "2026-12-12"
+    },
+    "2131343683006190064": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@MengTo",
+      "tweet_url": "https://x.com/MengTo/status/2131343683006190064",
+      "processed_at": "2026-12-12"
+    },
+    "2130552236455670152": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@tamhn1995",
+      "tweet_url": "https://x.com/tamhn1995/status/2130552236455670152",
+      "processed_at": "2026-12-12"
+    },
+    "2131386445902315979": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@bonduelleioat",
+      "tweet_url": "https://x.com/bonduelleioat/status/2131386445902315979",
+      "processed_at": "2026-12-12"
+    },
+    "2131199035155304532": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Gdgtify",
+      "tweet_url": "https://x.com/Gdgtify/status/2131199035155304532",
+      "processed_at": "2026-12-12"
+    },
+    "2130415519933092216": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@anasselll",
+      "tweet_url": "https://x.com/anasselll/status/2130415519933092216",
+      "processed_at": "2026-12-12"
+    },
+    "2131065907455594899": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Gdgtify",
+      "tweet_url": "https://x.com/Gdgtify/status/2131065907455594899",
+      "processed_at": "2026-12-12"
+    },
+    "2130415359991963655": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@anasselll",
+      "tweet_url": "https://x.com/anasselll/status/2130415359991963655",
+      "processed_at": "2026-12-12"
+    },
+    "2130360895830380781": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@tirtaVEX",
+      "tweet_url": "https://x.com/tirtaVEX/status/2130360895830380781",
+      "processed_at": "2026-12-12"
+    },
+    "2131291714761683041": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Dlife2026",
+      "tweet_url": "https://x.com/Dlife2026/status/2131291714761683041",
+      "processed_at": "2026-12-12"
+    },
+    "2131492416670585185": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@wizofugc",
+      "tweet_url": "https://x.com/wizofugc/status/2131492416670585185",
+      "processed_at": "2026-12-12"
+    },
+    "2130478100332917141": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@_____Dirt______",
+      "tweet_url": "https://x.com/_____Dirt______/status/2130478100332917141",
+      "processed_at": "2026-12-12"
+    },
+    "2131020609782235646": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Gdgtify",
+      "tweet_url": "https://x.com/Gdgtify/status/2131020609782235646",
+      "processed_at": "2026-12-12"
+    },
+    "2131368983618109572": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Stew_SoFresh",
+      "tweet_url": "https://x.com/Stew_SoFresh/status/2131368983618109572",
+      "processed_at": "2026-12-12"
+    },
+    "2130983628637409326": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@jauneclaude",
+      "tweet_url": "https://x.com/jauneclaude/status/2130983628637409326",
+      "processed_at": "2026-12-12"
+    },
+    "2131176134167691461": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Gdgtify",
+      "tweet_url": "https://x.com/Gdgtify/status/2131176134167691461",
+      "processed_at": "2026-12-12"
+    },
+    "2130806023518605485": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@SprytCrpt33",
+      "tweet_url": "https://x.com/SprytCrpt33/status/2130806023518605485",
+      "processed_at": "2026-12-12"
+    },
+    "2131743527893942528": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@ElevenCreative",
+      "tweet_url": "https://x.com/ElevenCreative/status/2131743527893942528",
+      "processed_at": "2026-12-12"
+    },
+    "2130650736467775721": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@zanoni",
+      "tweet_url": "https://x.com/zanoni/status/2130650736467775721",
+      "processed_at": "2026-12-12"
+    },
+    "2131115232672235799": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Gdgtify",
+      "tweet_url": "https://x.com/Gdgtify/status/2131115232672235799",
+      "processed_at": "2026-12-12"
+    },
+    "2131087666003452140": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Fable5AINEWS",
+      "tweet_url": "https://x.com/Fable5AINEWS/status/2131087666003452140",
+      "processed_at": "2026-12-12"
+    },
+    "2131055835656995208": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Nice_ToTf",
+      "tweet_url": "https://x.com/Nice_ToTf/status/2131055835656995208",
+      "processed_at": "2026-12-12"
+    },
+    "2131211114822152592": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Nishan0879",
+      "tweet_url": "https://x.com/Nishan0879/status/2131211114822152592",
+      "processed_at": "2026-12-12"
+    },
+    "2130504047459500429": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@davidpham_vh",
+      "tweet_url": "https://x.com/davidpham_vh/status/2130504047459500429",
+      "processed_at": "2026-12-12"
+    },
+    "2130706539279200423": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@HeyOz_AI",
+      "tweet_url": "https://x.com/HeyOz_AI/status/2130706539279200423",
+      "processed_at": "2026-12-12"
+    },
+    "2130839500750459072": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@youhiimxw",
+      "tweet_url": "https://x.com/youhiimxw/status/2130839500750459072",
+      "processed_at": "2026-12-12"
+    },
+    "2131483012239851720": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@wartech_ari",
+      "tweet_url": "https://x.com/wartech_ari/status/2131483012239851720",
+      "processed_at": "2026-12-12"
+    },
+    "2130670708003111051": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@LatentCut",
+      "tweet_url": "https://x.com/LatentCut/status/2130670708003111051",
+      "processed_at": "2026-12-12"
+    },
+    "2130424124073984498": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@TheodoreGrek",
+      "tweet_url": "https://x.com/TheodoreGrek/status/2130424124073984498",
+      "processed_at": "2026-12-12"
+    },
+    "2131404851288723649": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@heyitskevinai",
+      "tweet_url": "https://x.com/heyitskevinai/status/2131404851288723649",
+      "processed_at": "2026-12-12"
+    },
+    "2131171247836836025": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@asheem01",
+      "tweet_url": "https://x.com/asheem01/status/2131171247836836025",
+      "processed_at": "2026-12-12"
+    },
+    "2130739805227257983": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@_halshin",
+      "tweet_url": "https://x.com/_halshin/status/2130739805227257983",
+      "processed_at": "2026-12-12"
+    },
+    "2130992122794750196": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@blackbear_room",
+      "tweet_url": "https://x.com/blackbear_room/status/2130992122794750196",
+      "processed_at": "2026-12-12"
+    },
+    "2130364028698693911": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@thelastkannik",
+      "tweet_url": "https://x.com/thelastkannik/status/2130364028698693911",
+      "processed_at": "2026-12-12"
+    },
+    "2130453600354923006": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@ThePromptGeek",
+      "tweet_url": "https://x.com/ThePromptGeek/status/2130453600354923006",
+      "processed_at": "2026-12-12"
+    },
+    "2131745119250285047": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@FynCas",
+      "tweet_url": "https://x.com/FynCas/status/2131745119250285047",
+      "processed_at": "2026-12-12"
+    },
+    "2130645595161526736": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@tammyAIcreative",
+      "tweet_url": "https://x.com/tammyAIcreative/status/2130645595161526736",
+      "processed_at": "2026-12-12"
+    },
+    "2131230730705588254": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@vkchaudhary5",
+      "tweet_url": "https://x.com/vkchaudhary5/status/2131230730705588254",
+      "processed_at": "2026-12-12"
+    },
+    "2130350292956782975": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@pichalabs",
+      "tweet_url": "https://x.com/pichalabs/status/2130350292956782975",
+      "processed_at": "2026-12-12"
+    },
+    "2131280569623613641": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@SopFelix",
+      "tweet_url": "https://x.com/SopFelix/status/2131280569623613641",
+      "processed_at": "2026-12-12"
+    },
+    "2131456666440777733": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@DailyNeuron33",
+      "tweet_url": "https://x.com/DailyNeuron33/status/2131456666440777733",
+      "processed_at": "2026-12-12"
+    },
+    "2131330757063033114": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@ohren_ai",
+      "tweet_url": "https://x.com/ohren_ai/status/2131330757063033114",
+      "processed_at": "2026-12-12"
+    },
+    "2130530483931082888": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@hoangkimquoc_",
+      "tweet_url": "https://x.com/hoangkimquoc_/status/2130530483931082888",
+      "processed_at": "2026-12-12"
+    },
+    "2131459792191258943": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@brotherdannyboy",
+      "tweet_url": "https://x.com/brotherdannyboy/status/2131459792191258943",
+      "processed_at": "2026-12-12"
+    },
+    "2131319525916512504": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@SiliconMetab",
+      "tweet_url": "https://x.com/SiliconMetab/status/2131319525916512504",
+      "processed_at": "2026-12-12"
+    },
+    "2130735698944868620": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@JcsSsii",
+      "tweet_url": "https://x.com/JcsSsii/status/2130735698944868620",
+      "processed_at": "2026-12-12"
+    },
+    "2131156413300814327": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@wking_leo",
+      "tweet_url": "https://x.com/wking_leo/status/2131156413300814327",
+      "processed_at": "2026-12-12"
+    },
+    "2131290868216983897": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@hiapi_ai",
+      "tweet_url": "https://x.com/hiapi_ai/status/2131290868216983897",
+      "processed_at": "2026-12-12"
+    },
+    "2130359915789046167": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Signaltomove",
+      "tweet_url": "https://x.com/Signaltomove/status/2130359915789046167",
+      "processed_at": "2026-12-12"
+    },
+    "2131275339825635522": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@pikashoo83",
+      "tweet_url": "https://x.com/pikashoo83/status/2131275339825635522",
+      "processed_at": "2026-12-12"
+    },
+    "2131094385261785102": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@edsonnoyola",
+      "tweet_url": "https://x.com/edsonnoyola/status/2131094385261785102",
+      "processed_at": "2026-12-12"
+    },
+    "2131063910937870479": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@adriensusini",
+      "tweet_url": "https://x.com/adriensusini/status/2131063910937870479",
+      "processed_at": "2026-12-12"
+    },
+    "2131227947449319591": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@gmartidesign",
+      "tweet_url": "https://x.com/gmartidesign/status/2131227947449319591",
+      "processed_at": "2026-12-12"
+    },
+    "2130611053646033376": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Mortisiek0",
+      "tweet_url": "https://x.com/Mortisiek0/status/2130611053646033376",
+      "processed_at": "2026-12-12"
+    },
+    "2131163638689902798": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@erikstrandai",
+      "tweet_url": "https://x.com/erikstrandai/status/2131163638689902798",
+      "processed_at": "2026-12-12"
+    },
+    "2131500093870092736": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@BeeatriceAI",
+      "tweet_url": "https://x.com/BeeatriceAI/status/2131500093870092736",
+      "processed_at": "2026-12-12"
+    },
+    "2130871291351880010": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@TransbordoAI",
+      "tweet_url": "https://x.com/TransbordoAI/status/2130871291351880010",
+      "processed_at": "2026-12-12"
+    },
+    "2131215342710194259": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@ImagvioAI",
+      "tweet_url": "https://x.com/ImagvioAI/status/2131215342710194259",
+      "processed_at": "2026-12-12"
+    },
+    "2131079490788794383": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@Borjigin_Mahgal",
+      "tweet_url": "https://x.com/Borjigin_Mahgal/status/2131079490788794383",
+      "processed_at": "2026-12-12"
+    },
+    "2131170681215991845": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@ByteAlloy",
+      "tweet_url": "https://x.com/ByteAlloy/status/2131170681215991845",
+      "processed_at": "2026-12-12"
+    },
+    "2131021615638954344": {
+      "status": "rejected",
+      "reason": "not_selected_or_incomplete_prompt",
+      "author_handle": "@SilvaSethquol",
+      "tweet_url": "https://x.com/SilvaSethquol/status/2131021615638954344",
+      "processed_at": "2026-12-12"
+    }
+  }
+}

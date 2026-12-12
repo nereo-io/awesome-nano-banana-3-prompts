@@ -1,0 +1,23 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Environment & Secrets (never commit)
+.env
+.env.*
+*.pem
+*.key
+
+# Internal Strategy / Launch Checklists (never publish)
+LAUNCH_CHECKLIST.md
+*LAUNCH_CHECKLIST*.md
+
+# Python / Node caches & logs
+__pycache__/
+*.pyc
+node_modules/
+*.log
