@@ -6,7 +6,7 @@ X コミュニティで話題の **Nano Banana 3** プロンプトをプレビ�
 
 **[Nereo で Nano Banana 3 をオンライン体験 →](https://www.nereo.io/ja/nano-banana-3?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_nano_banana_3)** · [Nereo AI 画像生成ワークスペースを開く](https://www.nereo.io/ja/image-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_nano_banana_3)
 
-**56** 件の厳選事例 · **7** カテゴリ · 更新日：**2026-12-15** · ライセンス：**CC BY 4.0**
+**57** 件の厳選事例 · **7** カテゴリ · 更新日：**2026-12-15** · ライセンス：**CC BY 4.0**
 
 ## 目次
 
@@ -14,7 +14,7 @@ X コミュニティで話題の **Nano Banana 3** プロンプトをプレビ�
 - [プロンプト実例一覧](#プロンプト実例一覧)
   - [EC・プロダクト撮影 (7)](#ecプロダクト撮影-7)
   - [ポスター・タイポグラフィ (11)](#ポスタータイポグラフィ-11)
-  - [ポートレート・エディトリアル (13)](#ポートレートエディトリアル-13)
+  - [ポートレート・エディトリアル (14)](#ポートレートエディトリアル-14)
   - [ゲーム・アニメ・Live2D (8)](#ゲームアニメlive2d-8)
   - [UI・インフォグラフィック・図解 (4)](#uiインフォグラフィック図解-4)
   - [キャラクター一貫性・三面図 (5)](#キャラクター一貫性三面図-5)
@@ -1181,7 +1181,7 @@ Portrait 4:5 composition. Maintain strong facial resemblance to the uploaded ref
 - **原作者:** [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2132390490477896119) · いいね：59 · 閲覧数：4,522
 - **[このプロンプトを Nereo で試す →](https://www.nereo.io/ja/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-051-vintage-christmas-greeting-card-couple)**
 
-### ポートレート・エディトリアル (13)
+### ポートレート・エディトリアル (14)
 
 #### 1. ローキー高級メンズファッション・バーガンディサングラスポートレート
 
@@ -1576,6 +1576,34 @@ A medium editorial portrait of a young adult male centered and angled at a 45-de
 
 - **原作者:** [@pictsbyai](https://x.com/pictsbyai/status/2132389630251270152) · いいね：56 · 閲覧数：1,088
 - **[このプロンプトを Nereo で試す →](https://www.nereo.io/ja/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-055-dark-academia-burgundy-door-portrait)**
+
+#### 14. 伝統的四合院回廊の黄色花柄チャイナドレス 35mm 自然光ポートレート
+
+![伝統的四合院回廊の黄色花柄チャイナドレス 35mm 自然光ポートレート](assets/cases/nb3-057-siheyuan-courtyard-floral-cheongsam-portrait.webp)
+
+**プロンプト:**
+
+```text
+A professional studio photograph of a young woman with long brown hair, pale skin tone, standing gracefully,  three quarters body shot against a traditional Siheyuan courtyard veranda, raised wooden deck edge.
+
+Subject:
+Stunning, 20-year-old adult woman, Korean idol facial features, pronounced hourglass silhouette
+
+A naturally refined, proportionately nose with a smooth, softly rounded, subtly full, and delicately defined, with gentle curvature and natural volume.
+
+She is wearing a form-fitting, sleeveless yellow cheongsam dress featuring a detailed floral pattern, a keyhole cutout at the neckline to bust, and black trim. Soft, warm indoor lighting casts gentle shadows, highlighting her features.  
+
+The composition is a three quarters body shot, emphasizing her pose and attire with a shallow depth of field.
+
+Sony A7R IV photography, 35mm lens, natural perspective, clean aesthetic, bright and airy composition.
+
+sharp focus, natural skin texture, 
+
+not illustration, not anime, not 3D rendering, no AI skin. No distorted anatomy
+```
+
+- **原作者:** [@tealdog2](https://x.com/tealdog2/status/2132879190844465492) · いいね：32 · 閲覧数：881
+- **[このプロンプトを Nereo で試す →](https://www.nereo.io/ja/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-057-siheyuan-courtyard-floral-cheongsam-portrait)**
 
 ### ゲーム・アニメ・Live2D (8)
 

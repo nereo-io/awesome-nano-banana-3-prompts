@@ -6,7 +6,7 @@ Curated, high-engagement **Nano Banana 3** prompts with real visual previews, re
 
 **[Try Nano Banana 3 Online on Nereo →](https://www.nereo.io/nano-banana-3?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_nano_banana_3)** · [Open Nereo AI Image Workspace](https://www.nereo.io/image-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_nano_banana_3)
 
-**56** curated cases across **7** categories · Updated **2026-12-15** · License: **CC BY 4.0**
+**57** curated cases across **7** categories · Updated **2026-12-15** · License: **CC BY 4.0**
 
 ## Table of Contents
 
@@ -14,7 +14,7 @@ Curated, high-engagement **Nano Banana 3** prompts with real visual previews, re
 - [Curated Prompt Gallery](#curated-prompt-gallery)
   - [E-commerce & Product (7)](#e-commerce-product-7)
   - [Poster & Typography (11)](#poster-typography-11)
-  - [Portrait & Editorial (13)](#portrait-editorial-13)
+  - [Portrait & Editorial (14)](#portrait-editorial-14)
   - [Game, Anime & Live2D (8)](#game-anime-live2d-8)
   - [UI, Infographic & Diagram (4)](#ui-infographic-diagram-4)
   - [Character Consistency & Multi-View (5)](#character-consistency-multi-view-5)
@@ -1181,7 +1181,7 @@ Portrait 4:5 composition. Maintain strong facial resemblance to the uploaded ref
 - **Original Creator:** [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2132390490477896119) · Likes: 59 · Views: 4,522
 - **[Try this prompt on Nereo →](https://www.nereo.io/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-051-vintage-christmas-greeting-card-couple)**
 
-### Portrait & Editorial (13)
+### Portrait & Editorial (14)
 
 #### 1. Low-Key Luxury Menswear Portrait with Burgundy Lenses
 
@@ -1576,6 +1576,34 @@ A medium editorial portrait of a young adult male centered and angled at a 45-de
 
 - **Original Creator:** [@pictsbyai](https://x.com/pictsbyai/status/2132389630251270152) · Likes: 56 · Views: 1,088
 - **[Try this prompt on Nereo →](https://www.nereo.io/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-055-dark-academia-burgundy-door-portrait)**
+
+#### 14. Siheyuan Courtyard Veranda Floral Cheongsam Portrait (35mm)
+
+![Siheyuan Courtyard Veranda Floral Cheongsam Portrait (35mm)](assets/cases/nb3-057-siheyuan-courtyard-floral-cheongsam-portrait.webp)
+
+**Prompt:**
+
+```text
+A professional studio photograph of a young woman with long brown hair, pale skin tone, standing gracefully,  three quarters body shot against a traditional Siheyuan courtyard veranda, raised wooden deck edge.
+
+Subject:
+Stunning, 20-year-old adult woman, Korean idol facial features, pronounced hourglass silhouette
+
+A naturally refined, proportionately nose with a smooth, softly rounded, subtly full, and delicately defined, with gentle curvature and natural volume.
+
+She is wearing a form-fitting, sleeveless yellow cheongsam dress featuring a detailed floral pattern, a keyhole cutout at the neckline to bust, and black trim. Soft, warm indoor lighting casts gentle shadows, highlighting her features.  
+
+The composition is a three quarters body shot, emphasizing her pose and attire with a shallow depth of field.
+
+Sony A7R IV photography, 35mm lens, natural perspective, clean aesthetic, bright and airy composition.
+
+sharp focus, natural skin texture, 
+
+not illustration, not anime, not 3D rendering, no AI skin. No distorted anatomy
+```
+
+- **Original Creator:** [@tealdog2](https://x.com/tealdog2/status/2132879190844465492) · Likes: 32 · Views: 881
+- **[Try this prompt on Nereo →](https://www.nereo.io/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-057-siheyuan-courtyard-floral-cheongsam-portrait)**
 
 ### Game, Anime & Live2D (8)
 

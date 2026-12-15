@@ -6,7 +6,7 @@
 
 **[Попробовать Nano Banana 3 онлайн в Nereo →](https://www.nereo.io/ru/nano-banana-3?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_nano_banana_3)** · [Открыть генератор изображений Nereo](https://www.nereo.io/ru/image-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_nano_banana_3)
 
-**56** отобранных кейсов · **7** категорий · Обновлено: **2026-12-15** · Лицензия: **CC BY 4.0**
+**57** отобранных кейсов · **7** категорий · Обновлено: **2026-12-15** · Лицензия: **CC BY 4.0**
 
 ## Содержание
 
@@ -14,7 +14,7 @@
 - [Галерея промптов](#галерея-промптов)
   - [E-commerce и предметная съёмка (7)](#e-commerce-и-предметная-съёмка-7)
   - [Постеры и типографика (11)](#постеры-и-типографика-11)
-  - [Портретная и журнальная съёмка (13)](#портретная-и-журнальная-съёмка-13)
+  - [Портретная и журнальная съёмка (14)](#портретная-и-журнальная-съёмка-14)
   - [Игры, аниме и Live2D (8)](#игры-аниме-и-live2d-8)
   - [UI, инфографика и схемы (4)](#ui-инфографика-и-схемы-4)
   - [Консистентность персонажей и ракурсы (5)](#консистентность-персонажей-и-ракурсы-5)
@@ -1181,7 +1181,7 @@ Portrait 4:5 composition. Maintain strong facial resemblance to the uploaded ref
 - **Автор оригинала:** [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2132390490477896119) · Лайки: 59 · Просмотры: 4,522
 - **[Запустить этот промпт в Nereo →](https://www.nereo.io/ru/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-051-vintage-christmas-greeting-card-couple)**
 
-### Портретная и журнальная съёмка (13)
+### Портретная и журнальная съёмка (14)
 
 #### 1. Люксовый мужской портрет в низком ключе с бордовыми очками
 
@@ -1576,6 +1576,34 @@ A medium editorial portrait of a young adult male centered and angled at a 45-de
 
 - **Автор оригинала:** [@pictsbyai](https://x.com/pictsbyai/status/2132389630251270152) · Лайки: 56 · Просмотры: 1,088
 - **[Запустить этот промпт в Nereo →](https://www.nereo.io/ru/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-055-dark-academia-burgundy-door-portrait)**
+
+#### 14. Портрет 35 мм в жёлтом цветочном ципао в традиционном дворике сыхэюань
+
+![Портрет 35 мм в жёлтом цветочном ципао в традиционном дворике сыхэюань](assets/cases/nb3-057-siheyuan-courtyard-floral-cheongsam-portrait.webp)
+
+**Промпт:**
+
+```text
+A professional studio photograph of a young woman with long brown hair, pale skin tone, standing gracefully,  three quarters body shot against a traditional Siheyuan courtyard veranda, raised wooden deck edge.
+
+Subject:
+Stunning, 20-year-old adult woman, Korean idol facial features, pronounced hourglass silhouette
+
+A naturally refined, proportionately nose with a smooth, softly rounded, subtly full, and delicately defined, with gentle curvature and natural volume.
+
+She is wearing a form-fitting, sleeveless yellow cheongsam dress featuring a detailed floral pattern, a keyhole cutout at the neckline to bust, and black trim. Soft, warm indoor lighting casts gentle shadows, highlighting her features.  
+
+The composition is a three quarters body shot, emphasizing her pose and attire with a shallow depth of field.
+
+Sony A7R IV photography, 35mm lens, natural perspective, clean aesthetic, bright and airy composition.
+
+sharp focus, natural skin texture, 
+
+not illustration, not anime, not 3D rendering, no AI skin. No distorted anatomy
+```
+
+- **Автор оригинала:** [@tealdog2](https://x.com/tealdog2/status/2132879190844465492) · Лайки: 32 · Просмотры: 881
+- **[Запустить этот промпт в Nereo →](https://www.nereo.io/ru/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-057-siheyuan-courtyard-floral-cheongsam-portrait)**
 
 ### Игры, аниме и Live2D (8)
 

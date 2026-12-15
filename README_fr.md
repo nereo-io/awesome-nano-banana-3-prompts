@@ -6,7 +6,7 @@ Sélection de prompts **Nano Banana 3** issus de la communauté X avec aperçus 
 
 **[Essayer Nano Banana 3 en ligne sur Nereo →](https://www.nereo.io/fr/nano-banana-3?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_nano_banana_3)** · [Ouvrir l'espace image Nereo](https://www.nereo.io/fr/image-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_nano_banana_3)
 
-**56** cas sélectionnés dans **7** catégories · Mis à jour le **2026-12-15** · Licence : **CC BY 4.0**
+**57** cas sélectionnés dans **7** catégories · Mis à jour le **2026-12-15** · Licence : **CC BY 4.0**
 
 ## Table des matières
 
@@ -14,7 +14,7 @@ Sélection de prompts **Nano Banana 3** issus de la communauté X avec aperçus 
 - [Galerie de Prompts](#galerie-de-prompts)
   - [E-commerce et Produits (7)](#e-commerce-et-produits-7)
   - [Affiches et Typographie (11)](#affiches-et-typographie-11)
-  - [Portrait et Éditorial (13)](#portrait-et-éditorial-13)
+  - [Portrait et Éditorial (14)](#portrait-et-éditorial-14)
   - [Jeux, Anime et Live2D (8)](#jeux-anime-et-live2d-8)
   - [UI, Infographies et Diagrammes (4)](#ui-infographies-et-diagrammes-4)
   - [Cohérence de Personnage et Multi-vues (5)](#cohérence-de-personnage-et-multi-vues-5)
@@ -1181,7 +1181,7 @@ Portrait 4:5 composition. Maintain strong facial resemblance to the uploaded ref
 - **Créateur original:** [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2132390490477896119) · J'aime : 59 · Vues : 4,522
 - **[Tester ce prompt sur Nereo →](https://www.nereo.io/fr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-051-vintage-christmas-greeting-card-couple)**
 
-### Portrait et Éditorial (13)
+### Portrait et Éditorial (14)
 
 #### 1. Portrait mode homme low-key aux lunettes bordeaux translucides
 
@@ -1576,6 +1576,34 @@ A medium editorial portrait of a young adult male centered and angled at a 45-de
 
 - **Créateur original:** [@pictsbyai](https://x.com/pictsbyai/status/2132389630251270152) · J'aime : 56 · Vues : 1,088
 - **[Tester ce prompt sur Nereo →](https://www.nereo.io/fr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-055-dark-academia-burgundy-door-portrait)**
+
+#### 14. Portrait 35mm en qipao floral jaune dans une cour traditionnelle Siheyuan
+
+![Portrait 35mm en qipao floral jaune dans une cour traditionnelle Siheyuan](assets/cases/nb3-057-siheyuan-courtyard-floral-cheongsam-portrait.webp)
+
+**Prompt:**
+
+```text
+A professional studio photograph of a young woman with long brown hair, pale skin tone, standing gracefully,  three quarters body shot against a traditional Siheyuan courtyard veranda, raised wooden deck edge.
+
+Subject:
+Stunning, 20-year-old adult woman, Korean idol facial features, pronounced hourglass silhouette
+
+A naturally refined, proportionately nose with a smooth, softly rounded, subtly full, and delicately defined, with gentle curvature and natural volume.
+
+She is wearing a form-fitting, sleeveless yellow cheongsam dress featuring a detailed floral pattern, a keyhole cutout at the neckline to bust, and black trim. Soft, warm indoor lighting casts gentle shadows, highlighting her features.  
+
+The composition is a three quarters body shot, emphasizing her pose and attire with a shallow depth of field.
+
+Sony A7R IV photography, 35mm lens, natural perspective, clean aesthetic, bright and airy composition.
+
+sharp focus, natural skin texture, 
+
+not illustration, not anime, not 3D rendering, no AI skin. No distorted anatomy
+```
+
+- **Créateur original:** [@tealdog2](https://x.com/tealdog2/status/2132879190844465492) · J'aime : 32 · Vues : 881
+- **[Tester ce prompt sur Nereo →](https://www.nereo.io/fr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-057-siheyuan-courtyard-floral-cheongsam-portrait)**
 
 ### Jeux, Anime et Live2D (8)
 

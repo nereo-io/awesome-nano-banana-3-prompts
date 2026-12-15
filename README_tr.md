@@ -6,7 +6,7 @@ X topluluğundan seçilmiş **Nano Banana 3** istemleri, gerçek önizleme görs
 
 **[Nano Banana 3 Modelini Nereo'da Çevrimiçi Dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_nano_banana_3)** · [Nereo Yapay Zeka Görsel Alanını Aç](https://www.nereo.io/tr/image-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_nano_banana_3)
 
-**7** kategoride **56** seçkin örnek · Güncelleme: **2026-12-15** · Lisans: **CC BY 4.0**
+**7** kategoride **57** seçkin örnek · Güncelleme: **2026-12-15** · Lisans: **CC BY 4.0**
 
 ## İçindekiler
 
@@ -14,7 +14,7 @@ X topluluğundan seçilmiş **Nano Banana 3** istemleri, gerçek önizleme görs
 - [Seçkin İstem Galerisi](#seçkin-i̇stem-galerisi)
   - [E-ticaret ve Ürün Fotoğrafçılığı (7)](#e-ticaret-ve-ürün-fotoğrafçılığı-7)
   - [Poster ve Tipografi (11)](#poster-ve-tipografi-11)
-  - [Portre ve Editoryal (13)](#portre-ve-editoryal-13)
+  - [Portre ve Editoryal (14)](#portre-ve-editoryal-14)
   - [Oyun, Anime ve Live2D (8)](#oyun-anime-ve-live2d-8)
   - [UI, İnfografik ve Diyagramlar (4)](#ui-i̇nfografik-ve-diyagramlar-4)
   - [Karakter Tutarlılığı ve Çoklu Açı (5)](#karakter-tutarlılığı-ve-çoklu-açı-5)
@@ -1181,7 +1181,7 @@ Portrait 4:5 composition. Maintain strong facial resemblance to the uploaded ref
 - **Orijinal Yazar:** [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2132390490477896119) · Beğeni: 59 · Görüntülenme: 4,522
 - **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-051-vintage-christmas-greeting-card-couple)**
 
-### Portre ve Editoryal (13)
+### Portre ve Editoryal (14)
 
 #### 1. Bordo Yarı Şeffaf Gözlüklü Low-Key Lüks Erkek Portresi
 
@@ -1576,6 +1576,34 @@ A medium editorial portrait of a young adult male centered and angled at a 45-de
 
 - **Orijinal Yazar:** [@pictsbyai](https://x.com/pictsbyai/status/2132389630251270152) · Beğeni: 56 · Görüntülenme: 1,088
 - **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-055-dark-academia-burgundy-door-portrait)**
+
+#### 14. Geleneksel Siheyuan Avlusunda Sarı Çiçekli Çipao 35mm Portre
+
+![Geleneksel Siheyuan Avlusunda Sarı Çiçekli Çipao 35mm Portre](assets/cases/nb3-057-siheyuan-courtyard-floral-cheongsam-portrait.webp)
+
+**İstem (Prompt):**
+
+```text
+A professional studio photograph of a young woman with long brown hair, pale skin tone, standing gracefully,  three quarters body shot against a traditional Siheyuan courtyard veranda, raised wooden deck edge.
+
+Subject:
+Stunning, 20-year-old adult woman, Korean idol facial features, pronounced hourglass silhouette
+
+A naturally refined, proportionately nose with a smooth, softly rounded, subtly full, and delicately defined, with gentle curvature and natural volume.
+
+She is wearing a form-fitting, sleeveless yellow cheongsam dress featuring a detailed floral pattern, a keyhole cutout at the neckline to bust, and black trim. Soft, warm indoor lighting casts gentle shadows, highlighting her features.  
+
+The composition is a three quarters body shot, emphasizing her pose and attire with a shallow depth of field.
+
+Sony A7R IV photography, 35mm lens, natural perspective, clean aesthetic, bright and airy composition.
+
+sharp focus, natural skin texture, 
+
+not illustration, not anime, not 3D rendering, no AI skin. No distorted anatomy
+```
+
+- **Orijinal Yazar:** [@tealdog2](https://x.com/tealdog2/status/2132879190844465492) · Beğeni: 32 · Görüntülenme: 881
+- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-057-siheyuan-courtyard-floral-cheongsam-portrait)**
 
 ### Oyun, Anime ve Live2D (8)
 

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T21:05:48Z",
+  "updated_at": "2026-12-15T23:13:18Z",
   "tweet_ids": [
     "2130181131735859646",
     "2130184563087347898",
@@ -463,7 +463,8 @@
     "2132827176395530725",
     "2132833264796840037",
     "2132855361895809352",
-    "2132858716483649544"
+    "2132858716483649544",
+    "2132879190844465492"
   ],
   "records": {
     "2131158061243105457": {
@@ -3637,6 +3638,13 @@
       "case_id": "nb3-056-christmas-turtle-doves-impasto-relief",
       "author_handle": "@SethCritchley",
       "tweet_url": "https://x.com/SethCritchley/status/2132827176395530725",
+      "processed_at": "2026-12-15"
+    },
+    "2132879190844465492": {
+      "status": "accepted",
+      "case_id": "nb3-057-siheyuan-courtyard-floral-cheongsam-portrait",
+      "author_handle": "@tealdog2",
+      "tweet_url": "https://x.com/tealdog2/status/2132879190844465492",
       "processed_at": "2026-12-15"
     }
   }

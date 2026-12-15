@@ -6,7 +6,7 @@ X 커뮤니티에서 검증된 **Nano Banana 3** 고퀄리티 프롬프트와 �
 
 **[Nereo에서 Nano Banana 3 온라인 체험하기 →](https://www.nereo.io/ko/nano-banana-3?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_nano_banana_3)** · [Nereo AI 이미지 워크스페이스 열기](https://www.nereo.io/ko/image-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_nano_banana_3)
 
-총 **56**개 엄선 사례 · **7**개 카테고리 · 업데이트: **2026-12-15** · 라이선스: **CC BY 4.0**
+총 **57**개 엄선 사례 · **7**개 카테고리 · 업데이트: **2026-12-15** · 라이선스: **CC BY 4.0**
 
 ## 목차
 
@@ -14,7 +14,7 @@ X 커뮤니티에서 검증된 **Nano Banana 3** 고퀄리티 프롬프트와 �
 - [엄선 프롬프트 갤러리](#엄선-프롬프트-갤러리)
   - [이커머스 & 제품 사진 (7)](#이커머스-제품-사진-7)
   - [포스터 & 타이포그래피 (11)](#포스터-타이포그래피-11)
-  - [인물 & 에디토리얼 (13)](#인물-에디토리얼-13)
+  - [인물 & 에디토리얼 (14)](#인물-에디토리얼-14)
   - [게임, 애니메이션 & Live2D (8)](#게임-애니메이션-live2d-8)
   - [UI, 인포그래픽 & 다이어그램 (4)](#ui-인포그래픽-다이어그램-4)
   - [캐릭터 일관성 & 멀티뷰 (5)](#캐릭터-일관성-멀티뷰-5)
@@ -1181,7 +1181,7 @@ Portrait 4:5 composition. Maintain strong facial resemblance to the uploaded ref
 - **원작자:** [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2132390490477896119) · 좋아요: 59 · 조회수: 4,522
 - **[Nereo에서 이 프롬프트 실행 →](https://www.nereo.io/ko/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-051-vintage-christmas-greeting-card-couple)**
 
-### 인물 & 에디토리얼 (13)
+### 인물 & 에디토리얼 (14)
 
 #### 1. 로우키 럭셔리 남성 패션 버건디 선글라스 포트레이트
 
@@ -1576,6 +1576,34 @@ A medium editorial portrait of a young adult male centered and angled at a 45-de
 
 - **원작자:** [@pictsbyai](https://x.com/pictsbyai/status/2132389630251270152) · 좋아요: 56 · 조회수: 1,088
 - **[Nereo에서 이 프롬프트 실행 →](https://www.nereo.io/ko/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-055-dark-academia-burgundy-door-portrait)**
+
+#### 14. 전통 사합원 회랑 노란 플로럴 치파오 35mm 자연광 인물 사진
+
+![전통 사합원 회랑 노란 플로럴 치파오 35mm 자연광 인물 사진](assets/cases/nb3-057-siheyuan-courtyard-floral-cheongsam-portrait.webp)
+
+**프롬프트:**
+
+```text
+A professional studio photograph of a young woman with long brown hair, pale skin tone, standing gracefully,  three quarters body shot against a traditional Siheyuan courtyard veranda, raised wooden deck edge.
+
+Subject:
+Stunning, 20-year-old adult woman, Korean idol facial features, pronounced hourglass silhouette
+
+A naturally refined, proportionately nose with a smooth, softly rounded, subtly full, and delicately defined, with gentle curvature and natural volume.
+
+She is wearing a form-fitting, sleeveless yellow cheongsam dress featuring a detailed floral pattern, a keyhole cutout at the neckline to bust, and black trim. Soft, warm indoor lighting casts gentle shadows, highlighting her features.  
+
+The composition is a three quarters body shot, emphasizing her pose and attire with a shallow depth of field.
+
+Sony A7R IV photography, 35mm lens, natural perspective, clean aesthetic, bright and airy composition.
+
+sharp focus, natural skin texture, 
+
+not illustration, not anime, not 3D rendering, no AI skin. No distorted anatomy
+```
+
+- **원작자:** [@tealdog2](https://x.com/tealdog2/status/2132879190844465492) · 좋아요: 32 · 조회수: 881
+- **[Nereo에서 이 프롬프트 실행 →](https://www.nereo.io/ko/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-057-siheyuan-courtyard-floral-cheongsam-portrait)**
 
 ### 게임, 애니메이션 & Live2D (8)
 

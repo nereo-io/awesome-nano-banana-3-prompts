@@ -2836,6 +2836,56 @@
           "title": "Noel İki Kumru Heykelsi İmpasto Spatula Yağlı Boya Rölyefi"
         }
       }
+    },
+    {
+      "id": "nb3-057-siheyuan-courtyard-floral-cheongsam-portrait",
+      "title": "Siheyuan Courtyard Veranda Floral Cheongsam Portrait (35mm)",
+      "category": "Portrait & Editorial",
+      "prompt": "A professional studio photograph of a young woman with long brown hair, pale skin tone, standing gracefully,  three quarters body shot against a traditional Siheyuan courtyard veranda, raised wooden deck edge.\n\nSubject:\nStunning, 20-year-old adult woman, Korean idol facial features, pronounced hourglass silhouette\n\nA naturally refined, proportionately nose with a smooth, softly rounded, subtly full, and delicately defined, with gentle curvature and natural volume.\n\nShe is wearing a form-fitting, sleeveless yellow cheongsam dress featuring a detailed floral pattern, a keyhole cutout at the neckline to bust, and black trim. Soft, warm indoor lighting casts gentle shadows, highlighting her features.  \n\nThe composition is a three quarters body shot, emphasizing her pose and attire with a shallow depth of field.\n\nSony A7R IV photography, 35mm lens, natural perspective, clean aesthetic, bright and airy composition.\n\nsharp focus, natural skin texture, \n\nnot illustration, not anime, not 3D rendering, no AI skin. No distorted anatomy",
+      "placeholders": [],
+      "author_handle": "@tealdog2",
+      "tweet_url": "https://x.com/tealdog2/status/2132879190844465492",
+      "media_local": "assets/cases/nb3-057-siheyuan-courtyard-floral-cheongsam-portrait.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/cases/nb3-057-siheyuan-courtyard-floral-cheongsam-portrait.webp",
+      "likes": 32,
+      "views": 881,
+      "added_at": "2026-12-16",
+      "model": "nano-banana-3",
+      "source_media_url": "https://pbs.twimg.com/media/HZmCTbSaoAAhok4.jpg",
+      "aspect_ratio": "2:3",
+      "notes": "Sony A7R IV 35mm natural courtyard veranda lighting with intricate carved woodwork and floral silk texture.",
+      "i18n": {
+        "zh-CN": {
+          "title": "传统四合院雕花游廊淡黄碎花旗袍 35mm 自然光人像"
+        },
+        "zh-TW": {
+          "title": "傳統四合院雕花遊廊淡黃碎花旗袍 35mm 自然光人像"
+        },
+        "ja": {
+          "title": "伝統的四合院回廊の黄色花柄チャイナドレス 35mm 自然光ポートレート"
+        },
+        "ko": {
+          "title": "전통 사합원 회랑 노란 플로럴 치파오 35mm 자연광 인물 사진"
+        },
+        "es": {
+          "title": "Retrato 35mm con qipao floral amarillo en patio tradicional Siheyuan"
+        },
+        "pt": {
+          "title": "Retrato 35mm com qipao floral amarelo em pátio tradicional Siheyuan"
+        },
+        "de": {
+          "title": "35mm-Porträt im gelben geblümten Qipao im traditionellen Siheyuan-Innenhof"
+        },
+        "fr": {
+          "title": "Portrait 35mm en qipao floral jaune dans une cour traditionnelle Siheyuan"
+        },
+        "ru": {
+          "title": "Портрет 35 мм в жёлтом цветочном ципао в традиционном дворике сыхэюань"
+        },
+        "tr": {
+          "title": "Geleneksel Siheyuan Avlusunda Sarı Çiçekli Çipao 35mm Portre"
+        }
+      }
     }
   ]
 }
