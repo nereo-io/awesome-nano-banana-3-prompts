@@ -4,7 +4,7 @@ All prompts and preview images curated in this repository are credited to their 
 
 > Run these prompts online with [Nano Banana 3 on Nereo](https://www.nereo.io/nano-banana-3?utm_source=github&utm_medium=credits&utm_campaign=oss_nano_banana_3).
 
-Total curated cases: **55** · Unique creators: **41**
+Total curated cases: **56** · Unique creators: **42**
 
 | Creator | X Profile | Cases | Featured Post |
 |---|---|---:|---|
@@ -44,6 +44,7 @@ Total curated cases: **55** · Unique creators: **41**
 | `@RizwanAly07` | [https://x.com/RizwanAly07](https://x.com/RizwanAly07) | 1 | [Monochrome Sports Editorial with Negative-Space Type](https://x.com/RizwanAly07/status/2131362343640830214) |
 | `@saniaspeaks_` | [https://x.com/saniaspeaks_](https://x.com/saniaspeaks_) | 1 | [1990s European 35mm Street-Fashion Editorial on Vintage Car](https://x.com/saniaspeaks_/status/2131605273102127389) |
 | `@Satori_btc` | [https://x.com/Satori_btc](https://x.com/Satori_btc) | 1 | [Candid 35mm Direct-Flash Apartment Puppy Snapshot](https://x.com/Satori_btc/status/2132432422084243486) |
+| `@SethCritchley` | [https://x.com/SethCritchley](https://x.com/SethCritchley) | 1 | [Christmas Two Turtle Doves Sculptural Impasto Relief Art](https://x.com/SethCritchley/status/2132827176395530725) |
 | `@ShamsAmin56` | [https://x.com/ShamsAmin56](https://x.com/ShamsAmin56) | 1 | [Unretouched Documentary Extreme Close-Up (Hasselblad 90mm)](https://x.com/ShamsAmin56/status/2130975816670687258) |
 | `@TeslaFanNewsX` | [https://x.com/TeslaFanNewsX](https://x.com/TeslaFanNewsX) | 1 | [One-Shot Transparent Cutout + 3 E-Commerce Studio Shots](https://x.com/TeslaFanNewsX/status/2130353009989234771) |
 | `@weiinberg` | [https://x.com/weiinberg](https://x.com/weiinberg) | 1 | [35mm Direct-Flash Night Paparazzi River Bridge Portrait](https://x.com/weiinberg/status/2131745185940083115) |

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T07:20:09Z",
+  "updated_at": "2026-12-15T21:05:48Z",
   "tweet_ids": [
     "2130181131735859646",
     "2130184563087347898",
@@ -454,7 +454,16 @@
     "2132555373244784676",
     "2132557612231045151",
     "2132584670189809804",
-    "2132602683765006651"
+    "2132602683765006651",
+    "2132759134261178465",
+    "2132778412117041392",
+    "2132791931470234088",
+    "2132809048554893631",
+    "2132827036502642898",
+    "2132827176395530725",
+    "2132833264796840037",
+    "2132855361895809352",
+    "2132858716483649544"
   ],
   "records": {
     "2131158061243105457": {
@@ -3581,6 +3590,53 @@
     "2132602683765006651": {
       "status": "rejected",
       "reason": "no_complete_prompt_or_promo_or_video_or_trademark",
+      "processed_at": "2026-12-15"
+    },
+    "2132778412117041392": {
+      "status": "rejected",
+      "reason": "promo_video_no_complete_prompt",
+      "processed_at": "2026-12-15"
+    },
+    "2132809048554893631": {
+      "status": "rejected",
+      "reason": "promo_video_no_prompt",
+      "processed_at": "2026-12-15"
+    },
+    "2132759134261178465": {
+      "status": "rejected",
+      "reason": "suggestive_selfie_filtered",
+      "processed_at": "2026-12-15"
+    },
+    "2132791931470234088": {
+      "status": "rejected",
+      "reason": "comment_prompt_dm_bait",
+      "processed_at": "2026-12-15"
+    },
+    "2132827036502642898": {
+      "status": "rejected",
+      "reason": "repo_list_video_no_prompt",
+      "processed_at": "2026-12-15"
+    },
+    "2132855361895809352": {
+      "status": "rejected",
+      "reason": "repo_list_video_no_prompt",
+      "processed_at": "2026-12-15"
+    },
+    "2132833264796840037": {
+      "status": "rejected",
+      "reason": "oversized_non_reusable_suggestive_edit_prompt",
+      "processed_at": "2026-12-15"
+    },
+    "2132858716483649544": {
+      "status": "rejected",
+      "reason": "video_showcase_no_prompt",
+      "processed_at": "2026-12-15"
+    },
+    "2132827176395530725": {
+      "status": "accepted",
+      "case_id": "nb3-056-christmas-turtle-doves-impasto-relief",
+      "author_handle": "@SethCritchley",
+      "tweet_url": "https://x.com/SethCritchley/status/2132827176395530725",
       "processed_at": "2026-12-15"
     }
   }

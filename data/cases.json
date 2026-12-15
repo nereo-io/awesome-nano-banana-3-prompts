@@ -2786,6 +2786,56 @@
           "title": "Dark Academia Deri Ceket ve Bordo Oymalı Kapı Erkek Portresi"
         }
       }
+    },
+    {
+      "id": "nb3-056-christmas-turtle-doves-impasto-relief",
+      "title": "Christmas Two Turtle Doves Sculptural Impasto Relief Art",
+      "category": "8K Detail & Restoration",
+      "prompt": "Create a breathtaking edge-to-edge sculptural impasto relief artwork inspired by the attached reference image. Preserve the overall composition, overlapping circular design, bird placement, branch positioning, reflection area, and general visual balance from the reference image, because that arrangement is ideal. However, the final image must be presented as the artwork itself filling the entire frame, with no visible wall, no empty gallery space, no room background, and no mounted-display look.\nThe composition features two large overlapping circular forms as the main design structure. In the foreground, exactly two European turtle doves are perched closely together on a snow-covered evergreen branch that stretches horizontally across the circular forms. Their pose should feel affectionate and peaceful, with the birds nestled together in a natural, intimate way. Preserve the strong placement and scale of the birds from the reference image.\nThe left circular form glows with a radiant, warm Christmas palette of gold, amber, cream, champagne, and soft ivory, with a smooth golden sun positioned behind the doves. The right circular form depicts an enchanting winter night forest in deep blue, indigo, violet, evergreen, and silver, with snowy pine trees, tiny glowing golden lights, and delicate stars.\nBelow the circular forms, include the same beautiful heavily textured reflective surface seen in the reference image — like a partially frozen winter lake or icy reflective ground — rendered with thick, broken palette knife strokes. The reflections should echo the birds, the evergreen branch, the warm golden glow, and the cool winter forest tones. Preserve the organic, sculptural lower reflection shape and painterly texture.\nThe entire image should feel like a three-dimensional palette knife masterpiece with very thick impasto paint, raised ridges, sculptural texture, visible knife strokes, layered paint, and tactile depth. Emphasize the luxurious handcrafted quality of the piece, with crisp feather detail on the turtle doves, snow texture on the branch and trees, and rich contrast between the glowing warm left side and the cool wintery right side.\nLighting should softly highlight the sculptural paint texture and dimensional relief, but the final result should appear as a full-frame artwork, not a photograph of artwork hanging on a wall. The edges of the frame should be fully occupied by the artwork and its visual environment, so the image feels immersive and complete from edge to edge.\nSecond Day of Christmas theme: Two Turtle Doves. Exactly two birds only. No extra birds. No text, no lettering, no watermark, no gallery wall, no room background, no frame.",
+      "placeholders": [],
+      "author_handle": "@SethCritchley",
+      "tweet_url": "https://x.com/SethCritchley/status/2132827176395530725",
+      "media_local": "assets/cases/nb3-056-christmas-turtle-doves-impasto-relief.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/cases/nb3-056-christmas-turtle-doves-impasto-relief.webp",
+      "likes": 32,
+      "views": 863,
+      "added_at": "2026-12-16",
+      "model": "nano-banana-3",
+      "source_media_url": "https://pbs.twimg.com/media/HZlTAXpakAA96EN.jpg",
+      "aspect_ratio": "16:9",
+      "notes": "Showcases tactile 3D palette-knife impasto paint relief with dual warm-gold sun and cool-indigo winter forest circles.",
+      "i18n": {
+        "zh-CN": {
+          "title": "圣诞双斑鸠厚涂刮刀浮雕油画：暖金冬阳 × 靛蓝雪松双环构图"
+        },
+        "zh-TW": {
+          "title": "聖誕雙斑鳩厚塗刮刀浮雕油畫：暖金冬陽 × 靛藍雪松雙環構圖"
+        },
+        "ja": {
+          "title": "クリスマス二羽のキジバト立体インパスト厚塗り油絵レリーフ"
+        },
+        "ko": {
+          "title": "크리스마스 산비둘기 입체 임파스토 나이프 유화 릴리프"
+        },
+        "es": {
+          "title": "Relieve escultórico al impasto de dos tórtolas navideñas"
+        },
+        "pt": {
+          "title": "Relevo escultórico em impasto de duas rolinhas de Natal"
+        },
+        "de": {
+          "title": "Skulpturales Impasto-Relief-Gemälde: Zwei Weihnachtsturteltauben"
+        },
+        "fr": {
+          "title": "Relief sculptural en empâtement au couteau : deux tourterelles de Noël"
+        },
+        "ru": {
+          "title": "Скульптурная рельефная живопись мастихином: две рождественские горлицы"
+        },
+        "tr": {
+          "title": "Noel İki Kumru Heykelsi İmpasto Spatula Yağlı Boya Rölyefi"
+        }
+      }
     }
   ]
 }

@@ -6,7 +6,7 @@
 
 **[立即在 Nereo 線上體驗 Nano Banana 3 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_nano_banana_3)** · [開啟 Nereo AI 生圖工作台](https://www.nereo.io/zh/image-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_nano_banana_3)
 
-共收錄 **55** 個精選案例 · 涵蓋 **7** 個分類 · 更新日期：**2026-12-15** · 授權：**CC BY 4.0**
+共收錄 **56** 個精選案例 · 涵蓋 **7** 個分類 · 更新日期：**2026-12-15** · 授權：**CC BY 4.0**
 
 ## 目錄導覽
 
@@ -18,7 +18,7 @@
   - [遊戲美術、二次元與 Live2D (8)](#遊戲美術二次元與-live2d-8)
   - [UI 介面、資訊圖與圖表 (4)](#ui-介面資訊圖與圖表-4)
   - [角色一致性與多視角三視圖 (5)](#角色一致性與多視角三視圖-5)
-  - [8K 細節增強與畫質修復 (7)](#8k-細節增強與畫質修復-7)
+  - [8K 細節增強與畫質修復 (8)](#8k-細節增強與畫質修復-8)
 - [參與貢獻](#參與貢獻)
 - [致謝與署名](#致謝與署名)
 - [授權條款](#授權條款)
@@ -2004,7 +2004,7 @@ Generate @image2 as a character reference sheet, matching the exact layout, pose
 - **原作者:** [@brestho](https://x.com/brestho/status/2131395665515151542) · 按讚：6 · 瀏覽：635
 - **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-041-six-view-reference-sheet-pose-transfer)**
 
-### 8K 細節增強與畫質修復 (7)
+### 8K 細節增強與畫質修復 (8)
 
 #### 1. 8K 極簡透明光學玻璃物體博物館級攝影（JSON）
 
@@ -2319,6 +2319,25 @@ no film border, no scan artifacts, no HDR, no AI enhancement, no bokeh, no water
 
 - **原作者:** [@Satori_btc](https://x.com/Satori_btc/status/2132432422084243486) · 按讚：108 · 瀏覽：22,374
 - **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-049-candid-35mm-flash-puppy-apartment)**
+
+#### 8. 聖誕雙斑鳩厚塗刮刀浮雕油畫：暖金冬陽 × 靛藍雪松雙環構圖
+
+![聖誕雙斑鳩厚塗刮刀浮雕油畫：暖金冬陽 × 靛藍雪松雙環構圖](assets/cases/nb3-056-christmas-turtle-doves-impasto-relief.webp)
+
+**提示詞:**
+
+```text
+Create a breathtaking edge-to-edge sculptural impasto relief artwork inspired by the attached reference image. Preserve the overall composition, overlapping circular design, bird placement, branch positioning, reflection area, and general visual balance from the reference image, because that arrangement is ideal. However, the final image must be presented as the artwork itself filling the entire frame, with no visible wall, no empty gallery space, no room background, and no mounted-display look.
+The composition features two large overlapping circular forms as the main design structure. In the foreground, exactly two European turtle doves are perched closely together on a snow-covered evergreen branch that stretches horizontally across the circular forms. Their pose should feel affectionate and peaceful, with the birds nestled together in a natural, intimate way. Preserve the strong placement and scale of the birds from the reference image.
+The left circular form glows with a radiant, warm Christmas palette of gold, amber, cream, champagne, and soft ivory, with a smooth golden sun positioned behind the doves. The right circular form depicts an enchanting winter night forest in deep blue, indigo, violet, evergreen, and silver, with snowy pine trees, tiny glowing golden lights, and delicate stars.
+Below the circular forms, include the same beautiful heavily textured reflective surface seen in the reference image — like a partially frozen winter lake or icy reflective ground — rendered with thick, broken palette knife strokes. The reflections should echo the birds, the evergreen branch, the warm golden glow, and the cool winter forest tones. Preserve the organic, sculptural lower reflection shape and painterly texture.
+The entire image should feel like a three-dimensional palette knife masterpiece with very thick impasto paint, raised ridges, sculptural texture, visible knife strokes, layered paint, and tactile depth. Emphasize the luxurious handcrafted quality of the piece, with crisp feather detail on the turtle doves, snow texture on the branch and trees, and rich contrast between the glowing warm left side and the cool wintery right side.
+Lighting should softly highlight the sculptural paint texture and dimensional relief, but the final result should appear as a full-frame artwork, not a photograph of artwork hanging on a wall. The edges of the frame should be fully occupied by the artwork and its visual environment, so the image feels immersive and complete from edge to edge.
+Second Day of Christmas theme: Two Turtle Doves. Exactly two birds only. No extra birds. No text, no lettering, no watermark, no gallery wall, no room background, no frame.
+```
+
+- **原作者:** [@SethCritchley](https://x.com/SethCritchley/status/2132827176395530725) · 按讚：32 · 瀏覽：863
+- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-056-christmas-turtle-doves-impasto-relief)**
 
 ## 參與貢獻
 
