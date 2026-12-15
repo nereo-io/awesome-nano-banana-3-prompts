@@ -2,7 +2,7 @@
   "version": 1,
   "model": "nano-banana-3",
   "repo_slug": "awesome-nano-banana-3-prompts",
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-15",
   "r2_cdn_base": "https://r2.nereo.io",
   "r2_prefix": "oss/awesome-nano-banana-3-prompts/cases",
   "use_r2": false,
@@ -2383,6 +2383,407 @@
         },
         "tr": {
           "title": "Antika Saatçi Atölyesi: Optik Kırılma ve Ayna Yansıması Gerçekçilik Testi"
+        }
+      }
+    },
+    {
+      "id": "nb3-048-minimal-hand-drawn-memory-split-poster",
+      "title": "Minimal Hand-Drawn Memory Split Poster (JSON Prompt)",
+      "category": "Poster & Typography",
+      "prompt": "{\n  \"project\": {\n    \"title\": \"Minimal Hand-Drawn Memory Poster\",\n    \"type\": \"Photographic and Illustrated Split Poster\",\n    \"aspect_ratio\": \"3:4\",\n    \"orientation\": \"vertical\",\n    \"resolution\": \"4K\",\n    \"output_count\": 1,\n    \"reference_image\": \"[UPLOAD YOUR PHOTO]\"\n  },\n  \"layout\": {\n    \"structure\": \"Two equal horizontal panels\",\n    \"top_half\": \"50%\",\n    \"bottom_half\": \"50%\",\n    \"alignment\": \"Perfectly aligned edge-to-edge\",\n    \"divider\": \"Clean, seamless horizontal separation\",\n    \"outer_borders\": false\n  },\n  \"top_panel\": {\n    \"style\": \"Original photographic reality\",\n    \"instruction\": \"Display the uploaded reference photograph exactly as provided.\",\n    \"preserve\": [\n      \"Original facial identity\",\n      \"Natural skin tones\",\n      \"Original colors\",\n      \"Facial expressions\",\n      \"Body proportions\",\n      \"Poses and gestures\",\n      \"Outfits and accessories\",\n      \"Background details\",\n      \"Lighting and shadows\",\n      \"Original composition\"\n    ],\n    \"modifications\": \"None\",\n    \"retouching\": false,\n    \"filters\": false,\n    \"text_overlay\": false\n  },\n  \"bottom_panel\": {\n    \"style\": \"Minimal flat hand-drawn cartoon poster\",\n    \"instruction\": \"Redraw the exact same photograph as a charming, simplified editorial illustration with a playful travel keepsake aesthetic.\",\n    \"reference_consistency\": {\n      \"facial_likeness\": \"Strictly preserved\",\n      \"number_of_people\": \"Identical to reference\",\n      \"composition\": \"Identical to reference\",\n      \"camera_angle\": \"Identical to reference\",\n      \"poses\": \"Identical to reference\",\n      \"outfits\": \"Preserve original designs and colors\",\n      \"accessories\": \"Preserve all recognizable accessories\",\n      \"subject_placement\": \"Maintain original spatial relationships\"\n    },\n    \"illustration_style\": {\n      \"linework\": \"Clean, confident, slightly organic hand-drawn dark outlines\",\n      \"line_weight\": \"Consistent medium-weight outlines\",\n      \"shapes\": \"Simple, rounded and expressive silhouettes\",\n      \"coloring\": \"Solid flat color fills\",\n      \"color_palette\": \"Soft, harmonious colors inspired by the original photograph\",\n      \"gradients\": false,\n      \"realistic_shading\": false,\n      \"textures\": false,\n      \"dimensionality\": \"Strictly 2D\",\n      \"aesthetic\": [\n        \"Minimalist cartoon illustration\",\n        \"Contemporary editorial artwork\",\n        \"Hand-drawn travel poster\",\n        \"Personalized illustrated keepsake\",\n        \"Playful nostalgic charm\"\n      ]\n    },\n    \"facial_features\": {\n      \"appearance\": \"Very clean, smooth and recognizable\",\n      \"eyes\": \"Simple expressive illustrated eyes\",\n      \"eyebrows\": \"Minimal curved strokes\",\n      \"nose\": \"Small simplified line\",\n      \"mouth\": \"Simple expressive curved line\",\n      \"cheeks\": \"Subtle soft blush using flat pastel shapes\",\n      \"skin\": \"Smooth, uniform flat color\",\n      \"expression\": \"Preserve the emotion of the original photograph\",\n      \"skin_texture\": false,\n      \"wrinkles\": false,\n      \"unnecessary_facial_lines\": false\n    },\n    \"environment\": {\n      \"sky\": {\n        \"color\": \"Warm, soft cream\",\n        \"appearance\": \"Plain, empty and minimal\",\n        \"clouds\": false,\n        \"small_details\": false,\n        \"sun\": \"Optional simple solid-colored circle when appropriate to the scene\"\n      },\n      \"background\": {\n        \"instruction\": \"Retain only the largest and most recognizable environmental elements from the reference photograph.\",\n        \"allowed_elements\": [\n          \"Mountains\",\n          \"Buildings\",\n          \"Sea\",\n          \"Large rocks\",\n          \"Trees\",\n          \"Major architectural landmarks\"\n        ],\n        \"rendering\": \"Simplified solid geometric and organic shapes\",\n        \"detail_level\": \"Extremely minimal\"\n      },\n      \"land_and_water\": {\n        \"appearance\": \"Large uninterrupted areas of flat color\",\n        \"remove\": [\n          \"Small stones\",\n          \"Individual grass blades\",\n          \"Surface textures\",\n          \"Complex reflections\",\n          \"Unnecessary patterns\",\n          \"Distant objects\",\n          \"Visual clutter\"\n        ]\n      },\n      \"negative_space\": \"Generous open space surrounding the subjects and typography\"\n    }\n  },\n  \"typography\": {\n    \"placement\": \"Bottom illustrated panel only\",\n    \"font_style\": \"Playful, bold, naturally imperfect handwritten lettering\",\n    \"main_title\": {\n      \"content\": \"[AUTO-GENERATE A 2-4 WORD TITLE INSPIRED BY THE PHOTO'S MOOD]\",\n      \"position\": \"Top-left corner of the illustrated panel\",\n      \"size\": \"Large and visually dominant\",\n      \"weight\": \"Bold\",\n      \"colors\": \"One to three bold complementary colors\",\n      \"style\": \"Expressive hand-lettered typography\"\n    },\n    \"tagline\": {\n      \"content\": \"[AUTO-GENERATE A SHORT MEANINGFUL TAGLINE]\",\n      \"position\": \"Directly beneath the main title\",\n      \"size\": \"Small to medium\",\n      \"style\": \"Casual handwritten lettering\"\n    },\n    \"quote\": {\n      \"content\": \"[AUTO-GENERATE A SHORT POETIC QUOTE INSPIRED BY THE MOMENT]\",\n      \"position\": \"Available bottom corner\",\n      \"line_count\": \"2-3 lines\",\n      \"size\": \"Small\",\n      \"style\": \"Delicate handwritten script\"\n    },\n    \"location_and_year\": {\n      \"content\": \"[LOCATION], [YEAR]\",\n      \"position\": \"Near the bottom center\",\n      \"style\": \"Small uppercase lettering\",\n      \"letter_spacing\": \"Slightly expanded\"\n    },\n    \"edition_number\": {\n      \"content\": \"No. 01\",\n      \"position\": \"Available free corner\",\n      \"style\": \"Small handwritten lettering\",\n      \"decoration\": \"Single short hand-drawn underline\"\n    },\n    \"text_rules\": [\n      \"Ensure accurate spelling\",\n      \"Maintain excellent readability\",\n      \"Never cover faces or important subject details\",\n      \"Keep all lettering within the illustrated panel\",\n      \"Generate emotionally relevant text\",\n      \"Maintain balanced spacing\",\n      \"Never display placeholder instructions\"\n    ]\n  },\n  \"creative_direction\": {\n    \"mood\": [\n      \"Heartwarming\",\n      \"Nostalgic\",\n      \"Playful\",\n      \"Personal\",\n      \"Cheerful\",\n      \"Timeless\"\n    ],\n    \"visual_priority\": \"People remain the primary focal point\",\n    \"design_philosophy\": \"Transform an everyday photograph into a beautifully simplified illustrated memory while preserving its emotional authenticity.\",\n    \"finish\": \"Premium, clean, print-ready editorial poster\"\n  },\n  \"negative_prompt\": [\n    \"Altered original photograph\",\n    \"Identity changes\",\n    \"Face distortion\",\n    \"Different poses\",\n    \"Changed clothing\",\n    \"Missing accessories\",\n    \"Additional people\",\n    \"Incorrect anatomy\",\n    \"Extra fingers\",\n    \"Photorealistic illustration\",\n    \"3D rendering\",\n    \"Anime styling\",\n    \"Excessive caricature\",\n    \"Realistic skin texture\",\n    \"Wrinkles\",\n    \"Complex facial details\",\n    \"Gradients\",\n    \"Realistic shadows\",\n    \"Watercolor textures\",\n    \"Paper grain\",\n    \"Heavy texture\",\n    \"Overly detailed backgrounds\",\n    \"Clouds\",\n    \"Visual clutter\",\n    \"Unnecessary decorative elements\",\n    \"Extra doodles\",\n    \"Arrows\",\n    \"Watermarks\",\n    \"Logos\",\n    \"Slider dots\",\n    \"App interface\",\n    \"Misspelled text\",\n    \"Unreadable typography\",\n    \"Text covering faces\",\n    \"Unequal panel proportions\"\n  ]\n}",
+      "placeholders": [
+        "UPLOAD YOUR PHOTO",
+        "LOCATION",
+        "YEAR"
+      ],
+      "author_handle": "@Just_sharon7",
+      "tweet_url": "https://x.com/Just_sharon7/status/2132088972541145300",
+      "media_local": "assets/cases/nb3-048-minimal-hand-drawn-memory-split-poster.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/cases/nb3-048-minimal-hand-drawn-memory-split-poster.webp",
+      "likes": 239,
+      "views": 28186,
+      "added_at": "2026-12-15",
+      "model": "nano-banana-3",
+      "source_media_url": "https://pbs.twimg.com/media/HZazT5jXEAEwqYl.jpg",
+      "aspect_ratio": "3:4",
+      "notes": "Upload any personal photo; splits into original photo on top and matching minimalist flat-color travel keepsake poster with hand-lettered typography below.",
+      "i18n": {
+        "zh-CN": {
+          "title": "照片转极简手绘记忆上下分屏海报（完整 JSON 提示词）"
+        },
+        "zh-TW": {
+          "title": "照片轉極簡手繪記憶上下分屏海報（完整 JSON 提示詞）"
+        },
+        "ja": {
+          "title": "写真を上下分割ミニマル手描き記念ポスターに変換（完全JSONプロンプト）"
+        },
+        "ko": {
+          "title": "사진을 상하 분할 미니멀 손그림 추억 포스터로 변환 (JSON 프롬프트)"
+        },
+        "es": {
+          "title": "Póster dividido de recuerdo fotográfico e ilustración minimalista (JSON)"
+        },
+        "pt": {
+          "title": "Pôster dividido de foto real e ilustração minimalista à mão (JSON)"
+        },
+        "de": {
+          "title": "Geteiltes Foto- & Minimal-Illustrations-Erinnerungsposter (JSON)"
+        },
+        "fr": {
+          "title": "Affiche souvenir scindée photo + illustration minimaliste (JSON)"
+        },
+        "ru": {
+          "title": "Двухпанельный постер: реальное фото + минималистичная иллюстрация (JSON)"
+        },
+        "tr": {
+          "title": "Fotoğraf ve Minimalist El Çizimi Bölünmüş Anı Posteri (JSON)"
+        }
+      }
+    },
+    {
+      "id": "nb3-049-candid-35mm-flash-puppy-apartment",
+      "title": "Candid 35mm Direct-Flash Apartment Puppy Snapshot",
+      "category": "8K Detail & Restoration",
+      "prompt": "A candid 35mm film direct-flash snapshot taken at very close range with an ultra-wide lens, looking slightly upward in a cozy, lived-in apartment room.\n\nMAN: A man in his twenties with a defined jawline, almond-shaped light brown eyes, straight thick brows, a straight nose, and natural lips. Messy, layered, textured short-to-medium hair in soft dark brown, with loose strands and flyaways frozen mid-motion by the flash. He leans in from the left side of the frame, head tilted slightly upward as he looks affectionately at the puppy he is holding, wearing a warm, subtle, natural half-smile. Small silver stud earrings. He wears a vintage cream-white athletic tracksuit jacket with dark green and navy striped collar and shoulder piping, unzipped slightly at the neck. His upper body is cropped at the chest, with both arms raised toward the upper right to lift the puppy.\n\nDOG: A chubby brown-and-tan brindle puppy with a pale cream belly, held up high in the upper right of the frame by the man's hands. The man's hands support the puppy under its chest and front legs, while one of the puppy's front paws playfully rests against the man's chin. Its floppy-tipped ears are perked up and its bright eyes look toward the camera, mouth open in a happy pant with a pink tongue visible. Dense, individual fur strands and muzzle hairs catch the flash. Around its neck is a thin black leather collar with a small round brushed-steel tag hanging at its chest, engraved with the word \"INU\" in recessed letters.\n\nCOMPOSITION: The man sits on the left side of the frame in profile/three-quarter view looking up at the puppy, while the held puppy occupies the upper right, creating a candid, natural moment of interaction. Behind them is a warm off-white ceiling corner with simple crown molding, a glimpse of an open closet doorway with books on the left, and a framed vintage poster on the wall in the dim background. Subtle wide-angle distortion along the ceiling edges. Deep focus keeps both the man and the puppy sharp.\n\nLIGHTING: A single hard, direct on-camera flash positioned slightly to the right of the lens, freezing their movement and casting a soft-edged dark shadow behind them onto the wall to the left. Crisp specular highlights on the puppy's wet nose, the man's skin, and the metal tag. Natural flash falloff darkens the room corners and background edges.\n\nSKIN & FILM TEXTURE: Ultra-realistic bare skin with visible pores, subtle freckles, natural flush on cheeks, and authentic imperfections—no retouching or AI smoothing. 90s point-and-shoot 35mm film aesthetic with subtle Kodak Portra 400 grain, warm skin highlights, slightly cool-green shadows, muted contrast, and a genuine spontaneous snapshot feel.\nno film border, no scan artifacts, no HDR, no AI enhancement, no bokeh, no watermark, no text other than \"INU\" on the tag.",
+      "placeholders": [],
+      "author_handle": "@Satori_btc",
+      "tweet_url": "https://x.com/Satori_btc/status/2132432422084243486",
+      "media_local": "assets/cases/nb3-049-candid-35mm-flash-puppy-apartment.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/cases/nb3-049-candid-35mm-flash-puppy-apartment.webp",
+      "likes": 108,
+      "views": 22374,
+      "added_at": "2026-12-15",
+      "model": "nano-banana-3",
+      "source_media_url": "https://pbs.twimg.com/media/HZfrzcTaQAAuZxQ.jpg",
+      "notes": "Showcases authentic 90s direct-flash skin pores, pet fur specular highlights, and tiny engraved metal collar text ('INU').",
+      "i18n": {
+        "zh-CN": {
+          "title": "90s 胶片直闪抓拍：公寓举起小狗与项圈刻字真实感压测"
+        },
+        "zh-TW": {
+          "title": "90s 膠片直閃抓拍：公寓舉起小狗與項圈刻字真實感壓測"
+        },
+        "ja": {
+          "title": "90年代35mm直当てフラッシュ：子犬と首輪刻印の超リアルスナップ"
+        },
+        "ko": {
+          "title": "90년대 35mm 직광 플래시: 강아지 스냅샷 & 목걸이 각인 리얼리즘"
+        },
+        "es": {
+          "title": "Instantánea 35mm con flash directo de cachorro y placa grabada"
+        },
+        "pt": {
+          "title": "Foto 35mm com flash direto de filhote e coleira gravada"
+        },
+        "de": {
+          "title": "90er 35mm Direktblitz-Schnappschuss mit Welpen & gravierter Marke"
+        },
+        "fr": {
+          "title": "Instantané 35mm au flash direct avec chiot et médaille gravée"
+        },
+        "ru": {
+          "title": "Реалистичный 35-мм снимок со вспышкой: щенок и гравировка на ошейнике"
+        },
+        "tr": {
+          "title": "90'lar 35mm Doğrudan Flaş: Yavru Köpek ve Kazımalı Tasma Gerçekçiliği"
+        }
+      }
+    },
+    {
+      "id": "nb3-050-paparazzi-night-flash-bridge-portrait",
+      "title": "35mm Direct-Flash Night Paparazzi River Bridge Portrait",
+      "category": "Portrait & Editorial",
+      "prompt": "Use my uploaded photo as the person. Keep my exact face, facial features, skin tone, hairstyle, hair colour and body type. Do not change my identity, age or ethnicity, and do not beautify or reshape my face.\nCreate a candid paparazzi-style night photograph of me in 4:5 portrait format, framed from the waist up, as if a photographer caught me on a night out.\nCamera and film: shot on a 35mm point-and-shoot film camera with a 35mm lens, Kodak Portra 400 colour, visible fine film grain, slightly soft focus, a slight tilt to the frame and imperfect off-centre snapshot framing.\nLighting: one hard direct on-camera flash aimed straight at me. I am lit brightly and evenly from the front, with a crisp dark shadow just behind me and fast light falloff, so the background stays dark. No studio lighting, no softbox, no rim light, no coloured gels.\nSkin and detail: real unretouched skin with visible pores, natural texture and a slight shine on the forehead, nose and cheekbones from the flash. A few stray flyaway hairs. Natural creases and wrinkles in the clothes. Sharp catchlight from the flash in both eyes.\nBackground: night-time, dark and slightly out of focus, with blurred lights behind me in red, green, amber and white, and a little motion blur in the background only. No readable signs, logos or text anywhere.\nMood: relaxed, confident and caught in the moment, looking into the lens, like a fashion magazine party photo or a celebrity street snap.\nOutfit, pose and location: Long black wool coat over a cream knit. On a river bridge at night beside an ornate lamp post, back mostly to the camera, turning to look at the lens with one hand lifting the collar. City lights reflected in the water.",
+      "placeholders": [],
+      "author_handle": "@weiinberg",
+      "tweet_url": "https://x.com/weiinberg/status/2131745185940083115",
+      "media_local": "assets/cases/nb3-050-paparazzi-night-flash-bridge-portrait.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/cases/nb3-050-paparazzi-night-flash-bridge-portrait.webp",
+      "likes": 106,
+      "views": 3643,
+      "added_at": "2026-12-15",
+      "model": "nano-banana-3",
+      "source_media_url": "https://pbs.twimg.com/media/HZV68YzbkAAisY9.jpg",
+      "aspect_ratio": "4:5",
+      "notes": "Upload 1 face reference photo; locks exact facial identity with realistic unretouched skin shine under hard on-camera night flash.",
+      "i18n": {
+        "zh-CN": {
+          "title": "35mm 夜间机顶直闪狗仔抓拍：河桥回眸身份锁定人像"
+        },
+        "zh-TW": {
+          "title": "35mm 夜間機頂直閃狗仔抓拍：河橋回眸身份鎖定人像"
+        },
+        "ja": {
+          "title": "35mm夜間直フラッシュ・パパラッチ風リバーブリッジ人物スナップ"
+        },
+        "ko": {
+          "title": "35mm 야간 직광 플래시 파파라치 스타일 강변 다리 인물 사진"
+        },
+        "es": {
+          "title": "Retrato nocturno estilo paparazzi con flash directo en puente"
+        },
+        "pt": {
+          "title": "Retrato noturno estilo paparazzi com flash direto na ponte"
+        },
+        "de": {
+          "title": "35mm Nacht-Paparazzi-Porträt mit Direktblitz auf einer Brücke"
+        },
+        "fr": {
+          "title": "Portrait nocturne style paparazzi au flash direct sur un pont"
+        },
+        "ru": {
+          "title": "Ночной портрет в стиле папарацци со вспышкой на мосту (35 мм)"
+        },
+        "tr": {
+          "title": "35mm Gece Doğrudan Flaş Paparazzi Tarzı Nehir Köprüsü Portresi"
+        }
+      }
+    },
+    {
+      "id": "nb3-051-vintage-christmas-greeting-card-couple",
+      "title": "Hand-Drawn Vintage Christmas Greeting-Card Couple Portrait",
+      "category": "Poster & Typography",
+      "prompt": "Transform the uploaded reference photo into a charming, hand-drawn vintage Christmas greeting-card illustration. Preserve both people's exact facial identities, recognizable features, hairstyles, skin tones, and overall likeness from the uploaded photo.\n\nIllustrate the couple in a cute, romantic cartoon-storybook style, with warm expressions, soft rosy cheeks, and natural poses. Surround them with a decorated Christmas tree, red bows, golden stars, poinsettia flowers, festive lights, and a cozy Christmas atmosphere.\n\nAdd large, bold, hand-painted red lettering at the top reading \"MERRY CHRISTMAS\".\n\nUse a warm cream paper background, rich Christmas red, forest green, golden yellow, and dark brown. Vintage gouache and colored-pencil texture, visible brush strokes, slightly imperfect hand-drawn outlines, and nostalgic handmade greeting-card aesthetics.\n\nPortrait 4:5 composition. Maintain strong facial resemblance to the uploaded reference. No photorealism, no extra people, no watermark.",
+      "placeholders": [],
+      "author_handle": "@Goodmanprotocol",
+      "tweet_url": "https://x.com/Goodmanprotocol/status/2132390490477896119",
+      "media_local": "assets/cases/nb3-051-vintage-christmas-greeting-card-couple.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/cases/nb3-051-vintage-christmas-greeting-card-couple.webp",
+      "likes": 59,
+      "views": 4522,
+      "added_at": "2026-12-15",
+      "model": "nano-banana-3",
+      "source_media_url": "https://pbs.twimg.com/media/HZfF1EybsAAQ9Hs.jpg",
+      "aspect_ratio": "4:5",
+      "notes": "Upload a couple photo to transform into a nostalgic gouache & colored-pencil Christmas greeting card with clean 'MERRY CHRISTMAS' hand-painted lettering.",
+      "i18n": {
+        "zh-CN": {
+          "title": "复古水粉彩铅手绘圣诞贺卡：双人照片转节日插画海报"
+        },
+        "zh-TW": {
+          "title": "復古水粉彩鉛手繪聖誕賀卡：雙人照片轉節日插畫海報"
+        },
+        "ja": {
+          "title": "レトロ手描きグアッシュ風クリスマスグリーティングカード変換"
+        },
+        "ko": {
+          "title": "빈티지 과슈·색연필 손그림 크리스마스 연하장 커플 일러스트"
+        },
+        "es": {
+          "title": "Tarjeta navideña vintage dibujada a mano a partir de foto en pareja"
+        },
+        "pt": {
+          "title": "Cartão de Natal vintage desenhado à mão a partir de foto de casal"
+        },
+        "de": {
+          "title": "Handgezeichnete Vintage-Weihnachtskarte aus Paarfoto"
+        },
+        "fr": {
+          "title": "Carte de vœux de Noël vintage dessinée à la main d'après photo"
+        },
+        "ru": {
+          "title": "Винтажная рождественская открытка гуашью и карандашами по фото пары"
+        },
+        "tr": {
+          "title": "Çift Fotoğrafından Vintage El Çizimi Noel Tebrik Kartı"
+        }
+      }
+    },
+    {
+      "id": "nb3-052-crimson-shirt-teal-wall-editorial",
+      "title": "Crimson Shirt & Teal Wall Golden-Hour Editorial Portrait",
+      "category": "Portrait & Editorial",
+      "prompt": "Create an ultra-realistic, vibrant editorial portrait of a handsome young man with dark messy hair, a well-groomed beard and glasses. He is wearing a saturated crimson red button-up shirt with a mandarin collar, slightly unbuttoned at the neckline, and a classic Casio rectangular digital wristwatch with an electric cobalt blue resin strap.\n\nHe is standing and leaning his shoulder casually against a wall, one hand running through his messy hair, the other hand tucked in his pocket with the wristwatch clearly visible. His head is tilted slightly, and he looks straight into the camera with a confident, calm, slightly playful expression and a subtle smirk.\n\nCapture a medium waist-up portrait from a slightly low camera angle. Position the subject slightly off-center to the left, leaving generous negative space on the right side of the frame.\n\nThe background is a rich textured teal wall with a hard diagonal beam of warm golden sunlight cutting across it, casting a crisp natural shadow of his head and shoulders on the wall. Use directional golden-hour light from the left, warmly illuminating his face, hand and shirt, with soft shadow falloff on the other side. Bold complementary color contrast between the red shirt and the teal wall, rich saturated colors, cinematic color grading, subtle analog film grain, authentic skin pores, natural facial imperfections, realistic hair strands, candid editorial photography, 50mm portrait lens, shallow depth of field, photorealistic, 8K resolution, vertical 3:4 aspect ratio.\n\nUse the uploaded reference image to preserve the exact facial identity, facial proportions, hairstyle, beard and glasses only. The pose, clothing color, background, lighting and composition should follow this prompt instead of the reference.\n\nNegative prompt: Plastic skin, excessive retouching, artificial facial features, CGI, glossy skin, exaggerated muscles, distorted hands, extra fingers, black and white, desaturated colors, dull colors, flat lighting, excessive sharpness, oversaturated skin tone, watermark.",
+      "placeholders": [],
+      "author_handle": "@Fujimoto_hina",
+      "tweet_url": "https://x.com/Fujimoto_hina/status/2132402041624687005",
+      "media_local": "assets/cases/nb3-052-crimson-shirt-teal-wall-editorial.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/cases/nb3-052-crimson-shirt-teal-wall-editorial.webp",
+      "likes": 59,
+      "views": 1597,
+      "added_at": "2026-12-15",
+      "model": "nano-banana-3",
+      "source_media_url": "https://pbs.twimg.com/media/HZfQWCmacAAOfkS.jpg",
+      "aspect_ratio": "3:4",
+      "notes": "Upload 1 portrait reference; applies bold crimson-vs-teal complementary color grading and hard diagonal golden-hour shadow.",
+      "i18n": {
+        "zh-CN": {
+          "title": "绯红立领衬衫 × 青绿质感墙面黄金斜阳撞色杂志肖像"
+        },
+        "zh-TW": {
+          "title": "緋紅立領襯衫 × 青綠質感牆面黃金斜陽撞色雜誌肖像"
+        },
+        "ja": {
+          "title": "深紅シャツ × ティール壁のゴールデンアワー補色エディトリアル肖像"
+        },
+        "ko": {
+          "title": "크림슨 셔츠 × 틸 블루 벽면 골든아워 보색 에디토리얼 인물화"
+        },
+        "es": {
+          "title": "Retrato editorial de camisa carmesí y pared verde azulado al atardecer"
+        },
+        "pt": {
+          "title": "Retrato editorial com camisa carmesim e parede verde-petróleo"
+        },
+        "de": {
+          "title": "Editorial-Porträt: Karmesinrotes Hemd vor petrolfarbener Wand"
+        },
+        "fr": {
+          "title": "Portrait éditorial chemise cramoisie et mur bleu sarcelle"
+        },
+        "ru": {
+          "title": "Редакционный портрет: багровая рубашка и бирюзовая стена в лучах заката"
+        },
+        "tr": {
+          "title": "Kızıl Gömlek ve Petrol Yeşili Duvar Altın Saat Editoryal Portre"
+        }
+      }
+    },
+    {
+      "id": "nb3-053-midnight-blue-studio-fashion-editorial",
+      "title": "Midnight-Blue Studio Luxury Denim Fashion Editorial",
+      "category": "Portrait & Editorial",
+      "prompt": "Create an extraordinary, ultra-photorealistic luxury fashion editorial photograph featuring a beautiful adult female fashion model. The image should look like a genuine photograph captured for an internationally renowned fashion magazine, not AI-generated artwork.\n\n### 1. THE MODEL\nA naturally beautiful adult woman with long, voluminous, softly wavy chestnut-brown hair, expressive hazel-brown eyes, naturally defined facial features and realistic skin texture. Elegant facial proportions, subtle natural makeup, softly glossy lips and a confident yet effortless expression.\n\n### 2. ICONIC NEW POSE\nThe model is seated diagonally on a premium minimalist black designer chair in a sophisticated photography studio. Her upper body leans slightly forward with relaxed shoulders. One elbow rests casually on the chair's back while her fingers gently touch the brim of her baseball cap. Her other hand rests naturally on her upper thigh.\n\nOne leg is comfortably extended forward while the other is slightly bent, creating an asymmetrical editorial composition. Her head turns subtly toward the camera, maintaining direct eye contact with a captivating, understated expression.\n\nThe pose must feel spontaneous, fashionable and naturally confident — like an authentic behind-the-scenes moment from a luxury fashion campaign.\n\n### 3. PREMIUM OUTFIT\n- Oversized vintage-wash blue denim jacket with beautifully detailed stitching.\n- Fitted premium black cropped T-shirt.\n- High-waisted charcoal-grey distressed wide-leg jeans.\n- Stylish faded-grey baseball cap.\n- Premium black-and-white retro sneakers.\n- Delicate silver necklace, elegant bracelet and minimalist luxury wristwatch.\n\nEvery garment must have realistic fabric texture, natural folds and accurate proportions.\n\n### 4. ENVIRONMENT & BACKGROUND\nA beautifully designed deep midnight-blue photography studio with subtle architectural textures, a sophisticated matte-black chair and a clean, uncluttered environment. Soft blue-grey tonal gradients create depth without distracting from the model.\n\n### 5. PROFESSIONAL PHOTOGRAPHY\nCaptured using a high-end full-frame professional camera, 85mm portrait lens, realistic optical depth of field, carefully controlled studio lighting, soft directional key light and subtle natural shadows.\n\nShow incredibly detailed skin pores, realistic facial micro-textures, individual hair strands, natural hands, authentic denim stitching and lifelike material reflections.\n\n### 6. FINAL VISUAL QUALITY\nUltra-photorealistic 8K editorial photography, premium international fashion advertising, sophisticated composition, natural human anatomy, realistic proportions, cinematic colour science, exquisite details and exceptional photographic realism.\n\n**STRICT QUALITY RULES:** No plastic skin, no excessive beauty filters, no cartoon appearance, no artificial facial symmetry, no distorted fingers, no extra limbs, no unrealistic body proportions, no over-sharpening, no text, no logos, no watermark.\n\n**FORMAT:** Vertical 9:16 luxury fashion wallpaper. The final result must look like an actual high-budget professional fashion photoshoot.",
+      "placeholders": [],
+      "author_handle": "@AaqibVx",
+      "tweet_url": "https://x.com/AaqibVx/status/2132476973004042334",
+      "media_local": "assets/cases/nb3-053-midnight-blue-studio-fashion-editorial.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/cases/nb3-053-midnight-blue-studio-fashion-editorial.webp",
+      "likes": 56,
+      "views": 1392,
+      "added_at": "2026-12-15",
+      "model": "nano-banana-3",
+      "source_media_url": "https://pbs.twimg.com/media/HZgUel9bQAExvgU.jpg",
+      "aspect_ratio": "9:16",
+      "i18n": {
+        "zh-CN": {
+          "title": "午夜蓝摄影棚奢华丹宁街头时尚杂志大片（6段结构化提示词）"
+        },
+        "zh-TW": {
+          "title": "午夜藍攝影棚奢華丹寧街頭時尚雜誌大片（6段結構化提示詞）"
+        },
+        "ja": {
+          "title": "ミッドナイトブルースタジオ高級デニムファッション雑誌エディトリアル"
+        },
+        "ko": {
+          "title": "미드나잇 블루 스튜디오 럭셔리 데님 패션 매거진 화보"
+        },
+        "es": {
+          "title": "Editorial de moda denim de lujo en estudio azul medianoche"
+        },
+        "pt": {
+          "title": "Editorial de moda denim de luxo em estúdio azul meia-noite"
+        },
+        "de": {
+          "title": "Luxus-Denim-Modeeditorial im mitternachtsblauen Fotostudio"
+        },
+        "fr": {
+          "title": "Éditorial mode denim de luxe en studio bleu minuit"
+        },
+        "ru": {
+          "title": "Модная съёмка люксового денима в тёмно-синей фотостудии"
+        },
+        "tr": {
+          "title": "Gece Mavisi Stüdyoda Lüks Denim Moda Editoryal Çekimi"
+        }
+      }
+    },
+    {
+      "id": "nb3-054-white-studio-windblown-fashion-portrait",
+      "title": "White Studio Windblown Hair & All-Black Glossy Portrait",
+      "category": "Portrait & Editorial",
+      "prompt": "Strictly preserve appearance 1:1 — face, features, proportions, skin texture. Cinematic effect. Straight long hair, makeup: glowing skin, contouring, lips in a dusty rose shade. Camera almost close to the face, 85mm, shallow depth of field. Hair styled in a multi-layered cascade, ends turned inward, hair chaotically flying across the face and partially covering one eye. She stands in profile, hands hidden behind her back, looking at the camera. She is wearing a shortened black woolen jacket with accent shoulders and a black sequined pencil skirt. Gaze tender, lively, not posing. Cute half-smile. Focus only on the eyes and lip line, the rest dissolves in soft grain. Background white studio. Atmosphere strange, intimate and cinematic. Hard directional light, glossy fashion photography. Canon EOS R5, 85mm, F/2.0, ISO 100, Ultra HD, editorial retouch, realistic skin, no AI artifacts. Aspect ratio 4:5.",
+      "placeholders": [],
+      "author_handle": "@oye_samia",
+      "tweet_url": "https://x.com/oye_samia/status/2132422852947349514",
+      "media_local": "assets/cases/nb3-054-white-studio-windblown-fashion-portrait.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/cases/nb3-054-white-studio-windblown-fashion-portrait.webp",
+      "likes": 56,
+      "views": 1145,
+      "added_at": "2026-12-15",
+      "model": "nano-banana-3",
+      "source_media_url": "https://pbs.twimg.com/media/HZevex7bwAAfbqN.jpg",
+      "aspect_ratio": "4:5",
+      "notes": "Upload 1 portrait reference for 1:1 facial preservation; Canon EOS R5 85mm f/2.0 hard directional white-studio fashion look.",
+      "i18n": {
+        "zh-CN": {
+          "title": "极简白棚风吹碎发全黑亮片时尚肖像（1:1 身份保持）"
+        },
+        "zh-TW": {
+          "title": "極簡白棚風吹碎髮全黑亮片時尚肖像（1:1 身份保持）"
+        },
+        "ja": {
+          "title": "白スタジオ風になびく髪とオールブラック艶感ファッションポートレート"
+        },
+        "ko": {
+          "title": "화이트 스튜디오 바람에 흩날리는 머릿결 올블랙 패션 화보"
+        },
+        "es": {
+          "title": "Retrato de moda en estudio blanco con cabello al viento y look negro"
+        },
+        "pt": {
+          "title": "Retrato de moda em estúdio branco com cabelo ao vento e look preto"
+        },
+        "de": {
+          "title": "Weißes Studio-Modeporträt mit verwehtem Haar und All-Black-Look"
+        },
+        "fr": {
+          "title": "Portrait mode en studio blanc, cheveux au vent et tenue noire"
+        },
+        "ru": {
+          "title": "Глянцевый фэшн-портрет в белой студии в чёрном образе с развевающимися волосами"
+        },
+        "tr": {
+          "title": "Beyaz Stüdyoda Rüzgarlı Saç ve Siyah Parlak Moda Portresi"
+        }
+      }
+    },
+    {
+      "id": "nb3-055-dark-academia-burgundy-door-portrait",
+      "title": "Dark Academia Leather Bomber & Burgundy Door Portrait",
+      "category": "Portrait & Editorial",
+      "prompt": "A medium editorial portrait of a young adult male centered and angled at a 45-degree turn, wearing an all-black outfit of an oversized jet-black leather bomber jacket, chunky ribbed turtleneck, leather gloves, pleated trousers, and thin dark-rimmed glasses. His medium-short dark brown hair reaches mid-ear and nape in a textured swept-back side-part cut slightly left of center, showing natural waves, a satin finish, and minor flyaways. With a serious, posed expression, neutral closed lips, and eyes gazing off-camera to the right, he raises his gloved left hand to lightly grip the turtleneck collar while tucking his gloved right hand into his trouser pocket. He stands outdoors against a pristine, ornate deep burgundy wooden double door with warm crimson undertones, smooth satin-painted vertical paneling, carved architectural moldings, and vintage antique brass handles along the lower edges. Soft, moderately directional daylight from the front-left illuminates the scene with medium contrast and ambient fill, casting short, soft-edged deep black shadows into the clothing folds and door moldings while catching subtle highlights on the leather sleeves, right cheek, glasses, and brass hardware. The warm, moody, high-contrast palette of jet black, deep burgundy, warm beige skin, and antique brass evokes a sophisticated dark academia and European street-style aesthetic. Captured straight-on as a tack-sharp digital photograph on an 85mm lens at f/2.8 with shallow depth of field, subtle warm film grain, and a faint vintage cursive watermark angled along the lower jacket edge, framed in a 3:4 vertical portrait aspect ratio.",
+      "placeholders": [],
+      "author_handle": "@pictsbyai",
+      "tweet_url": "https://x.com/pictsbyai/status/2132389630251270152",
+      "media_local": "assets/cases/nb3-055-dark-academia-burgundy-door-portrait.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/cases/nb3-055-dark-academia-burgundy-door-portrait.webp",
+      "likes": 56,
+      "views": 1088,
+      "added_at": "2026-12-15",
+      "model": "nano-banana-3",
+      "source_media_url": "https://pbs.twimg.com/media/HZQPkryWAAAuGO_.jpg",
+      "aspect_ratio": "3:4",
+      "i18n": {
+        "zh-CN": {
+          "title": "暗黑学院欧式街拍：黑色皮夹克与深酒红雕花木门男装肖像"
+        },
+        "zh-TW": {
+          "title": "暗黑學院歐式街拍：黑色皮夾克與深酒紅雕花木門男裝肖像"
+        },
+        "ja": {
+          "title": "ダークアカデミア欧州ストリート：黒レザーと深紅木製扉の男性肖像"
+        },
+        "ko": {
+          "title": "다크 아카데미아 유러피언 스트리트: 블랙 레더 & 버건디 도어 남성 화보"
+        },
+        "es": {
+          "title": "Retrato masculino dark academia con cazadora de cuero y puerta burdeos"
+        },
+        "pt": {
+          "title": "Retrato masculino dark academia com jaqueta de couro e porta bordô"
+        },
+        "de": {
+          "title": "Dark-Academia-Herrenporträt in Lederbomber vor bordeauxroter Tür"
+        },
+        "fr": {
+          "title": "Portrait masculin dark academia en blouson cuir devant porte bordeaux"
+        },
+        "ru": {
+          "title": "Мужской портрет в стиле тёмной академии у резной бордовой двери"
+        },
+        "tr": {
+          "title": "Dark Academia Deri Ceket ve Bordo Oymalı Kapı Erkek Portresi"
         }
       }
     }

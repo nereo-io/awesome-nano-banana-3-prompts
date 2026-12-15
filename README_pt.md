@@ -6,19 +6,19 @@ Seleção curada de prompts de **Nano Banana 3** com prévias reais, variáveis 
 
 **[Testar Nano Banana 3 online no Nereo →](https://www.nereo.io/pt/nano-banana-3?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_nano_banana_3)** · [Abrir workspace de imagem da Nereo](https://www.nereo.io/pt/image-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_nano_banana_3)
 
-**47** casos curados em **7** categorias · Atualizado em **2026-12-12** · Licença: **CC BY 4.0**
+**55** casos curados em **7** categorias · Atualizado em **2026-12-15** · Licença: **CC BY 4.0**
 
 ## Sumário
 
 - [Início Rápido](#início-rápido)
 - [Galeria de Prompts Curados](#galeria-de-prompts-curados)
   - [E-commerce e Produto (7)](#e-commerce-e-produto-7)
-  - [Pôster e Tipografia (9)](#pôster-e-tipografia-9)
-  - [Retrato e Editorial (8)](#retrato-e-editorial-8)
+  - [Pôster e Tipografia (11)](#pôster-e-tipografia-11)
+  - [Retrato e Editorial (13)](#retrato-e-editorial-13)
   - [Jogos, Anime e Live2D (8)](#jogos-anime-e-live2d-8)
   - [UI, Infográfico e Diagramas (4)](#ui-infográfico-e-diagramas-4)
   - [Consistência de Personagens e Múltiplos Ângulos (5)](#consistência-de-personagens-e-múltiplos-ângulos-5)
-  - [Detalhe 8K e Restauração (6)](#detalhe-8k-e-restauração-6)
+  - [Detalhe 8K e Restauração (7)](#detalhe-8k-e-restauração-7)
 - [Como Contribuir](#como-contribuir)
 - [Créditos e Atribuição](#créditos-e-atribuição)
 - [Licença](#licença)
@@ -401,7 +401,7 @@ Cut out my product, transparent background. Then 3 shots: white studio, oak tabl
 - **Criador original:** [@TeslaFanNewsX](https://x.com/TeslaFanNewsX/status/2130353009989234771) · Curtidas: 0 · Visualizações: 48
 - **[Testar este prompt no Nereo →](https://www.nereo.io/pt/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-007-transparent-cutout-three-studio-shots)**
 
-### Pôster e Tipografia (9)
+### Pôster e Tipografia (11)
 
 #### 1. Pôster tipográfico com o texto completo de Hamlet Ato 3 Cena 1
 
@@ -932,7 +932,256 @@ Dynamic, rhythmic composition in strictly flat color blocks of vermilion red, ca
 - **Criador original:** [@fmontes](https://x.com/fmontes/status/2130836354535678168) · Curtidas: 7 · Visualizações: 1,196
 - **[Testar este prompt no Nereo →](https://www.nereo.io/pt/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-016-bauhaus-constructivist-code-review-poster)**
 
-### Retrato e Editorial (8)
+#### 10. Pôster dividido de foto real e ilustração minimalista à mão (JSON)
+
+![Pôster dividido de foto real e ilustração minimalista à mão (JSON)](assets/cases/nb3-048-minimal-hand-drawn-memory-split-poster.webp)
+
+**Prompt:**
+
+```text
+{
+  "project": {
+    "title": "Minimal Hand-Drawn Memory Poster",
+    "type": "Photographic and Illustrated Split Poster",
+    "aspect_ratio": "3:4",
+    "orientation": "vertical",
+    "resolution": "4K",
+    "output_count": 1,
+    "reference_image": "[UPLOAD YOUR PHOTO]"
+  },
+  "layout": {
+    "structure": "Two equal horizontal panels",
+    "top_half": "50%",
+    "bottom_half": "50%",
+    "alignment": "Perfectly aligned edge-to-edge",
+    "divider": "Clean, seamless horizontal separation",
+    "outer_borders": false
+  },
+  "top_panel": {
+    "style": "Original photographic reality",
+    "instruction": "Display the uploaded reference photograph exactly as provided.",
+    "preserve": [
+      "Original facial identity",
+      "Natural skin tones",
+      "Original colors",
+      "Facial expressions",
+      "Body proportions",
+      "Poses and gestures",
+      "Outfits and accessories",
+      "Background details",
+      "Lighting and shadows",
+      "Original composition"
+    ],
+    "modifications": "None",
+    "retouching": false,
+    "filters": false,
+    "text_overlay": false
+  },
+  "bottom_panel": {
+    "style": "Minimal flat hand-drawn cartoon poster",
+    "instruction": "Redraw the exact same photograph as a charming, simplified editorial illustration with a playful travel keepsake aesthetic.",
+    "reference_consistency": {
+      "facial_likeness": "Strictly preserved",
+      "number_of_people": "Identical to reference",
+      "composition": "Identical to reference",
+      "camera_angle": "Identical to reference",
+      "poses": "Identical to reference",
+      "outfits": "Preserve original designs and colors",
+      "accessories": "Preserve all recognizable accessories",
+      "subject_placement": "Maintain original spatial relationships"
+    },
+    "illustration_style": {
+      "linework": "Clean, confident, slightly organic hand-drawn dark outlines",
+      "line_weight": "Consistent medium-weight outlines",
+      "shapes": "Simple, rounded and expressive silhouettes",
+      "coloring": "Solid flat color fills",
+      "color_palette": "Soft, harmonious colors inspired by the original photograph",
+      "gradients": false,
+      "realistic_shading": false,
+      "textures": false,
+      "dimensionality": "Strictly 2D",
+      "aesthetic": [
+        "Minimalist cartoon illustration",
+        "Contemporary editorial artwork",
+        "Hand-drawn travel poster",
+        "Personalized illustrated keepsake",
+        "Playful nostalgic charm"
+      ]
+    },
+    "facial_features": {
+      "appearance": "Very clean, smooth and recognizable",
+      "eyes": "Simple expressive illustrated eyes",
+      "eyebrows": "Minimal curved strokes",
+      "nose": "Small simplified line",
+      "mouth": "Simple expressive curved line",
+      "cheeks": "Subtle soft blush using flat pastel shapes",
+      "skin": "Smooth, uniform flat color",
+      "expression": "Preserve the emotion of the original photograph",
+      "skin_texture": false,
+      "wrinkles": false,
+      "unnecessary_facial_lines": false
+    },
+    "environment": {
+      "sky": {
+        "color": "Warm, soft cream",
+        "appearance": "Plain, empty and minimal",
+        "clouds": false,
+        "small_details": false,
+        "sun": "Optional simple solid-colored circle when appropriate to the scene"
+      },
+      "background": {
+        "instruction": "Retain only the largest and most recognizable environmental elements from the reference photograph.",
+        "allowed_elements": [
+          "Mountains",
+          "Buildings",
+          "Sea",
+          "Large rocks",
+          "Trees",
+          "Major architectural landmarks"
+        ],
+        "rendering": "Simplified solid geometric and organic shapes",
+        "detail_level": "Extremely minimal"
+      },
+      "land_and_water": {
+        "appearance": "Large uninterrupted areas of flat color",
+        "remove": [
+          "Small stones",
+          "Individual grass blades",
+          "Surface textures",
+          "Complex reflections",
+          "Unnecessary patterns",
+          "Distant objects",
+          "Visual clutter"
+        ]
+      },
+      "negative_space": "Generous open space surrounding the subjects and typography"
+    }
+  },
+  "typography": {
+    "placement": "Bottom illustrated panel only",
+    "font_style": "Playful, bold, naturally imperfect handwritten lettering",
+    "main_title": {
+      "content": "[AUTO-GENERATE A 2-4 WORD TITLE INSPIRED BY THE PHOTO'S MOOD]",
+      "position": "Top-left corner of the illustrated panel",
+      "size": "Large and visually dominant",
+      "weight": "Bold",
+      "colors": "One to three bold complementary colors",
+      "style": "Expressive hand-lettered typography"
+    },
+    "tagline": {
+      "content": "[AUTO-GENERATE A SHORT MEANINGFUL TAGLINE]",
+      "position": "Directly beneath the main title",
+      "size": "Small to medium",
+      "style": "Casual handwritten lettering"
+    },
+    "quote": {
+      "content": "[AUTO-GENERATE A SHORT POETIC QUOTE INSPIRED BY THE MOMENT]",
+      "position": "Available bottom corner",
+      "line_count": "2-3 lines",
+      "size": "Small",
+      "style": "Delicate handwritten script"
+    },
+    "location_and_year": {
+      "content": "[LOCATION], [YEAR]",
+      "position": "Near the bottom center",
+      "style": "Small uppercase lettering",
+      "letter_spacing": "Slightly expanded"
+    },
+    "edition_number": {
+      "content": "No. 01",
+      "position": "Available free corner",
+      "style": "Small handwritten lettering",
+      "decoration": "Single short hand-drawn underline"
+    },
+    "text_rules": [
+      "Ensure accurate spelling",
+      "Maintain excellent readability",
+      "Never cover faces or important subject details",
+      "Keep all lettering within the illustrated panel",
+      "Generate emotionally relevant text",
+      "Maintain balanced spacing",
+      "Never display placeholder instructions"
+    ]
+  },
+  "creative_direction": {
+    "mood": [
+      "Heartwarming",
+      "Nostalgic",
+      "Playful",
+      "Personal",
+      "Cheerful",
+      "Timeless"
+    ],
+    "visual_priority": "People remain the primary focal point",
+    "design_philosophy": "Transform an everyday photograph into a beautifully simplified illustrated memory while preserving its emotional authenticity.",
+    "finish": "Premium, clean, print-ready editorial poster"
+  },
+  "negative_prompt": [
+    "Altered original photograph",
+    "Identity changes",
+    "Face distortion",
+    "Different poses",
+    "Changed clothing",
+    "Missing accessories",
+    "Additional people",
+    "Incorrect anatomy",
+    "Extra fingers",
+    "Photorealistic illustration",
+    "3D rendering",
+    "Anime styling",
+    "Excessive caricature",
+    "Realistic skin texture",
+    "Wrinkles",
+    "Complex facial details",
+    "Gradients",
+    "Realistic shadows",
+    "Watercolor textures",
+    "Paper grain",
+    "Heavy texture",
+    "Overly detailed backgrounds",
+    "Clouds",
+    "Visual clutter",
+    "Unnecessary decorative elements",
+    "Extra doodles",
+    "Arrows",
+    "Watermarks",
+    "Logos",
+    "Slider dots",
+    "App interface",
+    "Misspelled text",
+    "Unreadable typography",
+    "Text covering faces",
+    "Unequal panel proportions"
+  ]
+}
+```
+
+- **Variáveis:** `{{UPLOAD YOUR PHOTO}}`, `{{LOCATION}}`, `{{YEAR}}`
+- **Criador original:** [@Just_sharon7](https://x.com/Just_sharon7/status/2132088972541145300) · Curtidas: 239 · Visualizações: 28,186
+- **[Testar este prompt no Nereo →](https://www.nereo.io/pt/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-048-minimal-hand-drawn-memory-split-poster)**
+
+#### 11. Cartão de Natal vintage desenhado à mão a partir de foto de casal
+
+![Cartão de Natal vintage desenhado à mão a partir de foto de casal](assets/cases/nb3-051-vintage-christmas-greeting-card-couple.webp)
+
+**Prompt:**
+
+```text
+Transform the uploaded reference photo into a charming, hand-drawn vintage Christmas greeting-card illustration. Preserve both people's exact facial identities, recognizable features, hairstyles, skin tones, and overall likeness from the uploaded photo.
+
+Illustrate the couple in a cute, romantic cartoon-storybook style, with warm expressions, soft rosy cheeks, and natural poses. Surround them with a decorated Christmas tree, red bows, golden stars, poinsettia flowers, festive lights, and a cozy Christmas atmosphere.
+
+Add large, bold, hand-painted red lettering at the top reading "MERRY CHRISTMAS".
+
+Use a warm cream paper background, rich Christmas red, forest green, golden yellow, and dark brown. Vintage gouache and colored-pencil texture, visible brush strokes, slightly imperfect hand-drawn outlines, and nostalgic handmade greeting-card aesthetics.
+
+Portrait 4:5 composition. Maintain strong facial resemblance to the uploaded reference. No photorealism, no extra people, no watermark.
+```
+
+- **Criador original:** [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2132390490477896119) · Curtidas: 59 · Visualizações: 4,522
+- **[Testar este prompt no Nereo →](https://www.nereo.io/pt/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-051-vintage-christmas-greeting-card-couple)**
+
+### Retrato e Editorial (13)
 
 #### 1. Retrato masculino de luxo low-key com óculos bordô translúcidos
 
@@ -1210,6 +1459,123 @@ ASPECT RATIO: 3:4
 
 - **Criador original:** [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2130639669029413253) · Curtidas: 39 · Visualizações: 3,597
 - **[Testar este prompt no Nereo →](https://www.nereo.io/pt/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-024-rainstorm-fantasy-warrior-black-umbrella)**
+
+#### 9. Retrato noturno estilo paparazzi com flash direto na ponte
+
+![Retrato noturno estilo paparazzi com flash direto na ponte](assets/cases/nb3-050-paparazzi-night-flash-bridge-portrait.webp)
+
+**Prompt:**
+
+```text
+Use my uploaded photo as the person. Keep my exact face, facial features, skin tone, hairstyle, hair colour and body type. Do not change my identity, age or ethnicity, and do not beautify or reshape my face.
+Create a candid paparazzi-style night photograph of me in 4:5 portrait format, framed from the waist up, as if a photographer caught me on a night out.
+Camera and film: shot on a 35mm point-and-shoot film camera with a 35mm lens, Kodak Portra 400 colour, visible fine film grain, slightly soft focus, a slight tilt to the frame and imperfect off-centre snapshot framing.
+Lighting: one hard direct on-camera flash aimed straight at me. I am lit brightly and evenly from the front, with a crisp dark shadow just behind me and fast light falloff, so the background stays dark. No studio lighting, no softbox, no rim light, no coloured gels.
+Skin and detail: real unretouched skin with visible pores, natural texture and a slight shine on the forehead, nose and cheekbones from the flash. A few stray flyaway hairs. Natural creases and wrinkles in the clothes. Sharp catchlight from the flash in both eyes.
+Background: night-time, dark and slightly out of focus, with blurred lights behind me in red, green, amber and white, and a little motion blur in the background only. No readable signs, logos or text anywhere.
+Mood: relaxed, confident and caught in the moment, looking into the lens, like a fashion magazine party photo or a celebrity street snap.
+Outfit, pose and location: Long black wool coat over a cream knit. On a river bridge at night beside an ornate lamp post, back mostly to the camera, turning to look at the lens with one hand lifting the collar. City lights reflected in the water.
+```
+
+- **Criador original:** [@weiinberg](https://x.com/weiinberg/status/2131745185940083115) · Curtidas: 106 · Visualizações: 3,643
+- **[Testar este prompt no Nereo →](https://www.nereo.io/pt/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-050-paparazzi-night-flash-bridge-portrait)**
+
+#### 10. Retrato editorial com camisa carmesim e parede verde-petróleo
+
+![Retrato editorial com camisa carmesim e parede verde-petróleo](assets/cases/nb3-052-crimson-shirt-teal-wall-editorial.webp)
+
+**Prompt:**
+
+```text
+Create an ultra-realistic, vibrant editorial portrait of a handsome young man with dark messy hair, a well-groomed beard and glasses. He is wearing a saturated crimson red button-up shirt with a mandarin collar, slightly unbuttoned at the neckline, and a classic Casio rectangular digital wristwatch with an electric cobalt blue resin strap.
+
+He is standing and leaning his shoulder casually against a wall, one hand running through his messy hair, the other hand tucked in his pocket with the wristwatch clearly visible. His head is tilted slightly, and he looks straight into the camera with a confident, calm, slightly playful expression and a subtle smirk.
+
+Capture a medium waist-up portrait from a slightly low camera angle. Position the subject slightly off-center to the left, leaving generous negative space on the right side of the frame.
+
+The background is a rich textured teal wall with a hard diagonal beam of warm golden sunlight cutting across it, casting a crisp natural shadow of his head and shoulders on the wall. Use directional golden-hour light from the left, warmly illuminating his face, hand and shirt, with soft shadow falloff on the other side. Bold complementary color contrast between the red shirt and the teal wall, rich saturated colors, cinematic color grading, subtle analog film grain, authentic skin pores, natural facial imperfections, realistic hair strands, candid editorial photography, 50mm portrait lens, shallow depth of field, photorealistic, 8K resolution, vertical 3:4 aspect ratio.
+
+Use the uploaded reference image to preserve the exact facial identity, facial proportions, hairstyle, beard and glasses only. The pose, clothing color, background, lighting and composition should follow this prompt instead of the reference.
+
+Negative prompt: Plastic skin, excessive retouching, artificial facial features, CGI, glossy skin, exaggerated muscles, distorted hands, extra fingers, black and white, desaturated colors, dull colors, flat lighting, excessive sharpness, oversaturated skin tone, watermark.
+```
+
+- **Criador original:** [@Fujimoto_hina](https://x.com/Fujimoto_hina/status/2132402041624687005) · Curtidas: 59 · Visualizações: 1,597
+- **[Testar este prompt no Nereo →](https://www.nereo.io/pt/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-052-crimson-shirt-teal-wall-editorial)**
+
+#### 11. Editorial de moda denim de luxo em estúdio azul meia-noite
+
+![Editorial de moda denim de luxo em estúdio azul meia-noite](assets/cases/nb3-053-midnight-blue-studio-fashion-editorial.webp)
+
+**Prompt:**
+
+```text
+Create an extraordinary, ultra-photorealistic luxury fashion editorial photograph featuring a beautiful adult female fashion model. The image should look like a genuine photograph captured for an internationally renowned fashion magazine, not AI-generated artwork.
+
+### 1. THE MODEL
+A naturally beautiful adult woman with long, voluminous, softly wavy chestnut-brown hair, expressive hazel-brown eyes, naturally defined facial features and realistic skin texture. Elegant facial proportions, subtle natural makeup, softly glossy lips and a confident yet effortless expression.
+
+### 2. ICONIC NEW POSE
+The model is seated diagonally on a premium minimalist black designer chair in a sophisticated photography studio. Her upper body leans slightly forward with relaxed shoulders. One elbow rests casually on the chair's back while her fingers gently touch the brim of her baseball cap. Her other hand rests naturally on her upper thigh.
+
+One leg is comfortably extended forward while the other is slightly bent, creating an asymmetrical editorial composition. Her head turns subtly toward the camera, maintaining direct eye contact with a captivating, understated expression.
+
+The pose must feel spontaneous, fashionable and naturally confident — like an authentic behind-the-scenes moment from a luxury fashion campaign.
+
+### 3. PREMIUM OUTFIT
+- Oversized vintage-wash blue denim jacket with beautifully detailed stitching.
+- Fitted premium black cropped T-shirt.
+- High-waisted charcoal-grey distressed wide-leg jeans.
+- Stylish faded-grey baseball cap.
+- Premium black-and-white retro sneakers.
+- Delicate silver necklace, elegant bracelet and minimalist luxury wristwatch.
+
+Every garment must have realistic fabric texture, natural folds and accurate proportions.
+
+### 4. ENVIRONMENT & BACKGROUND
+A beautifully designed deep midnight-blue photography studio with subtle architectural textures, a sophisticated matte-black chair and a clean, uncluttered environment. Soft blue-grey tonal gradients create depth without distracting from the model.
+
+### 5. PROFESSIONAL PHOTOGRAPHY
+Captured using a high-end full-frame professional camera, 85mm portrait lens, realistic optical depth of field, carefully controlled studio lighting, soft directional key light and subtle natural shadows.
+
+Show incredibly detailed skin pores, realistic facial micro-textures, individual hair strands, natural hands, authentic denim stitching and lifelike material reflections.
+
+### 6. FINAL VISUAL QUALITY
+Ultra-photorealistic 8K editorial photography, premium international fashion advertising, sophisticated composition, natural human anatomy, realistic proportions, cinematic colour science, exquisite details and exceptional photographic realism.
+
+**STRICT QUALITY RULES:** No plastic skin, no excessive beauty filters, no cartoon appearance, no artificial facial symmetry, no distorted fingers, no extra limbs, no unrealistic body proportions, no over-sharpening, no text, no logos, no watermark.
+
+**FORMAT:** Vertical 9:16 luxury fashion wallpaper. The final result must look like an actual high-budget professional fashion photoshoot.
+```
+
+- **Criador original:** [@AaqibVx](https://x.com/AaqibVx/status/2132476973004042334) · Curtidas: 56 · Visualizações: 1,392
+- **[Testar este prompt no Nereo →](https://www.nereo.io/pt/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-053-midnight-blue-studio-fashion-editorial)**
+
+#### 12. Retrato de moda em estúdio branco com cabelo ao vento e look preto
+
+![Retrato de moda em estúdio branco com cabelo ao vento e look preto](assets/cases/nb3-054-white-studio-windblown-fashion-portrait.webp)
+
+**Prompt:**
+
+```text
+Strictly preserve appearance 1:1 — face, features, proportions, skin texture. Cinematic effect. Straight long hair, makeup: glowing skin, contouring, lips in a dusty rose shade. Camera almost close to the face, 85mm, shallow depth of field. Hair styled in a multi-layered cascade, ends turned inward, hair chaotically flying across the face and partially covering one eye. She stands in profile, hands hidden behind her back, looking at the camera. She is wearing a shortened black woolen jacket with accent shoulders and a black sequined pencil skirt. Gaze tender, lively, not posing. Cute half-smile. Focus only on the eyes and lip line, the rest dissolves in soft grain. Background white studio. Atmosphere strange, intimate and cinematic. Hard directional light, glossy fashion photography. Canon EOS R5, 85mm, F/2.0, ISO 100, Ultra HD, editorial retouch, realistic skin, no AI artifacts. Aspect ratio 4:5.
+```
+
+- **Criador original:** [@oye_samia](https://x.com/oye_samia/status/2132422852947349514) · Curtidas: 56 · Visualizações: 1,145
+- **[Testar este prompt no Nereo →](https://www.nereo.io/pt/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-054-white-studio-windblown-fashion-portrait)**
+
+#### 13. Retrato masculino dark academia com jaqueta de couro e porta bordô
+
+![Retrato masculino dark academia com jaqueta de couro e porta bordô](assets/cases/nb3-055-dark-academia-burgundy-door-portrait.webp)
+
+**Prompt:**
+
+```text
+A medium editorial portrait of a young adult male centered and angled at a 45-degree turn, wearing an all-black outfit of an oversized jet-black leather bomber jacket, chunky ribbed turtleneck, leather gloves, pleated trousers, and thin dark-rimmed glasses. His medium-short dark brown hair reaches mid-ear and nape in a textured swept-back side-part cut slightly left of center, showing natural waves, a satin finish, and minor flyaways. With a serious, posed expression, neutral closed lips, and eyes gazing off-camera to the right, he raises his gloved left hand to lightly grip the turtleneck collar while tucking his gloved right hand into his trouser pocket. He stands outdoors against a pristine, ornate deep burgundy wooden double door with warm crimson undertones, smooth satin-painted vertical paneling, carved architectural moldings, and vintage antique brass handles along the lower edges. Soft, moderately directional daylight from the front-left illuminates the scene with medium contrast and ambient fill, casting short, soft-edged deep black shadows into the clothing folds and door moldings while catching subtle highlights on the leather sleeves, right cheek, glasses, and brass hardware. The warm, moody, high-contrast palette of jet black, deep burgundy, warm beige skin, and antique brass evokes a sophisticated dark academia and European street-style aesthetic. Captured straight-on as a tack-sharp digital photograph on an 85mm lens at f/2.8 with shallow depth of field, subtle warm film grain, and a faint vintage cursive watermark angled along the lower jacket edge, framed in a 3:4 vertical portrait aspect ratio.
+```
+
+- **Criador original:** [@pictsbyai](https://x.com/pictsbyai/status/2132389630251270152) · Curtidas: 56 · Visualizações: 1,088
+- **[Testar este prompt no Nereo →](https://www.nereo.io/pt/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-055-dark-academia-burgundy-door-portrait)**
 
 ### Jogos, Anime e Live2D (8)
 
@@ -1638,7 +2004,7 @@ Generate @image2 as a character reference sheet, matching the exact layout, pose
 - **Criador original:** [@brestho](https://x.com/brestho/status/2131395665515151542) · Curtidas: 6 · Visualizações: 635
 - **[Testar este prompt no Nereo →](https://www.nereo.io/pt/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-041-six-view-reference-sheet-pose-transfer)**
 
-### Detalhe 8K e Restauração (6)
+### Detalhe 8K e Restauração (7)
 
 #### 1. Fotografia de museu em 8K de objeto em vidro cristalino minimalista
 
@@ -1929,6 +2295,30 @@ A candid, cinematic 35mm photograph taken inside a cramped, dimly lit antique wa
 
 - **Criador original:** [@Inmerson](https://x.com/Inmerson/status/2130334358170968540) · Curtidas: 88 · Visualizações: 31,941
 - **[Testar este prompt no Nereo →](https://www.nereo.io/pt/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-047-watchmaker-workshop-optical-refraction-test)**
+
+#### 7. Foto 35mm com flash direto de filhote e coleira gravada
+
+![Foto 35mm com flash direto de filhote e coleira gravada](assets/cases/nb3-049-candid-35mm-flash-puppy-apartment.webp)
+
+**Prompt:**
+
+```text
+A candid 35mm film direct-flash snapshot taken at very close range with an ultra-wide lens, looking slightly upward in a cozy, lived-in apartment room.
+
+MAN: A man in his twenties with a defined jawline, almond-shaped light brown eyes, straight thick brows, a straight nose, and natural lips. Messy, layered, textured short-to-medium hair in soft dark brown, with loose strands and flyaways frozen mid-motion by the flash. He leans in from the left side of the frame, head tilted slightly upward as he looks affectionately at the puppy he is holding, wearing a warm, subtle, natural half-smile. Small silver stud earrings. He wears a vintage cream-white athletic tracksuit jacket with dark green and navy striped collar and shoulder piping, unzipped slightly at the neck. His upper body is cropped at the chest, with both arms raised toward the upper right to lift the puppy.
+
+DOG: A chubby brown-and-tan brindle puppy with a pale cream belly, held up high in the upper right of the frame by the man's hands. The man's hands support the puppy under its chest and front legs, while one of the puppy's front paws playfully rests against the man's chin. Its floppy-tipped ears are perked up and its bright eyes look toward the camera, mouth open in a happy pant with a pink tongue visible. Dense, individual fur strands and muzzle hairs catch the flash. Around its neck is a thin black leather collar with a small round brushed-steel tag hanging at its chest, engraved with the word "INU" in recessed letters.
+
+COMPOSITION: The man sits on the left side of the frame in profile/three-quarter view looking up at the puppy, while the held puppy occupies the upper right, creating a candid, natural moment of interaction. Behind them is a warm off-white ceiling corner with simple crown molding, a glimpse of an open closet doorway with books on the left, and a framed vintage poster on the wall in the dim background. Subtle wide-angle distortion along the ceiling edges. Deep focus keeps both the man and the puppy sharp.
+
+LIGHTING: A single hard, direct on-camera flash positioned slightly to the right of the lens, freezing their movement and casting a soft-edged dark shadow behind them onto the wall to the left. Crisp specular highlights on the puppy's wet nose, the man's skin, and the metal tag. Natural flash falloff darkens the room corners and background edges.
+
+SKIN & FILM TEXTURE: Ultra-realistic bare skin with visible pores, subtle freckles, natural flush on cheeks, and authentic imperfections—no retouching or AI smoothing. 90s point-and-shoot 35mm film aesthetic with subtle Kodak Portra 400 grain, warm skin highlights, slightly cool-green shadows, muted contrast, and a genuine spontaneous snapshot feel.
+no film border, no scan artifacts, no HDR, no AI enhancement, no bokeh, no watermark, no text other than "INU" on the tag.
+```
+
+- **Criador original:** [@Satori_btc](https://x.com/Satori_btc/status/2132432422084243486) · Curtidas: 108 · Visualizações: 22,374
+- **[Testar este prompt no Nereo →](https://www.nereo.io/pt/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-049-candid-35mm-flash-puppy-apartment)**
 
 ## Como Contribuir
 

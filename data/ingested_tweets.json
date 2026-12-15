@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T13:43:05Z",
+  "updated_at": "2026-12-15T07:20:09Z",
   "tweet_ids": [
     "2130181131735859646",
     "2130184563087347898",
@@ -415,12 +415,46 @@
     "2131726904755646824",
     "2131728309813731691",
     "2131734006823846331",
+    "2131736112531902795",
     "2131736363615567952",
     "2131738943833960762",
     "2131741557774844316",
     "2131742490143400151",
     "2131743527893942528",
-    "2131745119250285047"
+    "2131745119250285047",
+    "2131745185940083115",
+    "2131756527656857734",
+    "2131796750541464005",
+    "2131797292160315763",
+    "2131847110299455746",
+    "2131882660977054012",
+    "2132031110037307808",
+    "2132069904316572073",
+    "2132088972541145300",
+    "2132122231438458925",
+    "2132163517281079625",
+    "2132170853156868172",
+    "2132222063473795230",
+    "2132333415991267374",
+    "2132389630251270152",
+    "2132390490477896119",
+    "2132402041624687005",
+    "2132413545224753513",
+    "2132413656243581123",
+    "2132422852947349514",
+    "2132427486898090266",
+    "2132432422084243486",
+    "2132467008906141969",
+    "2132476973004042334",
+    "2132509068699074810",
+    "2132517238812844488",
+    "2132518991151178011",
+    "2132550506275107145",
+    "2132553762749243506",
+    "2132555373244784676",
+    "2132557612231045151",
+    "2132584670189809804",
+    "2132602683765006651"
   ],
   "records": {
     "2131158061243105457": {
@@ -3362,6 +3396,192 @@
       "author_handle": "@SilvaSethquol",
       "tweet_url": "https://x.com/SilvaSethquol/status/2131021615638954344",
       "processed_at": "2026-12-12"
+    },
+    "2132088972541145300": {
+      "status": "accepted",
+      "case_id": "nb3-048-minimal-hand-drawn-memory-split-poster",
+      "author_handle": "@Just_sharon7",
+      "tweet_url": "https://x.com/Just_sharon7/status/2132088972541145300",
+      "processed_at": "2026-12-15"
+    },
+    "2132432422084243486": {
+      "status": "accepted",
+      "case_id": "nb3-049-candid-35mm-flash-puppy-apartment",
+      "author_handle": "@Satori_btc",
+      "tweet_url": "https://x.com/Satori_btc/status/2132432422084243486",
+      "processed_at": "2026-12-15"
+    },
+    "2131745185940083115": {
+      "status": "accepted",
+      "case_id": "nb3-050-paparazzi-night-flash-bridge-portrait",
+      "author_handle": "@weiinberg",
+      "tweet_url": "https://x.com/weiinberg/status/2131745185940083115",
+      "processed_at": "2026-12-15"
+    },
+    "2132390490477896119": {
+      "status": "accepted",
+      "case_id": "nb3-051-vintage-christmas-greeting-card-couple",
+      "author_handle": "@Goodmanprotocol",
+      "tweet_url": "https://x.com/Goodmanprotocol/status/2132390490477896119",
+      "processed_at": "2026-12-15"
+    },
+    "2132402041624687005": {
+      "status": "accepted",
+      "case_id": "nb3-052-crimson-shirt-teal-wall-editorial",
+      "author_handle": "@Fujimoto_hina",
+      "tweet_url": "https://x.com/Fujimoto_hina/status/2132402041624687005",
+      "processed_at": "2026-12-15"
+    },
+    "2132476973004042334": {
+      "status": "accepted",
+      "case_id": "nb3-053-midnight-blue-studio-fashion-editorial",
+      "author_handle": "@AaqibVx",
+      "tweet_url": "https://x.com/AaqibVx/status/2132476973004042334",
+      "processed_at": "2026-12-15"
+    },
+    "2132422852947349514": {
+      "status": "accepted",
+      "case_id": "nb3-054-white-studio-windblown-fashion-portrait",
+      "author_handle": "@oye_samia",
+      "tweet_url": "https://x.com/oye_samia/status/2132422852947349514",
+      "processed_at": "2026-12-15"
+    },
+    "2132389630251270152": {
+      "status": "accepted",
+      "case_id": "nb3-055-dark-academia-burgundy-door-portrait",
+      "author_handle": "@pictsbyai",
+      "tweet_url": "https://x.com/pictsbyai/status/2132389630251270152",
+      "processed_at": "2026-12-15"
+    },
+    "2131736112531902795": {
+      "status": "rejected",
+      "reason": "no_complete_prompt_or_promo_or_video_or_trademark",
+      "processed_at": "2026-12-15"
+    },
+    "2131756527656857734": {
+      "status": "rejected",
+      "reason": "no_complete_prompt_or_promo_or_video_or_trademark",
+      "processed_at": "2026-12-15"
+    },
+    "2131796750541464005": {
+      "status": "rejected",
+      "reason": "no_complete_prompt_or_promo_or_video_or_trademark",
+      "processed_at": "2026-12-15"
+    },
+    "2131797292160315763": {
+      "status": "rejected",
+      "reason": "no_complete_prompt_or_promo_or_video_or_trademark",
+      "processed_at": "2026-12-15"
+    },
+    "2131847110299455746": {
+      "status": "rejected",
+      "reason": "no_complete_prompt_or_promo_or_video_or_trademark",
+      "processed_at": "2026-12-15"
+    },
+    "2131882660977054012": {
+      "status": "rejected",
+      "reason": "no_complete_prompt_or_promo_or_video_or_trademark",
+      "processed_at": "2026-12-15"
+    },
+    "2132031110037307808": {
+      "status": "rejected",
+      "reason": "no_complete_prompt_or_promo_or_video_or_trademark",
+      "processed_at": "2026-12-15"
+    },
+    "2132069904316572073": {
+      "status": "rejected",
+      "reason": "no_complete_prompt_or_promo_or_video_or_trademark",
+      "processed_at": "2026-12-15"
+    },
+    "2132122231438458925": {
+      "status": "rejected",
+      "reason": "no_complete_prompt_or_promo_or_video_or_trademark",
+      "processed_at": "2026-12-15"
+    },
+    "2132163517281079625": {
+      "status": "rejected",
+      "reason": "no_complete_prompt_or_promo_or_video_or_trademark",
+      "processed_at": "2026-12-15"
+    },
+    "2132170853156868172": {
+      "status": "rejected",
+      "reason": "no_complete_prompt_or_promo_or_video_or_trademark",
+      "processed_at": "2026-12-15"
+    },
+    "2132222063473795230": {
+      "status": "rejected",
+      "reason": "no_complete_prompt_or_promo_or_video_or_trademark",
+      "processed_at": "2026-12-15"
+    },
+    "2132333415991267374": {
+      "status": "rejected",
+      "reason": "no_complete_prompt_or_promo_or_video_or_trademark",
+      "processed_at": "2026-12-15"
+    },
+    "2132413545224753513": {
+      "status": "rejected",
+      "reason": "no_complete_prompt_or_promo_or_video_or_trademark",
+      "processed_at": "2026-12-15"
+    },
+    "2132413656243581123": {
+      "status": "rejected",
+      "reason": "no_complete_prompt_or_promo_or_video_or_trademark",
+      "processed_at": "2026-12-15"
+    },
+    "2132427486898090266": {
+      "status": "rejected",
+      "reason": "no_complete_prompt_or_promo_or_video_or_trademark",
+      "processed_at": "2026-12-15"
+    },
+    "2132467008906141969": {
+      "status": "rejected",
+      "reason": "no_complete_prompt_or_promo_or_video_or_trademark",
+      "processed_at": "2026-12-15"
+    },
+    "2132509068699074810": {
+      "status": "rejected",
+      "reason": "no_complete_prompt_or_promo_or_video_or_trademark",
+      "processed_at": "2026-12-15"
+    },
+    "2132517238812844488": {
+      "status": "rejected",
+      "reason": "no_complete_prompt_or_promo_or_video_or_trademark",
+      "processed_at": "2026-12-15"
+    },
+    "2132518991151178011": {
+      "status": "rejected",
+      "reason": "no_complete_prompt_or_promo_or_video_or_trademark",
+      "processed_at": "2026-12-15"
+    },
+    "2132550506275107145": {
+      "status": "rejected",
+      "reason": "no_complete_prompt_or_promo_or_video_or_trademark",
+      "processed_at": "2026-12-15"
+    },
+    "2132553762749243506": {
+      "status": "rejected",
+      "reason": "no_complete_prompt_or_promo_or_video_or_trademark",
+      "processed_at": "2026-12-15"
+    },
+    "2132555373244784676": {
+      "status": "rejected",
+      "reason": "no_complete_prompt_or_promo_or_video_or_trademark",
+      "processed_at": "2026-12-15"
+    },
+    "2132557612231045151": {
+      "status": "rejected",
+      "reason": "no_complete_prompt_or_promo_or_video_or_trademark",
+      "processed_at": "2026-12-15"
+    },
+    "2132584670189809804": {
+      "status": "rejected",
+      "reason": "no_complete_prompt_or_promo_or_video_or_trademark",
+      "processed_at": "2026-12-15"
+    },
+    "2132602683765006651": {
+      "status": "rejected",
+      "reason": "no_complete_prompt_or_promo_or_video_or_trademark",
+      "processed_at": "2026-12-15"
     }
   }
 }

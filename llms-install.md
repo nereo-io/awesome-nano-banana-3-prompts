@@ -1,6 +1,6 @@
 # AI Agent & LLM Integration Guide (`llms-install.md`)
 
-This repository contains **47** structured **Nano Banana 3** prompts in machine-readable JSON at [`data/cases.json`](data/cases.json).
+This repository contains **55** structured **Nano Banana 3** prompts in machine-readable JSON at [`data/cases.json`](data/cases.json).
 
 ## 1. Read Prompts Programmatically
 
