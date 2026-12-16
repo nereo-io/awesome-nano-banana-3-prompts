@@ -2,7 +2,7 @@
   "version": 1,
   "model": "nano-banana-3",
   "repo_slug": "awesome-nano-banana-3-prompts",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "r2_cdn_base": "https://r2.nereo.io",
   "r2_prefix": "oss/awesome-nano-banana-3-prompts/cases",
   "use_r2": false,
@@ -2884,6 +2884,56 @@
         },
         "tr": {
           "title": "Geleneksel Siheyuan Avlusunda Sarı Çiçekli Çipao 35mm Portre"
+        }
+      }
+    },
+    {
+      "id": "nb3-058-vintage-flash-four-women-living-room",
+      "title": "Vintage 90s Direct-Flash Four-Generation Living Room Portrait",
+      "category": "Portrait & Editorial",
+      "prompt": "a medium shot of four women in an indoor setting with a vintage style, captured in a flash photograph with noticeable grain. in the foreground, a young woman with curly brown hair rests her cheek on her hand, looking directly at the camera. she wears a thick, brown faux fur coat over a dark green turtleneck sweater, with a gold chain necklace visible. behind her, three older women pose solemnly. to the left, a woman wearing thin, rectangular glasses, a high collared off white knit sweater, and subtle earrings leans slightly forward. in the center, a woman with short, dark brown hair stands tall, wearing a black turtleneck under a dark vest with ornate, colorful floral embroidery and gold jewelry. to the right, a woman with blonde hair, styled in a bob, wears a black lace top with long sleeves, a gold pendant necklace, and large gold hoop earrings. they are seated in a living room with warm toned decor, featuring a brown leather armchair in the bottom left, patterned pillows, a grandfather clock, and a framed painting on the wall behind them.",
+      "placeholders": [],
+      "author_handle": "@bri_guy_ai",
+      "tweet_url": "https://x.com/bri_guy_ai/status/2132895125827092833",
+      "media_local": "assets/cases/nb3-058-vintage-flash-four-women-living-room.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/cases/nb3-058-vintage-flash-four-women-living-room.webp",
+      "likes": 31,
+      "views": 1352,
+      "added_at": "2026-12-16",
+      "model": "nano-banana-3",
+      "source_media_url": "https://pbs.twimg.com/media/HZmOGt8WIAEtyt0.jpg",
+      "aspect_ratio": "3:4",
+      "notes": "Multi-subject prompt adherence showcase: four distinct subjects, outfits, expressions, and vintage living-room props rendered in authentic 90s direct-flash film grain.",
+      "i18n": {
+        "zh-CN": {
+          "title": "90s 复古胶片直闪多人合拍：客厅四位女性精准服饰与表情控制"
+        },
+        "zh-TW": {
+          "title": "90s 復古膠片直閃多人合拍：客廳四位女性精準服飾與表情控制"
+        },
+        "ja": {
+          "title": "90年代ヴィンテージ直フラッシュ：4人の衣装・表情を精密再現した家族風ポートレート"
+        },
+        "ko": {
+          "title": "90년대 빈티지 직광 플래시: 4인 다중 인물 의상·표정 정밀 제어 사진"
+        },
+        "es": {
+          "title": "Retrato vintage con flash directo de cuatro mujeres en salón retro"
+        },
+        "pt": {
+          "title": "Retrato vintage com flash direto de quatro mulheres em sala retrô"
+        },
+        "de": {
+          "title": "90er Vintage-Direktblitz-Gruppenporträt von vier Frauen im Wohnzimmer"
+        },
+        "fr": {
+          "title": "Portrait vintage au flash direct de quatre femmes dans un salon rétro"
+        },
+        "ru": {
+          "title": "Винтажный портрет четырёх женщин со вспышкой в гостиной 90-х"
+        },
+        "tr": {
+          "title": "90'lar Vintage Doğrudan Flaş: Oturma Odasında Dört Kadın Grup Portresi"
         }
       }
     }

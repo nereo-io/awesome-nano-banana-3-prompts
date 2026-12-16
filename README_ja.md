@@ -6,7 +6,7 @@ X コミュニティで話題の **Nano Banana 3** プロンプトをプレビ�
 
 **[Nereo で Nano Banana 3 をオンライン体験 →](https://www.nereo.io/ja/nano-banana-3?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_nano_banana_3)** · [Nereo AI 画像生成ワークスペースを開く](https://www.nereo.io/ja/image-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_nano_banana_3)
 
-**57** 件の厳選事例 · **7** カテゴリ · 更新日：**2026-12-15** · ライセンス：**CC BY 4.0**
+**58** 件の厳選事例 · **7** カテゴリ · 更新日：**2026-12-16** · ライセンス：**CC BY 4.0**
 
 ## 目次
 
@@ -14,7 +14,7 @@ X コミュニティで話題の **Nano Banana 3** プロンプトをプレビ�
 - [プロンプト実例一覧](#プロンプト実例一覧)
   - [EC・プロダクト撮影 (7)](#ecプロダクト撮影-7)
   - [ポスター・タイポグラフィ (11)](#ポスタータイポグラフィ-11)
-  - [ポートレート・エディトリアル (14)](#ポートレートエディトリアル-14)
+  - [ポートレート・エディトリアル (15)](#ポートレートエディトリアル-15)
   - [ゲーム・アニメ・Live2D (8)](#ゲームアニメlive2d-8)
   - [UI・インフォグラフィック・図解 (4)](#uiインフォグラフィック図解-4)
   - [キャラクター一貫性・三面図 (5)](#キャラクター一貫性三面図-5)
@@ -1181,7 +1181,7 @@ Portrait 4:5 composition. Maintain strong facial resemblance to the uploaded ref
 - **原作者:** [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2132390490477896119) · いいね：59 · 閲覧数：4,522
 - **[このプロンプトを Nereo で試す →](https://www.nereo.io/ja/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-051-vintage-christmas-greeting-card-couple)**
 
-### ポートレート・エディトリアル (14)
+### ポートレート・エディトリアル (15)
 
 #### 1. ローキー高級メンズファッション・バーガンディサングラスポートレート
 
@@ -1604,6 +1604,19 @@ not illustration, not anime, not 3D rendering, no AI skin. No distorted anatomy
 
 - **原作者:** [@tealdog2](https://x.com/tealdog2/status/2132879190844465492) · いいね：32 · 閲覧数：881
 - **[このプロンプトを Nereo で試す →](https://www.nereo.io/ja/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-057-siheyuan-courtyard-floral-cheongsam-portrait)**
+
+#### 15. 90年代ヴィンテージ直フラッシュ：4人の衣装・表情を精密再現した家族風ポートレート
+
+![90年代ヴィンテージ直フラッシュ：4人の衣装・表情を精密再現した家族風ポートレート](assets/cases/nb3-058-vintage-flash-four-women-living-room.webp)
+
+**プロンプト:**
+
+```text
+a medium shot of four women in an indoor setting with a vintage style, captured in a flash photograph with noticeable grain. in the foreground, a young woman with curly brown hair rests her cheek on her hand, looking directly at the camera. she wears a thick, brown faux fur coat over a dark green turtleneck sweater, with a gold chain necklace visible. behind her, three older women pose solemnly. to the left, a woman wearing thin, rectangular glasses, a high collared off white knit sweater, and subtle earrings leans slightly forward. in the center, a woman with short, dark brown hair stands tall, wearing a black turtleneck under a dark vest with ornate, colorful floral embroidery and gold jewelry. to the right, a woman with blonde hair, styled in a bob, wears a black lace top with long sleeves, a gold pendant necklace, and large gold hoop earrings. they are seated in a living room with warm toned decor, featuring a brown leather armchair in the bottom left, patterned pillows, a grandfather clock, and a framed painting on the wall behind them.
+```
+
+- **原作者:** [@bri_guy_ai](https://x.com/bri_guy_ai/status/2132895125827092833) · いいね：31 · 閲覧数：1,352
+- **[このプロンプトを Nereo で試す →](https://www.nereo.io/ja/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-058-vintage-flash-four-women-living-room)**
 
 ### ゲーム・アニメ・Live2D (8)
 

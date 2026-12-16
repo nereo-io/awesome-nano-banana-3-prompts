@@ -6,7 +6,7 @@
 
 **[立即在 Nereo 線上體驗 Nano Banana 3 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_nano_banana_3)** · [開啟 Nereo AI 生圖工作台](https://www.nereo.io/zh/image-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_nano_banana_3)
 
-共收錄 **57** 個精選案例 · 涵蓋 **7** 個分類 · 更新日期：**2026-12-15** · 授權：**CC BY 4.0**
+共收錄 **58** 個精選案例 · 涵蓋 **7** 個分類 · 更新日期：**2026-12-16** · 授權：**CC BY 4.0**
 
 ## 目錄導覽
 
@@ -14,7 +14,7 @@
 - [精選提示詞案例](#精選提示詞案例)
   - [電商主圖與產品攝影 (7)](#電商主圖與產品攝影-7)
   - [海報設計與字體排版 (11)](#海報設計與字體排版-11)
-  - [商業人像與雜誌大片 (14)](#商業人像與雜誌大片-14)
+  - [商業人像與雜誌大片 (15)](#商業人像與雜誌大片-15)
   - [遊戲美術、二次元與 Live2D (8)](#遊戲美術二次元與-live2d-8)
   - [UI 介面、資訊圖與圖表 (4)](#ui-介面資訊圖與圖表-4)
   - [角色一致性與多視角三視圖 (5)](#角色一致性與多視角三視圖-5)
@@ -1181,7 +1181,7 @@ Portrait 4:5 composition. Maintain strong facial resemblance to the uploaded ref
 - **原作者:** [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2132390490477896119) · 按讚：59 · 瀏覽：4,522
 - **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-051-vintage-christmas-greeting-card-couple)**
 
-### 商業人像與雜誌大片 (14)
+### 商業人像與雜誌大片 (15)
 
 #### 1. 暗調奢華男裝人像大片（酒紅半透明墨鏡 8K）
 
@@ -1604,6 +1604,19 @@ not illustration, not anime, not 3D rendering, no AI skin. No distorted anatomy
 
 - **原作者:** [@tealdog2](https://x.com/tealdog2/status/2132879190844465492) · 按讚：32 · 瀏覽：881
 - **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-057-siheyuan-courtyard-floral-cheongsam-portrait)**
+
+#### 15. 90s 復古膠片直閃多人合拍：客廳四位女性精準服飾與表情控制
+
+![90s 復古膠片直閃多人合拍：客廳四位女性精準服飾與表情控制](assets/cases/nb3-058-vintage-flash-four-women-living-room.webp)
+
+**提示詞:**
+
+```text
+a medium shot of four women in an indoor setting with a vintage style, captured in a flash photograph with noticeable grain. in the foreground, a young woman with curly brown hair rests her cheek on her hand, looking directly at the camera. she wears a thick, brown faux fur coat over a dark green turtleneck sweater, with a gold chain necklace visible. behind her, three older women pose solemnly. to the left, a woman wearing thin, rectangular glasses, a high collared off white knit sweater, and subtle earrings leans slightly forward. in the center, a woman with short, dark brown hair stands tall, wearing a black turtleneck under a dark vest with ornate, colorful floral embroidery and gold jewelry. to the right, a woman with blonde hair, styled in a bob, wears a black lace top with long sleeves, a gold pendant necklace, and large gold hoop earrings. they are seated in a living room with warm toned decor, featuring a brown leather armchair in the bottom left, patterned pillows, a grandfather clock, and a framed painting on the wall behind them.
+```
+
+- **原作者:** [@bri_guy_ai](https://x.com/bri_guy_ai/status/2132895125827092833) · 按讚：31 · 瀏覽：1,352
+- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-058-vintage-flash-four-women-living-room)**
 
 ### 遊戲美術、二次元與 Live2D (8)
 

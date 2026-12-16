@@ -6,7 +6,7 @@ Sélection de prompts **Nano Banana 3** issus de la communauté X avec aperçus 
 
 **[Essayer Nano Banana 3 en ligne sur Nereo →](https://www.nereo.io/fr/nano-banana-3?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_nano_banana_3)** · [Ouvrir l'espace image Nereo](https://www.nereo.io/fr/image-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_nano_banana_3)
 
-**57** cas sélectionnés dans **7** catégories · Mis à jour le **2026-12-15** · Licence : **CC BY 4.0**
+**58** cas sélectionnés dans **7** catégories · Mis à jour le **2026-12-16** · Licence : **CC BY 4.0**
 
 ## Table des matières
 
@@ -14,7 +14,7 @@ Sélection de prompts **Nano Banana 3** issus de la communauté X avec aperçus 
 - [Galerie de Prompts](#galerie-de-prompts)
   - [E-commerce et Produits (7)](#e-commerce-et-produits-7)
   - [Affiches et Typographie (11)](#affiches-et-typographie-11)
-  - [Portrait et Éditorial (14)](#portrait-et-éditorial-14)
+  - [Portrait et Éditorial (15)](#portrait-et-éditorial-15)
   - [Jeux, Anime et Live2D (8)](#jeux-anime-et-live2d-8)
   - [UI, Infographies et Diagrammes (4)](#ui-infographies-et-diagrammes-4)
   - [Cohérence de Personnage et Multi-vues (5)](#cohérence-de-personnage-et-multi-vues-5)
@@ -1181,7 +1181,7 @@ Portrait 4:5 composition. Maintain strong facial resemblance to the uploaded ref
 - **Créateur original:** [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2132390490477896119) · J'aime : 59 · Vues : 4,522
 - **[Tester ce prompt sur Nereo →](https://www.nereo.io/fr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-051-vintage-christmas-greeting-card-couple)**
 
-### Portrait et Éditorial (14)
+### Portrait et Éditorial (15)
 
 #### 1. Portrait mode homme low-key aux lunettes bordeaux translucides
 
@@ -1604,6 +1604,19 @@ not illustration, not anime, not 3D rendering, no AI skin. No distorted anatomy
 
 - **Créateur original:** [@tealdog2](https://x.com/tealdog2/status/2132879190844465492) · J'aime : 32 · Vues : 881
 - **[Tester ce prompt sur Nereo →](https://www.nereo.io/fr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-057-siheyuan-courtyard-floral-cheongsam-portrait)**
+
+#### 15. Portrait vintage au flash direct de quatre femmes dans un salon rétro
+
+![Portrait vintage au flash direct de quatre femmes dans un salon rétro](assets/cases/nb3-058-vintage-flash-four-women-living-room.webp)
+
+**Prompt:**
+
+```text
+a medium shot of four women in an indoor setting with a vintage style, captured in a flash photograph with noticeable grain. in the foreground, a young woman with curly brown hair rests her cheek on her hand, looking directly at the camera. she wears a thick, brown faux fur coat over a dark green turtleneck sweater, with a gold chain necklace visible. behind her, three older women pose solemnly. to the left, a woman wearing thin, rectangular glasses, a high collared off white knit sweater, and subtle earrings leans slightly forward. in the center, a woman with short, dark brown hair stands tall, wearing a black turtleneck under a dark vest with ornate, colorful floral embroidery and gold jewelry. to the right, a woman with blonde hair, styled in a bob, wears a black lace top with long sleeves, a gold pendant necklace, and large gold hoop earrings. they are seated in a living room with warm toned decor, featuring a brown leather armchair in the bottom left, patterned pillows, a grandfather clock, and a framed painting on the wall behind them.
+```
+
+- **Créateur original:** [@bri_guy_ai](https://x.com/bri_guy_ai/status/2132895125827092833) · J'aime : 31 · Vues : 1,352
+- **[Tester ce prompt sur Nereo →](https://www.nereo.io/fr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-058-vintage-flash-four-women-living-room)**
 
 ### Jeux, Anime et Live2D (8)
 

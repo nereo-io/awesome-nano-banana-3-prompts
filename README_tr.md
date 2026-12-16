@@ -6,7 +6,7 @@ X topluluğundan seçilmiş **Nano Banana 3** istemleri, gerçek önizleme görs
 
 **[Nano Banana 3 Modelini Nereo'da Çevrimiçi Dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_nano_banana_3)** · [Nereo Yapay Zeka Görsel Alanını Aç](https://www.nereo.io/tr/image-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_nano_banana_3)
 
-**7** kategoride **57** seçkin örnek · Güncelleme: **2026-12-15** · Lisans: **CC BY 4.0**
+**7** kategoride **58** seçkin örnek · Güncelleme: **2026-12-16** · Lisans: **CC BY 4.0**
 
 ## İçindekiler
 
@@ -14,7 +14,7 @@ X topluluğundan seçilmiş **Nano Banana 3** istemleri, gerçek önizleme görs
 - [Seçkin İstem Galerisi](#seçkin-i̇stem-galerisi)
   - [E-ticaret ve Ürün Fotoğrafçılığı (7)](#e-ticaret-ve-ürün-fotoğrafçılığı-7)
   - [Poster ve Tipografi (11)](#poster-ve-tipografi-11)
-  - [Portre ve Editoryal (14)](#portre-ve-editoryal-14)
+  - [Portre ve Editoryal (15)](#portre-ve-editoryal-15)
   - [Oyun, Anime ve Live2D (8)](#oyun-anime-ve-live2d-8)
   - [UI, İnfografik ve Diyagramlar (4)](#ui-i̇nfografik-ve-diyagramlar-4)
   - [Karakter Tutarlılığı ve Çoklu Açı (5)](#karakter-tutarlılığı-ve-çoklu-açı-5)
@@ -1181,7 +1181,7 @@ Portrait 4:5 composition. Maintain strong facial resemblance to the uploaded ref
 - **Orijinal Yazar:** [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2132390490477896119) · Beğeni: 59 · Görüntülenme: 4,522
 - **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-051-vintage-christmas-greeting-card-couple)**
 
-### Portre ve Editoryal (14)
+### Portre ve Editoryal (15)
 
 #### 1. Bordo Yarı Şeffaf Gözlüklü Low-Key Lüks Erkek Portresi
 
@@ -1604,6 +1604,19 @@ not illustration, not anime, not 3D rendering, no AI skin. No distorted anatomy
 
 - **Orijinal Yazar:** [@tealdog2](https://x.com/tealdog2/status/2132879190844465492) · Beğeni: 32 · Görüntülenme: 881
 - **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-057-siheyuan-courtyard-floral-cheongsam-portrait)**
+
+#### 15. 90'lar Vintage Doğrudan Flaş: Oturma Odasında Dört Kadın Grup Portresi
+
+![90'lar Vintage Doğrudan Flaş: Oturma Odasında Dört Kadın Grup Portresi](assets/cases/nb3-058-vintage-flash-four-women-living-room.webp)
+
+**İstem (Prompt):**
+
+```text
+a medium shot of four women in an indoor setting with a vintage style, captured in a flash photograph with noticeable grain. in the foreground, a young woman with curly brown hair rests her cheek on her hand, looking directly at the camera. she wears a thick, brown faux fur coat over a dark green turtleneck sweater, with a gold chain necklace visible. behind her, three older women pose solemnly. to the left, a woman wearing thin, rectangular glasses, a high collared off white knit sweater, and subtle earrings leans slightly forward. in the center, a woman with short, dark brown hair stands tall, wearing a black turtleneck under a dark vest with ornate, colorful floral embroidery and gold jewelry. to the right, a woman with blonde hair, styled in a bob, wears a black lace top with long sleeves, a gold pendant necklace, and large gold hoop earrings. they are seated in a living room with warm toned decor, featuring a brown leather armchair in the bottom left, patterned pillows, a grandfather clock, and a framed painting on the wall behind them.
+```
+
+- **Orijinal Yazar:** [@bri_guy_ai](https://x.com/bri_guy_ai/status/2132895125827092833) · Beğeni: 31 · Görüntülenme: 1,352
+- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-058-vintage-flash-four-women-living-room)**
 
 ### Oyun, Anime ve Live2D (8)
 

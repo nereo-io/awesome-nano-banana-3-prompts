@@ -6,7 +6,7 @@
 
 **[Попробовать Nano Banana 3 онлайн в Nereo →](https://www.nereo.io/ru/nano-banana-3?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_nano_banana_3)** · [Открыть генератор изображений Nereo](https://www.nereo.io/ru/image-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_nano_banana_3)
 
-**57** отобранных кейсов · **7** категорий · Обновлено: **2026-12-15** · Лицензия: **CC BY 4.0**
+**58** отобранных кейсов · **7** категорий · Обновлено: **2026-12-16** · Лицензия: **CC BY 4.0**
 
 ## Содержание
 
@@ -14,7 +14,7 @@
 - [Галерея промптов](#галерея-промптов)
   - [E-commerce и предметная съёмка (7)](#e-commerce-и-предметная-съёмка-7)
   - [Постеры и типографика (11)](#постеры-и-типографика-11)
-  - [Портретная и журнальная съёмка (14)](#портретная-и-журнальная-съёмка-14)
+  - [Портретная и журнальная съёмка (15)](#портретная-и-журнальная-съёмка-15)
   - [Игры, аниме и Live2D (8)](#игры-аниме-и-live2d-8)
   - [UI, инфографика и схемы (4)](#ui-инфографика-и-схемы-4)
   - [Консистентность персонажей и ракурсы (5)](#консистентность-персонажей-и-ракурсы-5)
@@ -1181,7 +1181,7 @@ Portrait 4:5 composition. Maintain strong facial resemblance to the uploaded ref
 - **Автор оригинала:** [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2132390490477896119) · Лайки: 59 · Просмотры: 4,522
 - **[Запустить этот промпт в Nereo →](https://www.nereo.io/ru/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-051-vintage-christmas-greeting-card-couple)**
 
-### Портретная и журнальная съёмка (14)
+### Портретная и журнальная съёмка (15)
 
 #### 1. Люксовый мужской портрет в низком ключе с бордовыми очками
 
@@ -1604,6 +1604,19 @@ not illustration, not anime, not 3D rendering, no AI skin. No distorted anatomy
 
 - **Автор оригинала:** [@tealdog2](https://x.com/tealdog2/status/2132879190844465492) · Лайки: 32 · Просмотры: 881
 - **[Запустить этот промпт в Nereo →](https://www.nereo.io/ru/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-057-siheyuan-courtyard-floral-cheongsam-portrait)**
+
+#### 15. Винтажный портрет четырёх женщин со вспышкой в гостиной 90-х
+
+![Винтажный портрет четырёх женщин со вспышкой в гостиной 90-х](assets/cases/nb3-058-vintage-flash-four-women-living-room.webp)
+
+**Промпт:**
+
+```text
+a medium shot of four women in an indoor setting with a vintage style, captured in a flash photograph with noticeable grain. in the foreground, a young woman with curly brown hair rests her cheek on her hand, looking directly at the camera. she wears a thick, brown faux fur coat over a dark green turtleneck sweater, with a gold chain necklace visible. behind her, three older women pose solemnly. to the left, a woman wearing thin, rectangular glasses, a high collared off white knit sweater, and subtle earrings leans slightly forward. in the center, a woman with short, dark brown hair stands tall, wearing a black turtleneck under a dark vest with ornate, colorful floral embroidery and gold jewelry. to the right, a woman with blonde hair, styled in a bob, wears a black lace top with long sleeves, a gold pendant necklace, and large gold hoop earrings. they are seated in a living room with warm toned decor, featuring a brown leather armchair in the bottom left, patterned pillows, a grandfather clock, and a framed painting on the wall behind them.
+```
+
+- **Автор оригинала:** [@bri_guy_ai](https://x.com/bri_guy_ai/status/2132895125827092833) · Лайки: 31 · Просмотры: 1,352
+- **[Запустить этот промпт в Nereo →](https://www.nereo.io/ru/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-058-vintage-flash-four-women-living-room)**
 
 ### Игры, аниме и Live2D (8)
 

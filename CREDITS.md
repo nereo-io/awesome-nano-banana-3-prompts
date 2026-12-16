@@ -4,7 +4,7 @@ All prompts and preview images curated in this repository are credited to their 
 
 > Run these prompts online with [Nano Banana 3 on Nereo](https://www.nereo.io/nano-banana-3?utm_source=github&utm_medium=credits&utm_campaign=oss_nano_banana_3).
 
-Total curated cases: **57** · Unique creators: **43**
+Total curated cases: **58** · Unique creators: **44**
 
 | Creator | X Profile | Cases | Featured Post |
 |---|---|---:|---|
@@ -21,6 +21,7 @@ Total curated cases: **57** · Unique creators: **43**
 | `@AmirMushich` | [https://x.com/AmirMushich](https://x.com/AmirMushich) | 1 | [Luxury Brand Concept Utility Product Editorial](https://x.com/AmirMushich/status/2131158061243105457) |
 | `@aniyaintel` | [https://x.com/aniyaintel](https://x.com/aniyaintel) | 1 | [8K Miniature Self-Tailoring Fashion Studio Workbench](https://x.com/aniyaintel/status/2130526893984403503) |
 | `@brestho` | [https://x.com/brestho](https://x.com/brestho) | 1 | [6-View Character Reference Sheet Pose & Layout Transfer](https://x.com/brestho/status/2131395665515151542) |
+| `@bri_guy_ai` | [https://x.com/bri_guy_ai](https://x.com/bri_guy_ai) | 1 | [Vintage 90s Direct-Flash Four-Generation Living Room Portrait](https://x.com/bri_guy_ai/status/2132895125827092833) |
 | `@craftian_keskin` | [https://x.com/craftian_keskin](https://x.com/craftian_keskin) | 1 | [Collector's Guide Character & Equipment Breakdown Poster](https://x.com/craftian_keskin/status/2130381902729331107) |
 | `@DeRonin_` | [https://x.com/DeRonin_](https://x.com/DeRonin_) | 1 | [6-View UGC Character Turnaround Sheet from JSON Style Lock](https://x.com/DeRonin_/status/2130638571602116904) |
 | `@Diplomeme` | [https://x.com/Diplomeme](https://x.com/Diplomeme) | 1 | [Vintage Cel-Animation Frame: Moth Tailor & Beetle Bride](https://x.com/Diplomeme/status/2131321772717006900) |

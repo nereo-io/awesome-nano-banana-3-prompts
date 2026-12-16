@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T23:13:18Z",
+  "updated_at": "2026-12-16T09:05:45Z",
   "tweet_ids": [
     "2130181131735859646",
     "2130184563087347898",
@@ -464,7 +464,14 @@
     "2132833264796840037",
     "2132855361895809352",
     "2132858716483649544",
-    "2132879190844465492"
+    "2132879190844465492",
+    "2132895125827092833",
+    "2132897739453194714",
+    "2132907595447115906",
+    "2132924542842724806",
+    "2132926259818648046",
+    "2132938689022222368",
+    "2133055613538279680"
   ],
   "records": {
     "2131158061243105457": {
@@ -3646,6 +3653,43 @@
       "author_handle": "@tealdog2",
       "tweet_url": "https://x.com/tealdog2/status/2132879190844465492",
       "processed_at": "2026-12-15"
+    },
+    "2132897739453194714": {
+      "status": "rejected",
+      "reason": "suggestive_bikini_selfie_filtered",
+      "processed_at": "2026-12-16"
+    },
+    "2132924542842724806": {
+      "status": "rejected",
+      "reason": "repo_list_video_no_prompt",
+      "processed_at": "2026-12-16"
+    },
+    "2132926259818648046": {
+      "status": "rejected",
+      "reason": "suggestive_selfie_filtered",
+      "processed_at": "2026-12-16"
+    },
+    "2132907595447115906": {
+      "status": "rejected",
+      "reason": "capcut_promo_video_no_prompt",
+      "processed_at": "2026-12-16"
+    },
+    "2133055613538279680": {
+      "status": "rejected",
+      "reason": "repo_list_video_no_prompt",
+      "processed_at": "2026-12-16"
+    },
+    "2132938689022222368": {
+      "status": "rejected",
+      "reason": "model_comparison_no_prompt",
+      "processed_at": "2026-12-16"
+    },
+    "2132895125827092833": {
+      "status": "accepted",
+      "case_id": "nb3-058-vintage-flash-four-women-living-room",
+      "author_handle": "@bri_guy_ai",
+      "tweet_url": "https://x.com/bri_guy_ai/status/2132895125827092833",
+      "processed_at": "2026-12-16"
     }
   }
 }
