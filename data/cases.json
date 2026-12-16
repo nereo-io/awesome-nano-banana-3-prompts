@@ -3242,6 +3242,58 @@
           "title": "Yağmurlu Sokak Fotoğrafından 6 Bağımsız Işık Katmanı: WebGPU Canlı Aydınlatma"
         }
       }
+    },
+    {
+      "id": "nb3-065-luxury-embossed-metallic-foil-brand-macro",
+      "title": "Luxury Embossed & Metallic-Foil-Stamped Brand Identity Macro Mockup",
+      "category": "E-commerce & Product",
+      "prompt": "Brand: {{BRAND_NAME}}\n\nFull-bleed, edge-to-edge extreme 1:1 macro close-up photograph zooming tightly into a tiny section of a vast, seamless, continuous luxury embossed and metallic-foil-stamped surface for the specified brand. The deeply pebbled matte artisanal surface extends endlessly past all four borders—every single corner and edge of the frame is 100% filled with continuous textured material and embossed patterns, with zero outer edges of the object, zero borders, and zero table or background visible anywhere.\n\nCamera Angle & Perspective (Critical): Shot from an intimate, very low 15-to-18-degree oblique grazing angle nearly parallel to the surface, positioned from the lower-left looking diagonally across and upward toward the upper-right with a bold diagonal camera tilt (Dutch angle)—never top-down or flat-lay. Because of this steep grazing perspective, the central circular medallion is strongly foreshortened into a large, sleek, tilted horizontal oval occupying the center of the frame.\n\nCenterpiece Logo & Luxury Craftsmanship: Outlined by a hairline, crisply raised metallic foil ring (champagne gold, liquid platinum, or burnished copper harmonizing with the brand), the foreshortened medallion frames the brand's unmistakable iconic emblem/logo rendered in crisp, elevated matte-enamel or fine metallic embossing with clean, delicate beveled edges and subtle pressed relief rising cleanly out of the pebbled surface. Strictly refined haute-luxury tactile craftsmanship (like bespoke archival cotton-rag embossing, fine pebbled leather-grain, and Swiss guilloché)—never chunky plastic, never thick glued-on badges, never harsh machine-cut edges.\n\nBrand-Relevant Surrounding Relief & Semantics: Flowing seamlessly across the entire continuous surface in all directions—and tightly cropped by all four edges of the frame—is an intricate editorial engraving built organically from the brand's authentic heritage, iconic objects, and architecture: fine parallel hot-stamped metallic foil lines, fluid multi-level blind-embossed contour waves, and delicate brand-specific motifs. A contrasting matte-textured accent layer in the brand's secondary signature color (rimmed with a fine metallic line) grazes the extreme upper-left edge; a heavily blurred, partially cropped circular heritage seal enters the extreme bottom-right corner bearing micro-embossed origin typography (the brand's founding city or country).\n\nExtreme Macro Optics & Lighting: Captured at minimum focus distance on a 100mm macro lens wide open at f/1.4 for a radically shallow, wafer-thin depth of field. Razor-sharp critical focus locks strictly onto the center of the raised brand emblem and the immediate pebbled micro-grain directly touching it. Beyond that tiny focal plane, the entire lower foreground and the entire upper third of the embossed surface plunge aggressively into heavy, creamy, dreamy optical blur, turning the distant fine metallic foil lines into glowing specular bokeh highlights. Warm directional studio raking light skims low across the surface from the side, casting delicate crisp micro-shadows behind the raised logo and igniting sparkling metallic glints in focus. Pure luxury analog macro photography, rich micro-contrast, fine natural film grain. Vertical 3:4 aspect ratio.",
+      "placeholders": [
+        "BRAND_NAME"
+      ],
+      "author_handle": "@AmirMushich",
+      "tweet_url": "https://x.com/AmirMushich/status/2133324405975449865",
+      "media_local": "assets/cases/nb3-065-luxury-embossed-metallic-foil-brand-macro.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/cases/nb3-065-luxury-embossed-metallic-foil-brand-macro.webp",
+      "likes": 33,
+      "views": 1298,
+      "added_at": "2026-12-17",
+      "model": "nano-banana-3",
+      "source_media_url": "https://pbs.twimg.com/media/HZsWfMHWgAAKxit.jpg",
+      "aspect_ratio": "3:4",
+      "notes": "Swap {{BRAND_NAME}} to generate bespoke luxury leather/cotton-rag embossing, metallic hot-foil stamping, and brand-semantic micro-relief.",
+      "i18n": {
+        "zh-CN": {
+          "title": "高定烫金压纹品牌微距样机：替换品牌名自动生成专属浮雕与纹理"
+        },
+        "zh-TW": {
+          "title": "高定燙金壓紋品牌微距樣機：替換品牌名自動生成專屬浮雕與紋理"
+        },
+        "ja": {
+          "title": "高級箔押し・エンボス加工ブランドマクロモックアップ（ブランド名差し替え対応）"
+        },
+        "ko": {
+          "title": "럭셔리 엠보싱·메탈릭 호일 브랜드 아이덴티티 매크로 목업 프롬프트"
+        },
+        "es": {
+          "title": "Mockup macro de marca con relieve artesanal y estampado metálico en caliente"
+        },
+        "pt": {
+          "title": "Mockup macro de marca com relevo artesanal e hot-stamping metálico"
+        },
+        "de": {
+          "title": "Luxus-Prägedruck & Metallic-Folien-Makro-Mockup für Markenidentität"
+        },
+        "fr": {
+          "title": "Mockup macro de luxe en gaufrage et dorure métallique à chaud par marque"
+        },
+        "ru": {
+          "title": "Люксовый макро-мокап бренда с тиснением и горячей металлической фольгой"
+        },
+        "tr": {
+          "title": "Lüks Kabartma ve Metalik Varak Baskılı Marka Kimliği Makro Mockup"
+        }
+      }
     }
   ],
   "promo_gif_url": "https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/promo/showcase.gif",

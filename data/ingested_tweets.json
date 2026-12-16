@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T10:24:03Z",
+  "updated_at": "2026-12-16T23:09:17Z",
   "tweet_ids": [
     "2130181131735859646",
     "2130184563087347898",
@@ -476,7 +476,20 @@
     "2132924542842724806",
     "2132926259818648046",
     "2132938689022222368",
-    "2133055613538279680"
+    "2133055613538279680",
+    "2133099782423925176",
+    "2133145770391970182",
+    "2133190368703492145",
+    "2133201704388886727",
+    "2133239102204198949",
+    "2133248706074050800",
+    "2133258910522044804",
+    "2133262400438550922",
+    "2133265647836827894",
+    "2133287005593239985",
+    "2133288363172024615",
+    "2133299292039205071",
+    "2133324405975449865"
   ],
   "records": {
     "2131158061243105457": {
@@ -3729,6 +3742,73 @@
       "case_id": "nb3-064-webgpu-rainy-alley-realtime-relighting",
       "author_handle": "@KanaWorks_AI",
       "tweet_url": "https://x.com/KanaWorks_AI/status/2130907191117062567",
+      "processed_at": "2026-12-16"
+    },
+    "2133145770391970182": {
+      "status": "rejected",
+      "reason": "ambiguous_5_model_benchmark_unlabeled",
+      "processed_at": "2026-12-16"
+    },
+    "2133099782423925176": {
+      "status": "rejected",
+      "reason": "nsfw_lingerie_prompt",
+      "processed_at": "2026-12-16"
+    },
+    "2133190368703492145": {
+      "status": "rejected",
+      "reason": "bloated_generic_ai_girl_json_spam",
+      "processed_at": "2026-12-16"
+    },
+    "2133201704388886727": {
+      "status": "rejected",
+      "reason": "graphic_content_and_no_prompt",
+      "processed_at": "2026-12-16"
+    },
+    "2133258910522044804": {
+      "status": "rejected",
+      "reason": "sponsored_ad_no_prompt",
+      "processed_at": "2026-12-16"
+    },
+    "2133239102204198949": {
+      "status": "rejected",
+      "reason": "sponsored_ad_no_prompt",
+      "processed_at": "2026-12-16"
+    },
+    "2133248706074050800": {
+      "status": "rejected",
+      "reason": "third_party_model_promo_no_prompt",
+      "processed_at": "2026-12-16"
+    },
+    "2133262400438550922": {
+      "status": "rejected",
+      "reason": "sponsored_ad_no_prompt",
+      "processed_at": "2026-12-16"
+    },
+    "2133265647836827894": {
+      "status": "rejected",
+      "reason": "sponsored_ad_no_prompt",
+      "processed_at": "2026-12-16"
+    },
+    "2133324405975449865": {
+      "status": "accepted",
+      "case_id": "nb3-065-luxury-embossed-metallic-foil-brand-macro",
+      "author_handle": "@AmirMushich",
+      "tweet_url": "https://x.com/AmirMushich/status/2133324405975449865",
+      "processed_at": "2026-12-16"
+    },
+    "2133299292039205071": {
+      "status": "rejected",
+      "reason": "github_repo_roundup_no_prompt",
+      "processed_at": "2026-12-16"
+    },
+    "2133287005593239985": {
+      "status": "rejected",
+      "reason": "sponsored_ad_no_prompt",
+      "processed_at": "2026-12-16"
+    },
+    "2133288363172024615": {
+      "status": "rejected",
+      "reason": "sponsored_ad_no_prompt",
       "processed_at": "2026-12-16"
     }
   }

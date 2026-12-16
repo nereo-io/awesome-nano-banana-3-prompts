@@ -4,7 +4,7 @@ All prompts and preview images curated in this repository are credited to their 
 
 > Run these prompts online with [Nano Banana 3 on Nereo](https://www.nereo.io/nano-banana-3?utm_source=github&utm_medium=credits&utm_campaign=oss_nano_banana_3).
 
-Total curated cases: **64** · Unique creators: **49**
+Total curated cases: **65** · Unique creators: **49**
 
 | Creator | X Profile | Cases | Featured Post |
 |---|---|---:|---|
@@ -12,6 +12,7 @@ Total curated cases: **64** · Unique creators: **49**
 | `@Gdgtify` | [https://x.com/Gdgtify](https://x.com/Gdgtify) | 3 | [2x2 Boutique 3D Collectible Sculpture Series](https://x.com/Gdgtify/status/2131230493089694150) |
 | `@Just_sharon7` | [https://x.com/Just_sharon7](https://x.com/Just_sharon7) | 3 | [Automotive Campaign Poster with Fluted-Glass Typography](https://x.com/Just_sharon7/status/2130750261769773226) |
 | `@AaqibVx` | [https://x.com/AaqibVx](https://x.com/AaqibVx) | 2 | [Chocolate Leather Menswear Campaign in Mocha Studio](https://x.com/AaqibVx/status/2131287150834676043) |
+| `@AmirMushich` | [https://x.com/AmirMushich](https://x.com/AmirMushich) | 2 | [Luxury Brand Concept Utility Product Editorial](https://x.com/AmirMushich/status/2131158061243105457) |
 | `@azed_ai` | [https://x.com/azed_ai](https://x.com/azed_ai) | 2 | [8K 3x3 Complete Brand Identity & Packaging Grid](https://x.com/azed_ai/status/2130711561324945765) |
 | `@egeberkina` | [https://x.com/egeberkina](https://x.com/egeberkina) | 2 | [8K Ultra-Minimal Crystal Clear Glass Object Photography](https://x.com/egeberkina/status/2130610035050901701) |
 | `@fofrAI` | [https://x.com/fofrAI](https://x.com/fofrAI) | 2 | [Native RGBA Transparent Game Sprite Sheet Generator App Prompt](https://x.com/fofrAI/status/2130387363301879969) |
@@ -19,7 +20,6 @@ Total curated cases: **64** · Unique creators: **49**
 | `@Naiknelofar788` | [https://x.com/Naiknelofar788](https://x.com/Naiknelofar788) | 2 | [Mid-Century Retro-Modern Geometric Travel Poster](https://x.com/Naiknelofar788/status/2131260492417249537) |
 | `@rovvmut_` | [https://x.com/rovvmut_](https://x.com/rovvmut_) | 2 | [Low-Key Luxury Menswear Portrait with Burgundy Lenses](https://x.com/rovvmut_/status/2130514411542696435) |
 | `@AIwithkhan` | [https://x.com/AIwithkhan](https://x.com/AIwithkhan) | 1 | [High-Fashion Sports Editorial with Giant Tennis Racket](https://x.com/AIwithkhan/status/2130676690930262091) |
-| `@AmirMushich` | [https://x.com/AmirMushich](https://x.com/AmirMushich) | 1 | [Luxury Brand Concept Utility Product Editorial](https://x.com/AmirMushich/status/2131158061243105457) |
 | `@aniyaintel` | [https://x.com/aniyaintel](https://x.com/aniyaintel) | 1 | [8K Miniature Self-Tailoring Fashion Studio Workbench](https://x.com/aniyaintel/status/2130526893984403503) |
 | `@brestho` | [https://x.com/brestho](https://x.com/brestho) | 1 | [6-View Character Reference Sheet Pose & Layout Transfer](https://x.com/brestho/status/2131395665515151542) |
 | `@bri_guy_ai` | [https://x.com/bri_guy_ai](https://x.com/bri_guy_ai) | 1 | [Vintage 90s Direct-Flash Four-Generation Living Room Portrait](https://x.com/bri_guy_ai/status/2132895125827092833) |

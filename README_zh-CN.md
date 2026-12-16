@@ -17,7 +17,7 @@
 
 **[立即在 Nereo 在线体验 Nano Banana 3 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_nano_banana_3)** · [打开 Nereo AI 生图工作台](https://www.nereo.io/zh/image-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_nano_banana_3)
 
-共收录 **64** 个精选案例 · 覆盖 **8** 个场景分类 · 更新日期：**2026-12-16** · 协议：**CC BY 4.0**
+共收录 **65** 个精选案例 · 覆盖 **8** 个场景分类 · 更新日期：**2026-12-16** · 协议：**CC BY 4.0**
 
 <p align="center">
   <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=readme_hero&amp;utm_campaign=oss_nano_banana_3"><img src="https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/promo/showcase.gif" alt="Nano Banana 3 curated showcase reel" width="760"></a>
@@ -57,7 +57,7 @@ Full agent setup & programmatic JSON guide: [`llms-install.md`](llms-install.md)
 - [快速开始](#快速开始)
 - [精选提示词案例](#精选提示词案例)
   - [动态效果与工作流演示 (GIF) (6)](#动态效果与工作流演示-gif-6)
-  - [电商主图与产品摄影 (7)](#电商主图与产品摄影-7)
+  - [电商主图与产品摄影 (8)](#电商主图与产品摄影-8)
   - [海报设计与字体排版 (11)](#海报设计与字体排版-11)
   - [商业人像与杂志大片 (15)](#商业人像与杂志大片-15)
   - [游戏美术、二次元与 Live2D (8)](#游戏美术二次元与-live2d-8)
@@ -199,7 +199,7 @@ Multi-Light Decomposition & WebGPU Real-Time Relighting Recipe:
 </tr>
 </table>
 
-### 电商主图与产品摄影 (7)
+### 电商主图与产品摄影 (8)
 
 <table>
 <tr>
@@ -579,7 +579,31 @@ Cut out my product, transparent background. Then 3 shots: white studio, oak tabl
 
 </details>
 </td>
-<td width="50%" valign="top"></td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-065-luxury-embossed-metallic-foil-brand-macro"><img src="assets/cases/nb3-065-luxury-embossed-metallic-foil-brand-macro.webp" alt="高定烫金压纹品牌微距样机：替换品牌名自动生成专属浮雕与纹理" width="100%"></a><br>
+<strong>8. 高定烫金压纹品牌微距样机：替换品牌名自动生成专属浮雕与纹理</strong><br>
+<sub><a href="https://x.com/AmirMushich/status/2133324405975449865">@AmirMushich</a> · 点赞：33 · 浏览：1,298 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-065-luxury-embossed-metallic-foil-brand-macro"><strong>在 Nereo 试跑此提示词 →</strong></a></sub>
+
+<details><summary>提示词</summary>
+
+**可替换变量:** `{{BRAND_NAME}}`
+
+```text
+Brand: {{BRAND_NAME}}
+
+Full-bleed, edge-to-edge extreme 1:1 macro close-up photograph zooming tightly into a tiny section of a vast, seamless, continuous luxury embossed and metallic-foil-stamped surface for the specified brand. The deeply pebbled matte artisanal surface extends endlessly past all four borders—every single corner and edge of the frame is 100% filled with continuous textured material and embossed patterns, with zero outer edges of the object, zero borders, and zero table or background visible anywhere.
+
+Camera Angle & Perspective (Critical): Shot from an intimate, very low 15-to-18-degree oblique grazing angle nearly parallel to the surface, positioned from the lower-left looking diagonally across and upward toward the upper-right with a bold diagonal camera tilt (Dutch angle)—never top-down or flat-lay. Because of this steep grazing perspective, the central circular medallion is strongly foreshortened into a large, sleek, tilted horizontal oval occupying the center of the frame.
+
+Centerpiece Logo & Luxury Craftsmanship: Outlined by a hairline, crisply raised metallic foil ring (champagne gold, liquid platinum, or burnished copper harmonizing with the brand), the foreshortened medallion frames the brand's unmistakable iconic emblem/logo rendered in crisp, elevated matte-enamel or fine metallic embossing with clean, delicate beveled edges and subtle pressed relief rising cleanly out of the pebbled surface. Strictly refined haute-luxury tactile craftsmanship (like bespoke archival cotton-rag embossing, fine pebbled leather-grain, and Swiss guilloché)—never chunky plastic, never thick glued-on badges, never harsh machine-cut edges.
+
+Brand-Relevant Surrounding Relief & Semantics: Flowing seamlessly across the entire continuous surface in all directions—and tightly cropped by all four edges of the frame—is an intricate editorial engraving built organically from the brand's authentic heritage, iconic objects, and architecture: fine parallel hot-stamped metallic foil lines, fluid multi-level blind-embossed contour waves, and delicate brand-specific motifs. A contrasting matte-textured accent layer in the brand's secondary signature color (rimmed with a fine metallic line) grazes the extreme upper-left edge; a heavily blurred, partially cropped circular heritage seal enters the extreme bottom-right corner bearing micro-embossed origin typography (the brand's founding city or country).
+
+Extreme Macro Optics & Lighting: Captured at minimum focus distance on a 100mm macro lens wide open at f/1.4 for a radically shallow, wafer-thin depth of field. Razor-sharp critical focus locks strictly onto the center of the raised brand emblem and the immediate pebbled micro-grain directly touching it. Beyond that tiny focal plane, the entire lower foreground and the entire upper third of the embossed surface plunge aggressively into heavy, creamy, dreamy optical blur, turning the distant fine metallic foil lines into glowing specular bokeh highlights. Warm directional studio raking light skims low across the surface from the side, casting delicate crisp micro-shadows behind the raised logo and igniting sparkling metallic glints in focus. Pure luxury analog macro photography, rich micro-contrast, fine natural film grain. Vertical 3:4 aspect ratio.
+```
+
+</details>
+</td>
 </tr>
 </table>
 
