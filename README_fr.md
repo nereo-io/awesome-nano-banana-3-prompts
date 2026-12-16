@@ -1,4 +1,15 @@
-[English](README.md) · [简体中文](README_zh-CN.md) · [繁體中文](README_zh-TW.md) · [日本語](README_ja.md) · [한국어](README_ko.md) · [Español](README_es.md) · [Português](README_pt.md) · [Deutsch](README_de.md) · **Français** · [Русский](README_ru.md) · [Türkçe](README_tr.md)
+<div align="center">
+
+<a href="https://www.nereo.io/fr/nano-banana-3?utm_source=github&amp;utm_medium=readme_hero&amp;utm_campaign=oss_nano_banana_3"><img src="assets/promo/hero-banner.webp" alt="Awesome Nano Banana 3 Prompts &amp; Agent Skills — Try Free on Nereo" width="760"></a>
+
+[![Try in Browser](https://img.shields.io/badge/Try_Nano_Banana_3_Free-Nereo-111111?style=for-the-badge&logo=sparkles&logoColor=white)](https://www.nereo.io/fr/nano-banana-3?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_nano_banana_3)
+[![Nereo MCP](https://img.shields.io/badge/Nereo_MCP-OAuth_No_Key-4F46E5?style=for-the-badge)](https://www.nereo.io/plugin?utm_source=github&utm_medium=readme_badge&utm_campaign=oss_nano_banana_3)
+[![Agent Skills](https://img.shields.io/badge/Agent_Skills-4_Ready-10B981?style=for-the-badge)](#agent-skills)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey?style=for-the-badge)](LICENSE)
+
+[![🇺🇸 English](https://img.shields.io/badge/%F0%9F%87%BA%F0%9F%87%B8_English-View-111111?style=flat-square)](README.md) [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-View-ef476f?style=flat-square)](README_zh-CN.md) [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-View-8338ec?style=flat-square)](README_zh-TW.md) [![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-View-52b788?style=flat-square)](README_ja.md) [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-View-4ea8de?style=flat-square)](README_ko.md) [![🇪🇸 Español](https://img.shields.io/badge/%F0%9F%87%AA%F0%9F%87%B8_Espa%C3%B1ol-View-ffb703?style=flat-square)](README_es.md) [![🇵🇹 Português](https://img.shields.io/badge/%F0%9F%87%B5%F0%9F%87%B9_Portugu%C3%AAs-View-2a9d8f?style=flat-square)](README_pt.md) [![🇩🇪 Deutsch](https://img.shields.io/badge/%F0%9F%87%A9%F0%9F%87%AA_Deutsch-View-f4a261?style=flat-square)](README_de.md) [![🇫🇷 Français](https://img.shields.io/badge/%F0%9F%87%AB%F0%9F%87%B7_Fran%C3%A7ais-Current-000000?style=flat-square)](README_fr.md) [![🇷🇺 Русский](https://img.shields.io/badge/%F0%9F%87%B7%F0%9F%87%BA_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-View-577590?style=flat-square)](README_ru.md) [![🇹🇷 Türkçe](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%B7_T%C3%BCrk%C3%A7e-View-d62828?style=flat-square)](README_tr.md)
+
+</div>
 
 # Prompts Nano Banana 3 et Cas d'Usage Réels
 
@@ -13,8 +24,36 @@ Sélection de prompts **Nano Banana 3** issus de la communauté X avec aperçus 
   <br><sub><a href="https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/promo/showcase.mp4">▶ Voir la vidéo de démonstration HD (MP4)</a></sub>
 </p>
 
+<a id="agent-skills"></a>
+
+## 🤖 Agent Skills (Installation en une commande)
+
+Install ready-to-run **Nano Banana 3** production skills into **Claude Code, Codex, Cursor, or OpenCode** — powered by [Nereo MCP](https://www.nereo.io/plugin?utm_source=github&utm_medium=readme_skills&utm_campaign=oss_nano_banana_3) (browser OAuth sign-in, no API key to manage, credit quote before every paid run):
+
+| Skill | What it builds | One-command install |
+| --- | --- | --- |
+| `nereo-nb3-ecom-kit` | Hero shot, cutout, lifestyle swaps & 3:4 / 1:1 / 9:16 ad kit from 1 product | `npx skills add nereo-io/awesome-nano-banana-3-prompts --skill nereo-nb3-ecom-kit` |
+| `nereo-nb3-poster-studio` | Print-sharp 8K typography posters, magazine covers & packaging key visuals | `npx skills add nereo-io/awesome-nano-banana-3-prompts --skill nereo-nb3-poster-studio` |
+| `nereo-nb3-character-sheet` | Multi-angle character turnarounds, 3×3 expressions, RGBA sprites & Live2D parts | `npx skills add nereo-io/awesome-nano-banana-3-prompts --skill nereo-nb3-character-sheet` |
+| `nereo-nb3-parallax-assets` | Separated foreground/midground/background layers + interactive 2.5D web demo | `npx skills add nereo-io/awesome-nano-banana-3-prompts --skill nereo-nb3-parallax-assets` |
+
+Install all four skills + connect **Nereo MCP** (free OAuth sign-in):
+
+```bash
+# 1. Install all 4 Nano Banana 3 skills
+npx skills add nereo-io/awesome-nano-banana-3-prompts --skill '*' -g -y
+
+# 2. Connect Nereo MCP (pick your client)
+claude mcp add --transport http nereo https://www.nereo.io/mcp
+# Or in Codex:
+codex plugin marketplace add nereo-io/marketplace --ref main && codex plugin add nereo@nereo
+```
+
+Full agent setup & programmatic JSON guide: [`llms-install.md`](llms-install.md) · [`nereo-io/marketplace`](https://github.com/nereo-io/marketplace)
+
 ## Table des matières
 
+- [🤖 Agent Skills](#agent-skills)
 - [Démarrage rapide](#démarrage-rapide)
 - [Galerie de Prompts](#galerie-de-prompts)
   - [Animations et Workflows Interactifs (GIF) (6)](#animations-et-workflows-interactifs-gif-6)
@@ -2615,6 +2654,15 @@ Vous souhaitez proposer un prompt ? Utilisez le [formulaire de soumission](.gith
 Tous les prompts et visuels originaux restent la propriété de leurs auteurs sur X. Voir [CREDITS.md](CREDITS.md).
 
 Pour l'intégration d'agents IA et MCP, consultez [llms-install.md](llms-install.md).
+
+## 🔗 Plus de projets Nereo
+
+| Resource | Description |
+| --- | --- |
+| [`nereo-io/awesome-midjourney-v9-prompts`](https://github.com/nereo-io/awesome-midjourney-v9-prompts) | 60 curated Midjourney V9 prompts, `--thinking` recipes, GIF showcases & 3 Agent Skills |
+| [`nereo-io/marketplace`](https://github.com/nereo-io/marketplace) | Official Nereo MCP & Codex plugin — generate images, videos, audio & compose on 0-credit Canvas |
+| [`nereo-io/seedance2-plugin`](https://github.com/nereo-io/seedance2-plugin) | Seedance 2.5 & 2.0 MCP server and plugin for Claude Code, Claude, ChatGPT, Codex & Cursor |
+| [Nereo Studio (`nereo.io`)](https://www.nereo.io/?utm_source=github&utm_medium=readme_footer&utm_campaign=oss_nano_banana_3) · [Nereo API (`api.nereo.io`)](https://api.nereo.io/?utm_source=github&utm_medium=readme_footer&utm_campaign=oss_nano_banana_3) | Run Nano Banana 3, Midjourney V9, Seedance 2.5, Kling & Veo 3.1 online or via pay-per-use API |
 
 ## Licence
 
