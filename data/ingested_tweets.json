@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T09:05:45Z",
+  "updated_at": "2026-12-16T10:24:03Z",
   "tweet_ids": [
     "2130181131735859646",
     "2130184563087347898",
@@ -12,6 +12,7 @@
     "2130346683296866778",
     "2130346748652466320",
     "2130347755377737913",
+    "2130348417347948565",
     "2130348451422757125",
     "2130349228375544302",
     "2130349328946381234",
@@ -37,12 +38,14 @@
     "2130380324228247739",
     "2130381504899666001",
     "2130381902729331107",
+    "2130387363301879969",
     "2130390632728592874",
     "2130392121224081425",
     "2130394231827222575",
     "2130394632865665423",
     "2130400129177788587",
     "2130401456436171011",
+    "2130402094209499223",
     "2130404448833085563",
     "2130408540271726957",
     "2130408983269867594",
@@ -202,6 +205,7 @@
     "2130890333160374667",
     "2130898322408009911",
     "2130899120600842693",
+    "2130907191117062567",
     "2130914689484022123",
     "2130920479884185646",
     "2130921647888802302",
@@ -281,6 +285,7 @@
     "2131210583156690983",
     "2131211114822152592",
     "2131215342710194259",
+    "2131223916412547076",
     "2131224394257305760",
     "2131227947449319591",
     "2131230493089694150",
@@ -832,11 +837,11 @@
       "processed_at": "2026-12-12"
     },
     "2130546112713179347": {
-      "status": "rejected",
-      "reason": "not_selected_or_incomplete_prompt",
+      "status": "accepted",
+      "case_id": "nb3-063-47-part-live2d-character-rig",
       "author_handle": "@misakagogogo",
       "tweet_url": "https://x.com/misakagogogo/status/2130546112713179347",
-      "processed_at": "2026-12-12"
+      "processed_at": "2026-12-16"
     },
     "2130704471000834083": {
       "status": "rejected",
@@ -3689,6 +3694,41 @@
       "case_id": "nb3-058-vintage-flash-four-women-living-room",
       "author_handle": "@bri_guy_ai",
       "tweet_url": "https://x.com/bri_guy_ai/status/2132895125827092833",
+      "processed_at": "2026-12-16"
+    },
+    "2131223916412547076": {
+      "status": "accepted",
+      "case_id": "nb3-059-live2d-rigging-physics-prompts",
+      "author_handle": "@videoai_otaku",
+      "tweet_url": "https://x.com/videoai_otaku/status/2131223916412547076",
+      "processed_at": "2026-12-16"
+    },
+    "2130387363301879969": {
+      "status": "accepted",
+      "case_id": "nb3-060-rgba-game-sprite-sheet-generator",
+      "author_handle": "@fofrAI",
+      "tweet_url": "https://x.com/fofrAI/status/2130387363301879969",
+      "processed_at": "2026-12-16"
+    },
+    "2130402094209499223": {
+      "status": "accepted",
+      "case_id": "nb3-061-image-to-3d-pointcloud-relighting",
+      "author_handle": "@xikhar",
+      "tweet_url": "https://x.com/xikhar/status/2130402094209499223",
+      "processed_at": "2026-12-16"
+    },
+    "2130348417347948565": {
+      "status": "accepted",
+      "case_id": "nb3-062-transparent-layer-25d-parallax-web",
+      "author_handle": "@genevieve__h",
+      "tweet_url": "https://x.com/genevieve__h/status/2130348417347948565",
+      "processed_at": "2026-12-16"
+    },
+    "2130907191117062567": {
+      "status": "accepted",
+      "case_id": "nb3-064-webgpu-rainy-alley-realtime-relighting",
+      "author_handle": "@KanaWorks_AI",
+      "tweet_url": "https://x.com/KanaWorks_AI/status/2130907191117062567",
       "processed_at": "2026-12-16"
     }
   }

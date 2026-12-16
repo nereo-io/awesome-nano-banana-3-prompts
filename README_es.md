@@ -6,12 +6,18 @@ Colección curada de prompts de **Nano Banana 3** con vistas previas reales, var
 
 **[Probar Nano Banana 3 online en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_nano_banana_3)** · [Abrir el espacio de imágenes de Nereo](https://www.nereo.io/es/image-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_nano_banana_3)
 
-**58** casos curados en **7** categorías · Actualizado **2026-12-16** · Licencia: **CC BY 4.0**
+**64** casos curados en **8** categorías · Actualizado **2026-12-16** · Licencia: **CC BY 4.0**
+
+<p align="center">
+  <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=readme_hero&amp;utm_campaign=oss_nano_banana_3"><img src="https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/promo/showcase.gif" alt="Nano Banana 3 curated showcase reel" width="760"></a>
+  <br><sub><a href="https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/promo/showcase.mp4">▶ Ver video de muestra en HD (MP4)</a></sub>
+</p>
 
 ## Tabla de Contenidos
 
 - [Inicio Rápido](#inicio-rápido)
 - [Galería de Prompts Curados](#galería-de-prompts-curados)
+  - [Animaciones y Flujos Interactivos (GIF) (6)](#animaciones-y-flujos-interactivos-gif-6)
   - [E-commerce y Producto (7)](#e-commerce-y-producto-7)
   - [Póster y Tipografía (11)](#póster-y-tipografía-11)
   - [Retrato y Editorial (15)](#retrato-y-editorial-15)
@@ -31,13 +37,141 @@ Colección curada de prompts de **Nano Banana 3** con vistas previas reales, var
 
 ## Galería de Prompts Curados
 
+### Animaciones y Flujos Interactivos (GIF) (6)
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-059-live2d-rigging-physics-prompts"><img src="https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/cases/nb3-059-live2d-rigging-physics-prompts.gif" alt="Guía de prompts Live2D para personajes por capas: deformadores y físicas" width="100%"></a><br>
+<strong>1. Guía de prompts Live2D para personajes por capas: deformadores y físicas</strong> <code>GIF</code><br>
+<sub><a href="https://x.com/videoai_otaku/status/2131223916412547076">@videoai_otaku</a> · Me gusta: 6,638 · Vistas: 755,892 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-059-live2d-rigging-physics-prompts"><strong>Probar este prompt en Nereo →</strong></a></sub>
+
+<details><summary>Prompt</summary>
+
+```text
+When animating a Nano Banana 3 part-decomposed character, replace vague instructions ('animate nicely') with exact Live2D rigging directives:
+
+1. Fix flat face on head turns (Warp Deformer):
+"Apply a warp deformer to the face mesh and shift the eyes and mouth further along the turn axis for natural 2.5D head rotation."
+
+2. Fix stiff hair during movement (Physics Delay):
+"Add secondary physics simulation so hair strands sway with slight inertia and phase delay behind the head rotation."
+
+3. Fix pupils overflowing sclera (Clipping Mask):
+"Apply the sclera layer as a clipping mask to the iris and pupil layers so eye movement stays cleanly inside the whites of the eyes."
+```
+
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-060-rgba-game-sprite-sheet-generator"><img src="https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/cases/nb3-060-rgba-game-sprite-sheet-generator.gif" alt="Prompt de app generadora de sprite sheets RGBA transparentes para juegos" width="100%"></a><br>
+<strong>2. Prompt de app generadora de sprite sheets RGBA transparentes para juegos</strong> <code>GIF</code><br>
+<sub><a href="https://x.com/fofrAI/status/2130387363301879969">@fofrAI</a> · Me gusta: 5,635 · Vistas: 637,649 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-060-rgba-game-sprite-sheet-generator"><strong>Probar este prompt en Nereo →</strong></a></sub>
+
+<details><summary>Prompt</summary>
+
+```text
+Build a fast, simple, finessed web app showcasing Nano Banana 3 (gemini-nano-banana-3) native 4-channel RGBA transparency (response_format.background: 'transparent', mime_type: 'image/png') and multi-frame character consistency. Let people upload any photo as the basis of the sprite. Tuck a few fresh, non-cliche examples behind an Examples drawer, not the main nav. Allow users to pick a view (platformer, isometric, top-down) and an action ("jump"), generate a crisp transparent multi-frame sprite sheet in parallel, test it on a clean interactive canvas (no game graphics or scenery), and export the transparent PNG sheet plus JSON atlas.
+```
+
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-061-image-to-3d-pointcloud-relighting"><img src="https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/cases/nb3-061-image-to-3d-pointcloud-relighting.gif" alt="De imagen única a malla 3D de nube de puntos con reiluminación en vivo" width="100%"></a><br>
+<strong>3. De imagen única a malla 3D de nube de puntos con reiluminación en vivo</strong> <code>GIF</code><br>
+<sub><a href="https://x.com/xikhar/status/2130402094209499223">@xikhar</a> · Me gusta: 5,193 · Vistas: 495,927 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-061-image-to-3d-pointcloud-relighting"><strong>Probar este prompt en Nereo →</strong></a></sub>
+
+<details><summary>Prompt</summary>
+
+**Variables:** `{{SUBJECT / SCENE}}`
+
+```text
+Workflow — Image to Relightable 3D Scene with Nano Banana 3:
+1. Start from a single high-detail photograph or generated hero image of [SUBJECT / SCENE].
+2. Prompt Nano Banana 3 in branched turns from the same base image to output:
+   - A pixel-aligned metric depth map (grayscale, near=white, far=black, zero layout drift)
+   - A pixel-aligned tangent-space surface normal map (RGB encoded)
+3. Reconstruct a 3D point-cloud mesh from the RGB color + depth map, bind the normal map to a real-time WebGL/Three.js shader, and orbit a dynamic light source for interactive real-time relighting.
+```
+
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-062-transparent-layer-25d-parallax-web"><img src="https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/cases/nb3-062-transparent-layer-25d-parallax-web.gif" alt="Capas PNG transparentes para sitios web con efecto parallax 2.5D" width="100%"></a><br>
+<strong>4. Capas PNG transparentes para sitios web con efecto parallax 2.5D</strong> <code>GIF</code><br>
+<sub><a href="https://x.com/genevieve__h/status/2130348417347948565">@genevieve__h</a> · Me gusta: 4,979 · Vistas: 380,670 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-062-transparent-layer-25d-parallax-web"><strong>Probar este prompt en Nereo →</strong></a></sub>
+
+<details><summary>Prompt</summary>
+
+**Variables:** `{{SITE THEME}}`
+
+```text
+Prompt — Build a 2.5D Parallax Website with Nano Banana 3 Native Transparency:
+1. Generate matching foreground, midground, and sky/background layers for [SITE THEME] using Nano Banana 3 transparent RGBA PNG output (`background: transparent`) so every cutout has clean anti-aliased edges with zero halo.
+2. Composite the PNG layers inside a scroll-driven sticky viewport container with differential depth speeds (sky 0.15x, midground 0.45x, hero foreground 1.0x), subtle hover tilt, and optional click-to-animate or autoplay mode.
+```
+
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-063-47-part-live2d-character-rig"><img src="https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/cases/nb3-063-47-part-live2d-character-rig.gif" alt="Rig Live2D de 47 piezas desde una lámina + seguimiento facial ARKit WebGL2" width="100%"></a><br>
+<strong>5. Rig Live2D de 47 piezas desde una lámina + seguimiento facial ARKit WebGL2</strong> <code>GIF</code><br>
+<sub><a href="https://x.com/misakagogogo/status/2130546112713179347">@misakagogogo</a> · Me gusta: 4,952 · Vistas: 345,937 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-063-47-part-live2d-character-rig"><strong>Probar este prompt en Nereo →</strong></a></sub>
+
+<details><summary>Prompt</summary>
+
+**Variables:** `{{CHARACTER}}`
+
+```text
+Prompt — Full 47-Part Live2D Rig Decomposition from One Character Sheet:
+From a single front-facing anime character sheet of [CHARACTER], use Nano Banana 3 transparent RGBA generation to output pixel-aligned isolated parts on identical canvas coordinates:
+- Head & bangs: front bangs, side locks, back hair segments, ears, base head
+- 7-layer jelly eyes (L/R): upper lash, lower lash, eyelid crease, sclera, iris base, glossy highlight, pupil
+- 5-layer AIUEO mouth rig: inner cavity, tongue, upper teeth, lower lip, upper lip line
+- Torso & clothing layers: neck, collar, jacket, sleeves, ribbons, skirt layers
+Assemble all 47 transparent PNG layers in WebGL2 with Physics3 hair/cloth sway and real-time ARKit 52 blendshape face tracking.
+```
+
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-064-webgpu-rainy-alley-realtime-relighting"><img src="https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/cases/nb3-064-webgpu-rainy-alley-realtime-relighting.gif" alt="Callejón lluvioso con 6 luces separadas: reiluminación y lluvia en WebGPU" width="100%"></a><br>
+<strong>6. Callejón lluvioso con 6 luces separadas: reiluminación y lluvia en WebGPU</strong> <code>GIF</code><br>
+<sub><a href="https://x.com/KanaWorks_AI/status/2130907191117062567">@KanaWorks_AI</a> · Me gusta: 4,707 · Vistas: 340,896 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-064-webgpu-rainy-alley-realtime-relighting"><strong>Probar este prompt en Nereo →</strong></a></sub>
+
+<details><summary>Prompt</summary>
+
+```text
+Multi-Light Decomposition & WebGPU Real-Time Relighting Recipe:
+1. Generate one master 2720x1530 photo of a rain-soaked Tokyo alley in Nano Banana 3.
+2. Branch a fresh turn from that exact first image for each light fixture (6 lamps total) with:
+   "Turn off ONLY this single light source and keep everything else completely unchanged."
+   Also branch two extra turns for a surface normal map and metric depth map.
+3. Sub-pixel align each pass (`phase_cross_correlation`), normalize the 3-5% global exposure shift via median unlit-pixel ratio, and subtract in linear space to isolate per-lamp light layers L_i.
+4. Render live in Three.js WebGPURenderer + TSL: toggle/dim lamps with `D = max(P + sum(min(k-1, 0) * L_i), 0)`, add GGX wet-road reflections + 18-step depth contact shadows for a movable light orb, 8 depth-layered rain streaks with Henyey-Greenstein backlighting, puddle ripples, and toggleable CCTV mode.
+```
+
+</details>
+</td>
+</tr>
+</table>
+
 ### E-commerce y Producto (7)
 
-#### 1. Editorial de producto conceptual de marca de lujo
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-001-luxury-brand-concept-product"><img src="assets/cases/nb3-001-luxury-brand-concept-product.webp" alt="Editorial de producto conceptual de marca de lujo" width="100%"></a><br>
+<strong>1. Editorial de producto conceptual de marca de lujo</strong><br>
+<sub><a href="https://x.com/AmirMushich/status/2131158061243105457">@AmirMushich</a> · Me gusta: 234 · Vistas: 11,416 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-001-luxury-brand-concept-product"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-![Editorial de producto conceptual de marca de lujo](assets/cases/nb3-001-luxury-brand-concept-product.webp)
+<details><summary>Prompt</summary>
 
-**Prompt:**
+**Variables:** `{{BRAND NAME}}`
 
 ```text
 [BRAND NAME]:
@@ -60,15 +194,16 @@ A seamless, impeccably clean studio cyclorama background in a pure, ultra-light 
 **Bottom Left Corner:** Small, minimalist monochrome gray text describing the invented product. The font style looks like Manrope Regular with very tight tracking (kerning) and balanced line spacing. Example format: "CONCEPT STUDY: [AI inserts invented product name]. MATERIAL: [AI inserts main materials]. SS25."
 ```
 
-- **Variables:** `{{BRAND NAME}}`
-- **Autor original:** [@AmirMushich](https://x.com/AmirMushich/status/2131158061243105457) · Me gusta: 234 · Vistas: 11,416
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-001-luxury-brand-concept-product)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-002-brand-identity-8k-3x3-grid"><img src="assets/cases/nb3-002-brand-identity-8k-3x3-grid.webp" alt="Cuadrícula 3×3 de identidad de marca y empaque en 8K" width="100%"></a><br>
+<strong>2. Cuadrícula 3×3 de identidad de marca y empaque en 8K</strong><br>
+<sub><a href="https://x.com/azed_ai/status/2130711561324945765">@azed_ai</a> · Me gusta: 216 · Vistas: 16,772 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-002-brand-identity-8k-3x3-grid"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 2. Cuadrícula 3×3 de identidad de marca y empaque en 8K
+<details><summary>Prompt</summary>
 
-![Cuadrícula 3×3 de identidad de marca y empaque en 8K](assets/cases/nb3-002-brand-identity-8k-3x3-grid.webp)
-
-**Prompt:**
+**Variables:** `{{brand name}}`, `{{color1}}`, `{{color2}}`, `{{color3}}`, `{{product 1}}`, `{{product 2}}`, `{{product 3}}`
 
 ```text
 Create a premium, comprehensive brand identity presentation for [brand name], featuring a perfectly structured 3×3 grid of nine equally sized square tiles, each showcasing a distinct application of the same cohesive visual identity. Art-directed like a high-end Behance branding project by a world-class creative agency.
@@ -102,15 +237,16 @@ Professional graphic design combined with ultra-realistic commercial product pho
 No people, no unrelated brand names, no inconsistent logos, no random typography, no distorted packaging, no overlapping tiles, no tile numbers, no watermarks.
 ```
 
-- **Variables:** `{{brand name}}`, `{{color1}}`, `{{color2}}`, `{{color3}}`, `{{product 1}}`, `{{product 2}}`, `{{product 3}}`
-- **Autor original:** [@azed_ai](https://x.com/azed_ai/status/2130711561324945765) · Me gusta: 216 · Vistas: 16,772
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-002-brand-identity-8k-3x3-grid)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-003-liquid-chrome-logo-retexture"><img src="assets/cases/nb3-003-liquid-chrome-logo-retexture.webp" alt="Retexturizado 3D de logo y objeto en cromo líquido iridiscente" width="100%"></a><br>
+<strong>3. Retexturizado 3D de logo y objeto en cromo líquido iridiscente</strong><br>
+<sub><a href="https://x.com/egeberkina/status/2131049777466843541">@egeberkina</a> · Me gusta: 82 · Vistas: 8,222 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-003-liquid-chrome-logo-retexture"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 3. Retexturizado 3D de logo y objeto en cromo líquido iridiscente
-
-![Retexturizado 3D de logo y objeto en cromo líquido iridiscente](assets/cases/nb3-003-liquid-chrome-logo-retexture.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 {
@@ -236,14 +372,14 @@ No people, no unrelated brand names, no inconsistent logos, no random typography
 }
 ```
 
-- **Autor original:** [@egeberkina](https://x.com/egeberkina/status/2131049777466843541) · Me gusta: 82 · Vistas: 8,222
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-003-liquid-chrome-logo-retexture)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-004-luxury-product-3x3-ad-campaign"><img src="assets/cases/nb3-004-luxury-product-3x3-ad-campaign.webp" alt="Campaña publicitaria de lujo 3×3 (9 conceptos de cámara)" width="100%"></a><br>
+<strong>4. Campaña publicitaria de lujo 3×3 (9 conceptos de cámara)</strong><br>
+<sub><a href="https://x.com/azed_ai/status/2131387535943495824">@azed_ai</a> · Me gusta: 58 · Vistas: 4,141 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-004-luxury-product-3x3-ad-campaign"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 4. Campaña publicitaria de lujo 3×3 (9 conceptos de cámara)
-
-![Campaña publicitaria de lujo 3×3 (9 conceptos de cámara)](assets/cases/nb3-004-luxury-product-3x3-ad-campaign.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 Create an exceptional high-end commercial advertising campaign presented as a perfectly aligned 3×3 grid of nine equally sized photographic frames within an overall vertical 3:4 aspect ratio.
@@ -321,14 +457,16 @@ Exactly nine distinct photographic frames arranged in three columns and three ro
 No product redesign, no altered branding, no misspelled labels, no distorted geometry, no duplicated compositions, no repeated backgrounds, no identical camera angles, no repeated product placement, no overlapping frames, no additional captions, no frame numbers, no watermarks.
 ```
 
-- **Autor original:** [@azed_ai](https://x.com/azed_ai/status/2131387535943495824) · Me gusta: 58 · Vistas: 4,141
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-004-luxury-product-3x3-ad-campaign)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-005-packaging-portfolio-3x3-storyboard"><img src="assets/cases/nb3-005-packaging-portfolio-3x3-storyboard.webp" alt="Storyboard 3×3 de portafolio de empaque para diseñadores" width="100%"></a><br>
+<strong>5. Storyboard 3×3 de portafolio de empaque para diseñadores</strong><br>
+<sub><a href="https://x.com/firatbilal/status/2130675406177026164">@firatbilal</a> · Me gusta: 22 · Vistas: 1,470 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-005-packaging-portfolio-3x3-storyboard"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 5. Storyboard 3×3 de portafolio de empaque para diseñadores
-
-![Storyboard 3×3 de portafolio de empaque para diseñadores](assets/cases/nb3-005-packaging-portfolio-3x3-storyboard.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 A clean 3×3 [ratio] storyboard grid with nine equal [ratio] sized panels on [4:5] ratio. 
@@ -372,55 +510,63 @@ OUTPUT:
 A clean 3×3 grid with no borders, no text, no captions and no watermarks.
 ```
 
-- **Autor original:** [@firatbilal](https://x.com/firatbilal/status/2130675406177026164) · Me gusta: 22 · Vistas: 1,470
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-005-packaging-portfolio-3x3-storyboard)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-006-winter-eyewear-knitwear-campaign"><img src="assets/cases/nb3-006-winter-eyewear-knitwear-campaign.webp" alt="Campaña de lujo de gafas de esquí y prendas de punto" width="100%"></a><br>
+<strong>6. Campaña de lujo de gafas de esquí y prendas de punto</strong><br>
+<sub><a href="https://x.com/Ziha_ai/status/2131595199172551026">@Ziha_ai</a> · Me gusta: 33 · Vistas: 841 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-006-winter-eyewear-knitwear-campaign"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 6. Campaña de lujo de gafas de esquí y prendas de punto
-
-![Campaña de lujo de gafas de esquí y prendas de punto](assets/cases/nb3-006-winter-eyewear-knitwear-campaign.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 Create an ultra-realistic luxury winter fashion beauty campaign featuring a young adult woman with fair skin, delicate natural freckles across her cheeks and nose, striking blue eyes, softly defined eyebrows and naturally full pink lips. She wears a light-blue ribbed knitted beanie with the word “Vayen” embroidered prominently in orange cursive lettering across the front. Oversized ski goggles with a sculptural black-and-white frame and reflective purple-tinted lenses rest on top of her beanie. She is dressed in a plush white faux-fur winter jacket with an oversized fluffy collar, partially revealing a matching sky-blue knitted neck warmer. Frame her face in a close-up three-quarter portrait, with her head slightly tilted and her gaze directed straight into the camera. Her lips are gently parted, creating a sophisticated, effortless expression. Soft strands of natural hair peek out around the sides of the beanie. Clean warm-white studio background, soft directional beauty lighting, realistic freckles and skin pores, detailed knitted fibers, premium winter sports fashion advertising, 85mm portrait lens, editorial color grading.
 ```
 
-- **Autor original:** [@Ziha_ai](https://x.com/Ziha_ai/status/2131595199172551026) · Me gusta: 33 · Vistas: 841
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-006-winter-eyewear-knitwear-campaign)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-007-transparent-cutout-three-studio-shots"><img src="assets/cases/nb3-007-transparent-cutout-three-studio-shots.webp" alt="Recorte transparente en un paso + 3 tomas de estudio e-commerce" width="100%"></a><br>
+<strong>7. Recorte transparente en un paso + 3 tomas de estudio e-commerce</strong><br>
+<sub><a href="https://x.com/TeslaFanNewsX/status/2130353009989234771">@TeslaFanNewsX</a> · Me gusta: 0 · Vistas: 48 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-007-transparent-cutout-three-studio-shots"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 7. Recorte transparente en un paso + 3 tomas de estudio e-commerce
-
-![Recorte transparente en un paso + 3 tomas de estudio e-commerce](assets/cases/nb3-007-transparent-cutout-three-studio-shots.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 Cut out my product, transparent background. Then 3 shots: white studio, oak table, window light. Keep the product unchanged.
 ```
 
-- **Autor original:** [@TeslaFanNewsX](https://x.com/TeslaFanNewsX/status/2130353009989234771) · Me gusta: 0 · Vistas: 48
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-007-transparent-cutout-three-studio-shots)**
+</details>
+</td>
+<td width="50%" valign="top"></td>
+</tr>
+</table>
 
 ### Póster y Tipografía (11)
 
-#### 1. Póster tipográfico con el texto completo de Hamlet Acto 3 Escena 1
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-008-hamlet-act3-fulltext-poster"><img src="assets/cases/nb3-008-hamlet-act3-fulltext-poster.webp" alt="Póster tipográfico con el texto completo de Hamlet Acto 3 Escena 1" width="100%"></a><br>
+<strong>1. Póster tipográfico con el texto completo de Hamlet Acto 3 Escena 1</strong><br>
+<sub><a href="https://x.com/emollick/status/2131131371724959961">@emollick</a> · Me gusta: 1,825 · Vistas: 91,793 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-008-hamlet-act3-fulltext-poster"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-![Póster tipográfico con el texto completo de Hamlet Acto 3 Escena 1](assets/cases/nb3-008-hamlet-act3-fulltext-poster.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 A stunning poster for Hamlet, made completely out of the text in Act 3 Scene 1, at 4000x6000 resolution.
 ```
 
-- **Autor original:** [@emollick](https://x.com/emollick/status/2131131371724959961) · Me gusta: 1,825 · Vistas: 91,793
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-008-hamlet-act3-fulltext-poster)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-009-mini-cooper-small-loud-poster"><img src="assets/cases/nb3-009-mini-cooper-small-loud-poster.webp" alt="Póster automotriz con tipografía y efecto vidrio acanalado" width="100%"></a><br>
+<strong>2. Póster automotriz con tipografía y efecto vidrio acanalado</strong><br>
+<sub><a href="https://x.com/Just_sharon7/status/2130750261769773226">@Just_sharon7</a> · Me gusta: 377 · Vistas: 124,835 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-009-mini-cooper-small-loud-poster"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 2. Póster automotriz con tipografía y efecto vidrio acanalado
-
-![Póster automotriz con tipografía y efecto vidrio acanalado](assets/cases/nb3-009-mini-cooper-small-loud-poster.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 {
@@ -624,14 +770,16 @@ A stunning poster for Hamlet, made completely out of the text in Act 3 Scene 1, 
 }
 ```
 
-- **Autor original:** [@Just_sharon7](https://x.com/Just_sharon7/status/2130750261769773226) · Me gusta: 377 · Vistas: 124,835
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-009-mini-cooper-small-loud-poster)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-010-retro-polaroid-diptych-poster"><img src="assets/cases/nb3-010-retro-polaroid-diptych-poster.webp" alt="Póster díptico Polaroid ilustrado a mano con pegatinas retro" width="100%"></a><br>
+<strong>3. Póster díptico Polaroid ilustrado a mano con pegatinas retro</strong><br>
+<sub><a href="https://x.com/Just_sharon7/status/2131257991374786854">@Just_sharon7</a> · Me gusta: 195 · Vistas: 18,202 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-010-retro-polaroid-diptych-poster"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 3. Póster díptico Polaroid ilustrado a mano con pegatinas retro
-
-![Póster díptico Polaroid ilustrado a mano con pegatinas retro](assets/cases/nb3-010-retro-polaroid-diptych-poster.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 Using the uploaded reference photograph, create a visually captivating retro hand-drawn print edition poster in a vertical 3:4 aspect ratio, combining realistic photography with a nostalgic, colorful, hand-illustrated Polaroid sticker composition.
@@ -772,14 +920,16 @@ Style: Nostalgic, playful, expressive, handcrafted, and collectible.
 Negative prompt: Generic cartoon filters, 3D Pixar rendering, plastic textures, altered facial identity, distorted anatomy, extra fingers, incorrect poses, overcrowded composition, excessive stickers, illegible typography, spelling errors, random text, watermarks, logos, neon backgrounds, heavy gradients, excessive shadows, blurry illustrations, and decorative elements unrelated to the original photograph.
 ```
 
-- **Autor original:** [@Just_sharon7](https://x.com/Just_sharon7/status/2131257991374786854) · Me gusta: 195 · Vistas: 18,202
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-010-retro-polaroid-diptych-poster)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-011-midcentury-retro-travel-poster"><img src="assets/cases/nb3-011-midcentury-retro-travel-poster.webp" alt="Póster de viaje geométrico retro-moderno de mediados de siglo" width="100%"></a><br>
+<strong>4. Póster de viaje geométrico retro-moderno de mediados de siglo</strong><br>
+<sub><a href="https://x.com/Naiknelofar788/status/2131260492417249537">@Naiknelofar788</a> · Me gusta: 84 · Vistas: 6,336 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-011-midcentury-retro-travel-poster"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 4. Póster de viaje geométrico retro-moderno de mediados de siglo
+<details><summary>Prompt</summary>
 
-![Póster de viaje geométrico retro-moderno de mediados de siglo](assets/cases/nb3-011-midcentury-retro-travel-poster.webp)
-
-**Prompt:**
+**Variables:** `{{LANDMARK}}`, `{{CITY}}`, `{{COUNTRY}}`, `{{CITY NAME}}`
 
 ```text
 Create a beautiful vertical 9:16 retro-modern travel poster featuring [LANDMARK] in [CITY], [COUNTRY].
@@ -797,15 +947,18 @@ Beautiful colour harmony, striking contrast, minimalist illustration, timeless g
 No mockup, no frame, no watermark. Ensure all text is correctly spelled.
 ```
 
-- **Variables:** `{{LANDMARK}}`, `{{CITY}}`, `{{COUNTRY}}`, `{{CITY NAME}}`
-- **Autor original:** [@Naiknelofar788](https://x.com/Naiknelofar788/status/2131260492417249537) · Me gusta: 84 · Vistas: 6,336
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-011-midcentury-retro-travel-poster)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-012-papercut-diorama-luxury-travel-poster"><img src="assets/cases/nb3-012-papercut-diorama-luxury-travel-poster.webp" alt="Póster de viaje de lujo con diorama miniatura en papel recortado" width="100%"></a><br>
+<strong>5. Póster de viaje de lujo con diorama miniatura en papel recortado</strong><br>
+<sub><a href="https://x.com/Goodmanprotocol/status/2131413068647469110">@Goodmanprotocol</a> · Me gusta: 72 · Vistas: 3,578 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-012-papercut-diorama-luxury-travel-poster"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 5. Póster de viaje de lujo con diorama miniatura en papel recortado
+<details><summary>Prompt</summary>
 
-![Póster de viaje de lujo con diorama miniatura en papel recortado](assets/cases/nb3-012-papercut-diorama-luxury-travel-poster.webp)
-
-**Prompt:**
+**Variables:** `{{DESTINATION}}`, `{{DESTINATION TAGLINE}}`, `{{DESTINATION TOURISM SLOGAN}}`
 
 ```text
 Create a premium luxury travel poster for {DESTINATION}, designed as an elegant collectible tourism advertisement.
@@ -831,28 +984,31 @@ Visual Style: Premium tourism campaign, luxury editorial design, handcrafted pap
 Overall Feel: A sophisticated, immersive and visually rich collectible travel poster that captures the culture, identity, beauty, and spirit of {DESTINATION}.
 ```
 
-- **Variables:** `{{DESTINATION}}`, `{{DESTINATION TAGLINE}}`, `{{DESTINATION TOURISM SLOGAN}}`
-- **Autor original:** [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2131413068647469110) · Me gusta: 72 · Vistas: 3,578
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-012-papercut-diorama-luxury-travel-poster)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-013-bilingual-swiss-cobalt-scifi-poster"><img src="assets/cases/nb3-013-bilingual-swiss-cobalt-scifi-poster.webp" alt="Póster sci-fi gouache bilingüe de retícula suiza en azul cobalto" width="100%"></a><br>
+<strong>6. Póster sci-fi gouache bilingüe de retícula suiza en azul cobalto</strong><br>
+<sub><a href="https://x.com/lemomo_ai/status/2130544286194385396">@lemomo_ai</a> · Me gusta: 45 · Vistas: 27,474 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-013-bilingual-swiss-cobalt-scifi-poster"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 6. Póster sci-fi gouache bilingüe de retícula suiza en azul cobalto
-
-![Póster sci-fi gouache bilingüe de retícula suiza en azul cobalto](assets/cases/nb3-013-bilingual-swiss-cobalt-scifi-poster.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 Minimalist sci-fi art poster in the style of a flat painterly animated short: huge empty swimming pool in pure cobalt blue #1F4FBF, a tiny lone figure at the edge, vast negative space, matte gouache texture, soft grain, no outlines. Typography: large centered Chinese title "回到最初的蓝" in elegant thin Song typeface, English subtitle "RETURN TO THE FIRST BLUE" in widely tracked sans-serif caps beneath. Bottom area: a full two-column credits block, Chinese on the left, English on the right, small crisp legible text, film-poster billing style, date "2026.12.09". Strict grid, Swiss layout, two colors only plus off-white #F2EFE6.
 ```
 
-- **Autor original:** [@lemomo_ai](https://x.com/lemomo_ai/status/2130544286194385396) · Me gusta: 45 · Vistas: 27,474
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-013-bilingual-swiss-cobalt-scifi-poster)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-014-japanese-magazine-depth-masked-city-poster"><img src="assets/cases/nb3-014-japanese-magazine-depth-masked-city-poster.webp" alt="Póster urbano editorial japonés 35mm con tipografía en profundidad" width="100%"></a><br>
+<strong>7. Póster urbano editorial japonés 35mm con tipografía en profundidad</strong><br>
+<sub><a href="https://x.com/Goodmanprotocol/status/2130931625492156466">@Goodmanprotocol</a> · Me gusta: 36 · Vistas: 3,388 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-014-japanese-magazine-depth-masked-city-poster"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 7. Póster urbano editorial japonés 35mm con tipografía en profundidad
+<details><summary>Prompt</summary>
 
-![Póster urbano editorial japonés 35mm con tipografía en profundidad](assets/cases/nb3-014-japanese-magazine-depth-masked-city-poster.webp)
-
-**Prompt:**
+**Variables:** `{{CITY}}`
 
 ```text
 Create a cinematic vintage editorial travel poster of [CITY], vertical 2:3 aspect ratio, full bleed, no border.
@@ -900,28 +1056,29 @@ Do not use Tokyo-specific elements in other destinations. Never invent landmarks
 Ensure all typography, local-language text and requested lettering are correctly spelled and accurately rendered.
 ```
 
-- **Variables:** `{{CITY}}`
-- **Autor original:** [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2130931625492156466) · Me gusta: 36 · Vistas: 3,388
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-014-japanese-magazine-depth-masked-city-poster)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-015-optical-illusion-hidden-architecture-word"><img src="assets/cases/nb3-015-optical-illusion-hidden-architecture-word.webp" alt="Palabra oculta con ilusión óptica integrada en arquitectura" width="100%"></a><br>
+<strong>8. Palabra oculta con ilusión óptica integrada en arquitectura</strong><br>
+<sub><a href="https://x.com/nateherk/status/2131085963816251727">@nateherk</a> · Me gusta: 30 · Vistas: 4,513 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-015-optical-illusion-hidden-architecture-word"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 8. Palabra oculta con ilusión óptica integrada en arquitectura
-
-![Palabra oculta con ilusión óptica integrada en arquitectura](assets/cases/nb3-015-optical-illusion-hidden-architecture-word.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 make a photo with a hidden word embedded into it, make the word hard to see until you spot it, then you can't unsee it. use the word "X". Choose different fonts and architecture styles, but it shouldn't be something where you look at the image and you immediately can read the word. You really have to look for it, but then it's very clear.
 ```
 
-- **Autor original:** [@nateherk](https://x.com/nateherk/status/2131085963816251727) · Me gusta: 30 · Vistas: 4,513
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-015-optical-illusion-hidden-architecture-word)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-016-bauhaus-constructivist-code-review-poster"><img src="assets/cases/nb3-016-bauhaus-constructivist-code-review-poster.webp" alt="Póster tipográfico geométrico constructivista estilo Bauhaus" width="100%"></a><br>
+<strong>9. Póster tipográfico geométrico constructivista estilo Bauhaus</strong><br>
+<sub><a href="https://x.com/fmontes/status/2130836354535678168">@fmontes</a> · Me gusta: 7 · Vistas: 1,196 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-016-bauhaus-constructivist-code-review-poster"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 9. Póster tipográfico geométrico constructivista estilo Bauhaus
-
-![Póster tipográfico geométrico constructivista estilo Bauhaus](assets/cases/nb3-016-bauhaus-constructivist-code-review-poster.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 A 2:3 vertical Bauhaus typographic illustrated poster on warm cream paper with clean margins, where the exact text "I DID NOT APPROVED THIS CODE REVIEW" forms the geometric illustration.
@@ -929,14 +1086,16 @@ Every letter and word is constructed directly from bold modular geometric shapes
 Dynamic, rhythmic composition in strictly flat color blocks of vermilion red, cadmium yellow, cobalt blue, and black, with zero gradients, no shading, and ample cream negative space.
 ```
 
-- **Autor original:** [@fmontes](https://x.com/fmontes/status/2130836354535678168) · Me gusta: 7 · Vistas: 1,196
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-016-bauhaus-constructivist-code-review-poster)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-048-minimal-hand-drawn-memory-split-poster"><img src="assets/cases/nb3-048-minimal-hand-drawn-memory-split-poster.webp" alt="Póster dividido de recuerdo fotográfico e ilustración minimalista (JSON)" width="100%"></a><br>
+<strong>10. Póster dividido de recuerdo fotográfico e ilustración minimalista (JSON)</strong><br>
+<sub><a href="https://x.com/Just_sharon7/status/2132088972541145300">@Just_sharon7</a> · Me gusta: 239 · Vistas: 28,186 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-048-minimal-hand-drawn-memory-split-poster"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 10. Póster dividido de recuerdo fotográfico e ilustración minimalista (JSON)
+<details><summary>Prompt</summary>
 
-![Póster dividido de recuerdo fotográfico e ilustración minimalista (JSON)](assets/cases/nb3-048-minimal-hand-drawn-memory-split-poster.webp)
-
-**Prompt:**
+**Variables:** `{{UPLOAD YOUR PHOTO}}`, `{{LOCATION}}`, `{{YEAR}}`
 
 ```text
 {
@@ -1156,15 +1315,16 @@ Dynamic, rhythmic composition in strictly flat color blocks of vermilion red, ca
 }
 ```
 
-- **Variables:** `{{UPLOAD YOUR PHOTO}}`, `{{LOCATION}}`, `{{YEAR}}`
-- **Autor original:** [@Just_sharon7](https://x.com/Just_sharon7/status/2132088972541145300) · Me gusta: 239 · Vistas: 28,186
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-048-minimal-hand-drawn-memory-split-poster)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-051-vintage-christmas-greeting-card-couple"><img src="assets/cases/nb3-051-vintage-christmas-greeting-card-couple.webp" alt="Tarjeta navideña vintage dibujada a mano a partir de foto en pareja" width="100%"></a><br>
+<strong>11. Tarjeta navideña vintage dibujada a mano a partir de foto en pareja</strong><br>
+<sub><a href="https://x.com/Goodmanprotocol/status/2132390490477896119">@Goodmanprotocol</a> · Me gusta: 59 · Vistas: 4,522 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-051-vintage-christmas-greeting-card-couple"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 11. Tarjeta navideña vintage dibujada a mano a partir de foto en pareja
-
-![Tarjeta navideña vintage dibujada a mano a partir de foto en pareja](assets/cases/nb3-051-vintage-christmas-greeting-card-couple.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 Transform the uploaded reference photo into a charming, hand-drawn vintage Christmas greeting-card illustration. Preserve both people's exact facial identities, recognizable features, hairstyles, skin tones, and overall likeness from the uploaded photo.
@@ -1178,16 +1338,22 @@ Use a warm cream paper background, rich Christmas red, forest green, golden yell
 Portrait 4:5 composition. Maintain strong facial resemblance to the uploaded reference. No photorealism, no extra people, no watermark.
 ```
 
-- **Autor original:** [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2132390490477896119) · Me gusta: 59 · Vistas: 4,522
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-051-vintage-christmas-greeting-card-couple)**
+</details>
+</td>
+<td width="50%" valign="top"></td>
+</tr>
+</table>
 
 ### Retrato y Editorial (15)
 
-#### 1. Retrato masculino de lujo low-key con gafas burdeos translúcidas
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-017-lowkey-luxury-burgundy-sunglasses-portrait"><img src="assets/cases/nb3-017-lowkey-luxury-burgundy-sunglasses-portrait.webp" alt="Retrato masculino de lujo low-key con gafas burdeos translúcidas" width="100%"></a><br>
+<strong>1. Retrato masculino de lujo low-key con gafas burdeos translúcidas</strong><br>
+<sub><a href="https://x.com/rovvmut_/status/2130514411542696435">@rovvmut_</a> · Me gusta: 150 · Vistas: 9,785 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-017-lowkey-luxury-burgundy-sunglasses-portrait"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-![Retrato masculino de lujo low-key con gafas burdeos translúcidas](assets/cases/nb3-017-lowkey-luxury-burgundy-sunglasses-portrait.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 Ultra-realistic cinematic fashion portrait of a handsome young man with thick, messy, wavy dark brown hair, a defined jawline, subtle stubble, and a neatly trimmed mustache. He is wearing oversized rectangular dark burgundy sunglasses with translucent red-orange tinted lenses, casting a warm reddish glow across his cheeks. Dressed in a premium black wool blazer layered over a fitted black turtleneck.
@@ -1199,14 +1365,14 @@ Dramatic low-key studio lighting with a soft, warm overhead key light illuminati
 Luxury fashion editorial photography, mysterious and sophisticated aesthetic, cinematic color grading, rich blacks, warm skin tones, high contrast, photorealistic details, sharp facial focus, natural skin imperfections, professional studio photography, 85mm portrait lens, f/2.8, 8K resolution, vertical 3:4 aspect ratio. No text, no watermark, no distracting elements.
 ```
 
-- **Autor original:** [@rovvmut_](https://x.com/rovvmut_/status/2130514411542696435) · Me gusta: 150 · Vistas: 9,785
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-017-lowkey-luxury-burgundy-sunglasses-portrait)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-018-selective-color-monochrome-eyewear-editorial"><img src="assets/cases/nb3-018-selective-color-monochrome-eyewear-editorial.webp" alt="Retrato editorial monocromo con color selectivo en lentes dorados" width="100%"></a><br>
+<strong>2. Retrato editorial monocromo con color selectivo en lentes dorados</strong><br>
+<sub><a href="https://x.com/rovvmut_/status/2131224394257305760">@rovvmut_</a> · Me gusta: 149 · Vistas: 7,792 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-018-selective-color-monochrome-eyewear-editorial"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 2. Retrato editorial monocromo con color selectivo en lentes dorados
-
-![Retrato editorial monocromo con color selectivo en lentes dorados](assets/cases/nb3-018-selective-color-monochrome-eyewear-editorial.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 Create an ultra-realistic, high-end editorial portrait of a young man with dark messy hair, and a well-groomed beard. He is wearing bold, rectangular black acetate sunglasses with thick angular frames and translucent golden-yellow lenses, allowing his eyes to remain faintly visible through the tinted glass.
@@ -1219,14 +1385,16 @@ Apply a selective-color monochrome effect, rendering the entire photograph in bl
 Negative prompt: Plastic skin, excessive retouching, artificial skin texture, CGI, oversharpening, distorted sunglasses, opaque lenses, exaggerated muscles, smiling, colored skin, colored background, harsh shadows, text, logos, watermark.
 ```
 
-- **Autor original:** [@rovvmut_](https://x.com/rovvmut_/status/2131224394257305760) · Me gusta: 149 · Vistas: 7,792
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-018-selective-color-monochrome-eyewear-editorial)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-019-monochrome-sports-editorial-typography"><img src="assets/cases/nb3-019-monochrome-sports-editorial-typography.webp" alt="Editorial deportivo monocromo con tipografía en espacio negativo" width="100%"></a><br>
+<strong>3. Editorial deportivo monocromo con tipografía en espacio negativo</strong><br>
+<sub><a href="https://x.com/RizwanAly07/status/2131362343640830214">@RizwanAly07</a> · Me gusta: 109 · Vistas: 1,133 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-019-monochrome-sports-editorial-typography"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 3. Editorial deportivo monocromo con tipografía en espacio negativo
-
-![Editorial deportivo monocromo con tipografía en espacio negativo](assets/cases/nb3-019-monochrome-sports-editorial-typography.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 Create an ultra-photorealistic, premium black-and-white editorial portrait of Cristiano Ronaldo, with an extremely realistic human appearance and authentic facial details.
@@ -1262,27 +1430,29 @@ STRICT NEGATIVE PROMPT:
 No color, no cartoon, no CGI, no 3D render, no illustration, no painting, no artificial skin, no face distortion, no asymmetrical eyes, no extra facial features, no excessive sharpening, no motion blur, no overexposure, no busy background, no additional people, no watermark, no extra text, no misspelled typography
 ```
 
-- **Autor original:** [@RizwanAly07](https://x.com/RizwanAly07/status/2131362343640830214) · Me gusta: 109 · Vistas: 1,133
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-019-monochrome-sports-editorial-typography)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-020-vogue-sports-oversized-tennis-racket"><img src="assets/cases/nb3-020-vogue-sports-oversized-tennis-racket.webp" alt="Editorial deportivo de alta moda con raqueta escultórica gigante" width="100%"></a><br>
+<strong>4. Editorial deportivo de alta moda con raqueta escultórica gigante</strong><br>
+<sub><a href="https://x.com/AIwithkhan/status/2130676690930262091">@AIwithkhan</a> · Me gusta: 80 · Vistas: 9,836 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-020-vogue-sports-oversized-tennis-racket"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 4. Editorial deportivo de alta moda con raqueta escultórica gigante
-
-![Editorial deportivo de alta moda con raqueta escultórica gigante](assets/cases/nb3-020-vogue-sports-oversized-tennis-racket.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 A clean high-fashion sports editorial featuring a confident female tennis athlete in an all-white luxury tennis outfit posing with an oversized tennis racket that towers above her like a modern art sculpture. She rests one foot casually on the racket while striking a powerful fashion pose against a seamless white studio backdrop. Behind her, giant bold black typography reading "PASSION" spans the entire background, creating a striking graphic composition. Glossy reflective floor with scattered tennis balls, minimalist luxury aesthetic, cinematic softbox lighting, ultra-sharp details, premium athletic campaign, Vogue-style editorial photography, balanced composition, high contrast, photorealistic
 ```
 
-- **Autor original:** [@AIwithkhan](https://x.com/AIwithkhan/status/2130676690930262091) · Me gusta: 80 · Vistas: 9,836
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-020-vogue-sports-oversized-tennis-racket)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-021-chocolate-leather-menswear-mocha-studio"><img src="assets/cases/nb3-021-chocolate-leather-menswear-mocha-studio.webp" alt="Campaña masculina de lujo con chaqueta de cuero en estudio moca" width="100%"></a><br>
+<strong>5. Campaña masculina de lujo con chaqueta de cuero en estudio moca</strong><br>
+<sub><a href="https://x.com/AaqibVx/status/2131287150834676043">@AaqibVx</a> · Me gusta: 56 · Vistas: 1,376 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-021-chocolate-leather-menswear-mocha-studio"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 5. Campaña masculina de lujo con chaqueta de cuero en estudio moca
-
-![Campaña masculina de lujo con chaqueta de cuero en estudio moca](assets/cases/nb3-021-chocolate-leather-menswear-mocha-studio.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 Create an ICONIC, WORLD-CLASS, ultra-photorealistic 8K luxury menswear campaign featuring the EXACT SAME MAN from the reference photograph.
@@ -1365,14 +1535,14 @@ Think of an exclusive international fashion-house campaign rather than an ordina
 FINAL RESULT: An unforgettable, editorial-level luxury menswear photograph that looks like a real international fashion campaign.
 ```
 
-- **Autor original:** [@AaqibVx](https://x.com/AaqibVx/status/2131287150834676043) · Me gusta: 56 · Vistas: 1,376
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-021-chocolate-leather-menswear-mocha-studio)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-022-1990s-european-street-fashion-vintage-bmw"><img src="assets/cases/nb3-022-1990s-european-street-fashion-vintage-bmw.webp" alt="Editorial de moda urbana europea años 90 en 35mm con coche clásico" width="100%"></a><br>
+<strong>6. Editorial de moda urbana europea años 90 en 35mm con coche clásico</strong><br>
+<sub><a href="https://x.com/saniaspeaks_/status/2131605273102127389">@saniaspeaks_</a> · Me gusta: 46 · Vistas: 971 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-022-1990s-european-street-fashion-vintage-bmw"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 6. Editorial de moda urbana europea años 90 en 35mm con coche clásico
-
-![Editorial de moda urbana europea años 90 en 35mm con coche clásico](assets/cases/nb3-022-1990s-european-street-fashion-vintage-bmw.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 Realistic vintage editorial fashion photograph of a beautiful young European woman casually posing on the front of an old dusty vintage BMW sedan parked on a quiet urban street.
@@ -1394,14 +1564,16 @@ Important: Preserve realistic anatomy, natural hands and feet, accurate leg prop
 Vertical 3:4 portrait composition.
 ```
 
-- **Autor original:** [@saniaspeaks_](https://x.com/saniaspeaks_/status/2131605273102127389) · Me gusta: 46 · Vistas: 971
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-022-1990s-european-street-fashion-vintage-bmw)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-023-impasto-acrylic-paint-splash-portrait"><img src="assets/cases/nb3-023-impasto-acrylic-paint-splash-portrait.webp" alt="Retrato fotorrealista fusionado con salpicaduras de acrílico empastado" width="100%"></a><br>
+<strong>7. Retrato fotorrealista fusionado con salpicaduras de acrílico empastado</strong><br>
+<sub><a href="https://x.com/Goodmanprotocol/status/2131656905739186543">@Goodmanprotocol</a> · Me gusta: 39 · Vistas: 2,860 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-023-impasto-acrylic-paint-splash-portrait"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 7. Retrato fotorrealista fusionado con salpicaduras de acrílico empastado
-
-![Retrato fotorrealista fusionado con salpicaduras de acrílico empastado](assets/cases/nb3-023-impasto-acrylic-paint-splash-portrait.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 Create a hyper-realistic artistic portrait of a beautiful young woman with delicate facial features, natural freckles, glossy lips, and messy voluminous black hair. She wears an oversized outfit covered in thick, vibrant acrylic paint strokes in hot pink, electric blue, yellow, orange, and lime green, with paint dripping naturally across her shoulders and neck. Her hair is also splattered with colorful paint.
@@ -1415,14 +1587,14 @@ Art Style: Fusion of photorealistic fashion photography and bold impasto paintin
 Composition: Vertical 3:4 portrait, close-up to medium framing, subject centered, professional editorial photography, 8K detail, no text, no watermark.
 ```
 
-- **Autor original:** [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2131656905739186543) · Me gusta: 39 · Vistas: 2,860
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-023-impasto-acrylic-paint-splash-portrait)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-024-rainstorm-fantasy-warrior-black-umbrella"><img src="assets/cases/nb3-024-rainstorm-fantasy-warrior-black-umbrella.webp" alt="Retrato cinematográfico de guerrera fantástica bajo paraguas en tormenta" width="100%"></a><br>
+<strong>8. Retrato cinematográfico de guerrera fantástica bajo paraguas en tormenta</strong><br>
+<sub><a href="https://x.com/Goodmanprotocol/status/2130639669029413253">@Goodmanprotocol</a> · Me gusta: 39 · Vistas: 3,597 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-024-rainstorm-fantasy-warrior-black-umbrella"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 8. Retrato cinematográfico de guerrera fantástica bajo paraguas en tormenta
-
-![Retrato cinematográfico de guerrera fantástica bajo paraguas en tormenta](assets/cases/nb3-024-rainstorm-fantasy-warrior-black-umbrella.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 Create an ultra-realistic, cinematic fantasy portrait of a beautiful young East Asian woman dressed in traditional historical warrior-inspired clothing, standing beneath a large traditional black umbrella during a heavy nighttime rainstorm.
@@ -1457,14 +1629,16 @@ Anime, illustration, cartoon, painting, plastic skin, excessive beauty filters, 
 ASPECT RATIO: 3:4
 ```
 
-- **Autor original:** [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2130639669029413253) · Me gusta: 39 · Vistas: 3,597
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-024-rainstorm-fantasy-warrior-black-umbrella)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-050-paparazzi-night-flash-bridge-portrait"><img src="assets/cases/nb3-050-paparazzi-night-flash-bridge-portrait.webp" alt="Retrato nocturno estilo paparazzi con flash directo en puente" width="100%"></a><br>
+<strong>9. Retrato nocturno estilo paparazzi con flash directo en puente</strong><br>
+<sub><a href="https://x.com/weiinberg/status/2131745185940083115">@weiinberg</a> · Me gusta: 106 · Vistas: 3,643 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-050-paparazzi-night-flash-bridge-portrait"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 9. Retrato nocturno estilo paparazzi con flash directo en puente
-
-![Retrato nocturno estilo paparazzi con flash directo en puente](assets/cases/nb3-050-paparazzi-night-flash-bridge-portrait.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 Use my uploaded photo as the person. Keep my exact face, facial features, skin tone, hairstyle, hair colour and body type. Do not change my identity, age or ethnicity, and do not beautify or reshape my face.
@@ -1477,14 +1651,14 @@ Mood: relaxed, confident and caught in the moment, looking into the lens, like a
 Outfit, pose and location: Long black wool coat over a cream knit. On a river bridge at night beside an ornate lamp post, back mostly to the camera, turning to look at the lens with one hand lifting the collar. City lights reflected in the water.
 ```
 
-- **Autor original:** [@weiinberg](https://x.com/weiinberg/status/2131745185940083115) · Me gusta: 106 · Vistas: 3,643
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-050-paparazzi-night-flash-bridge-portrait)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-052-crimson-shirt-teal-wall-editorial"><img src="assets/cases/nb3-052-crimson-shirt-teal-wall-editorial.webp" alt="Retrato editorial de camisa carmesí y pared verde azulado al atardecer" width="100%"></a><br>
+<strong>10. Retrato editorial de camisa carmesí y pared verde azulado al atardecer</strong><br>
+<sub><a href="https://x.com/Fujimoto_hina/status/2132402041624687005">@Fujimoto_hina</a> · Me gusta: 59 · Vistas: 1,597 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-052-crimson-shirt-teal-wall-editorial"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 10. Retrato editorial de camisa carmesí y pared verde azulado al atardecer
-
-![Retrato editorial de camisa carmesí y pared verde azulado al atardecer](assets/cases/nb3-052-crimson-shirt-teal-wall-editorial.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 Create an ultra-realistic, vibrant editorial portrait of a handsome young man with dark messy hair, a well-groomed beard and glasses. He is wearing a saturated crimson red button-up shirt with a mandarin collar, slightly unbuttoned at the neckline, and a classic Casio rectangular digital wristwatch with an electric cobalt blue resin strap.
@@ -1500,14 +1674,16 @@ Use the uploaded reference image to preserve the exact facial identity, facial p
 Negative prompt: Plastic skin, excessive retouching, artificial facial features, CGI, glossy skin, exaggerated muscles, distorted hands, extra fingers, black and white, desaturated colors, dull colors, flat lighting, excessive sharpness, oversaturated skin tone, watermark.
 ```
 
-- **Autor original:** [@Fujimoto_hina](https://x.com/Fujimoto_hina/status/2132402041624687005) · Me gusta: 59 · Vistas: 1,597
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-052-crimson-shirt-teal-wall-editorial)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-053-midnight-blue-studio-fashion-editorial"><img src="assets/cases/nb3-053-midnight-blue-studio-fashion-editorial.webp" alt="Editorial de moda denim de lujo en estudio azul medianoche" width="100%"></a><br>
+<strong>11. Editorial de moda denim de lujo en estudio azul medianoche</strong><br>
+<sub><a href="https://x.com/AaqibVx/status/2132476973004042334">@AaqibVx</a> · Me gusta: 56 · Vistas: 1,392 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-053-midnight-blue-studio-fashion-editorial"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 11. Editorial de moda denim de lujo en estudio azul medianoche
-
-![Editorial de moda denim de lujo en estudio azul medianoche](assets/cases/nb3-053-midnight-blue-studio-fashion-editorial.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 Create an extraordinary, ultra-photorealistic luxury fashion editorial photograph featuring a beautiful adult female fashion model. The image should look like a genuine photograph captured for an internationally renowned fashion magazine, not AI-generated artwork.
@@ -1548,40 +1724,42 @@ Ultra-photorealistic 8K editorial photography, premium international fashion adv
 **FORMAT:** Vertical 9:16 luxury fashion wallpaper. The final result must look like an actual high-budget professional fashion photoshoot.
 ```
 
-- **Autor original:** [@AaqibVx](https://x.com/AaqibVx/status/2132476973004042334) · Me gusta: 56 · Vistas: 1,392
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-053-midnight-blue-studio-fashion-editorial)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-054-white-studio-windblown-fashion-portrait"><img src="assets/cases/nb3-054-white-studio-windblown-fashion-portrait.webp" alt="Retrato de moda en estudio blanco con cabello al viento y look negro" width="100%"></a><br>
+<strong>12. Retrato de moda en estudio blanco con cabello al viento y look negro</strong><br>
+<sub><a href="https://x.com/oye_samia/status/2132422852947349514">@oye_samia</a> · Me gusta: 56 · Vistas: 1,145 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-054-white-studio-windblown-fashion-portrait"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 12. Retrato de moda en estudio blanco con cabello al viento y look negro
-
-![Retrato de moda en estudio blanco con cabello al viento y look negro](assets/cases/nb3-054-white-studio-windblown-fashion-portrait.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 Strictly preserve appearance 1:1 — face, features, proportions, skin texture. Cinematic effect. Straight long hair, makeup: glowing skin, contouring, lips in a dusty rose shade. Camera almost close to the face, 85mm, shallow depth of field. Hair styled in a multi-layered cascade, ends turned inward, hair chaotically flying across the face and partially covering one eye. She stands in profile, hands hidden behind her back, looking at the camera. She is wearing a shortened black woolen jacket with accent shoulders and a black sequined pencil skirt. Gaze tender, lively, not posing. Cute half-smile. Focus only on the eyes and lip line, the rest dissolves in soft grain. Background white studio. Atmosphere strange, intimate and cinematic. Hard directional light, glossy fashion photography. Canon EOS R5, 85mm, F/2.0, ISO 100, Ultra HD, editorial retouch, realistic skin, no AI artifacts. Aspect ratio 4:5.
 ```
 
-- **Autor original:** [@oye_samia](https://x.com/oye_samia/status/2132422852947349514) · Me gusta: 56 · Vistas: 1,145
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-054-white-studio-windblown-fashion-portrait)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-055-dark-academia-burgundy-door-portrait"><img src="assets/cases/nb3-055-dark-academia-burgundy-door-portrait.webp" alt="Retrato masculino dark academia con cazadora de cuero y puerta burdeos" width="100%"></a><br>
+<strong>13. Retrato masculino dark academia con cazadora de cuero y puerta burdeos</strong><br>
+<sub><a href="https://x.com/pictsbyai/status/2132389630251270152">@pictsbyai</a> · Me gusta: 56 · Vistas: 1,088 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-055-dark-academia-burgundy-door-portrait"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 13. Retrato masculino dark academia con cazadora de cuero y puerta burdeos
-
-![Retrato masculino dark academia con cazadora de cuero y puerta burdeos](assets/cases/nb3-055-dark-academia-burgundy-door-portrait.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 A medium editorial portrait of a young adult male centered and angled at a 45-degree turn, wearing an all-black outfit of an oversized jet-black leather bomber jacket, chunky ribbed turtleneck, leather gloves, pleated trousers, and thin dark-rimmed glasses. His medium-short dark brown hair reaches mid-ear and nape in a textured swept-back side-part cut slightly left of center, showing natural waves, a satin finish, and minor flyaways. With a serious, posed expression, neutral closed lips, and eyes gazing off-camera to the right, he raises his gloved left hand to lightly grip the turtleneck collar while tucking his gloved right hand into his trouser pocket. He stands outdoors against a pristine, ornate deep burgundy wooden double door with warm crimson undertones, smooth satin-painted vertical paneling, carved architectural moldings, and vintage antique brass handles along the lower edges. Soft, moderately directional daylight from the front-left illuminates the scene with medium contrast and ambient fill, casting short, soft-edged deep black shadows into the clothing folds and door moldings while catching subtle highlights on the leather sleeves, right cheek, glasses, and brass hardware. The warm, moody, high-contrast palette of jet black, deep burgundy, warm beige skin, and antique brass evokes a sophisticated dark academia and European street-style aesthetic. Captured straight-on as a tack-sharp digital photograph on an 85mm lens at f/2.8 with shallow depth of field, subtle warm film grain, and a faint vintage cursive watermark angled along the lower jacket edge, framed in a 3:4 vertical portrait aspect ratio.
 ```
 
-- **Autor original:** [@pictsbyai](https://x.com/pictsbyai/status/2132389630251270152) · Me gusta: 56 · Vistas: 1,088
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-055-dark-academia-burgundy-door-portrait)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-057-siheyuan-courtyard-floral-cheongsam-portrait"><img src="assets/cases/nb3-057-siheyuan-courtyard-floral-cheongsam-portrait.webp" alt="Retrato 35mm con qipao floral amarillo en patio tradicional Siheyuan" width="100%"></a><br>
+<strong>14. Retrato 35mm con qipao floral amarillo en patio tradicional Siheyuan</strong><br>
+<sub><a href="https://x.com/tealdog2/status/2132879190844465492">@tealdog2</a> · Me gusta: 32 · Vistas: 881 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-057-siheyuan-courtyard-floral-cheongsam-portrait"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 14. Retrato 35mm con qipao floral amarillo en patio tradicional Siheyuan
-
-![Retrato 35mm con qipao floral amarillo en patio tradicional Siheyuan](assets/cases/nb3-057-siheyuan-courtyard-floral-cheongsam-portrait.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 A professional studio photograph of a young woman with long brown hair, pale skin tone, standing gracefully,  three quarters body shot against a traditional Siheyuan courtyard veranda, raised wooden deck edge.
@@ -1602,29 +1780,37 @@ sharp focus, natural skin texture,
 not illustration, not anime, not 3D rendering, no AI skin. No distorted anatomy
 ```
 
-- **Autor original:** [@tealdog2](https://x.com/tealdog2/status/2132879190844465492) · Me gusta: 32 · Vistas: 881
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-057-siheyuan-courtyard-floral-cheongsam-portrait)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-058-vintage-flash-four-women-living-room"><img src="assets/cases/nb3-058-vintage-flash-four-women-living-room.webp" alt="Retrato vintage con flash directo de cuatro mujeres en salón retro" width="100%"></a><br>
+<strong>15. Retrato vintage con flash directo de cuatro mujeres en salón retro</strong><br>
+<sub><a href="https://x.com/bri_guy_ai/status/2132895125827092833">@bri_guy_ai</a> · Me gusta: 31 · Vistas: 1,352 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-058-vintage-flash-four-women-living-room"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 15. Retrato vintage con flash directo de cuatro mujeres en salón retro
-
-![Retrato vintage con flash directo de cuatro mujeres en salón retro](assets/cases/nb3-058-vintage-flash-four-women-living-room.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 a medium shot of four women in an indoor setting with a vintage style, captured in a flash photograph with noticeable grain. in the foreground, a young woman with curly brown hair rests her cheek on her hand, looking directly at the camera. she wears a thick, brown faux fur coat over a dark green turtleneck sweater, with a gold chain necklace visible. behind her, three older women pose solemnly. to the left, a woman wearing thin, rectangular glasses, a high collared off white knit sweater, and subtle earrings leans slightly forward. in the center, a woman with short, dark brown hair stands tall, wearing a black turtleneck under a dark vest with ornate, colorful floral embroidery and gold jewelry. to the right, a woman with blonde hair, styled in a bob, wears a black lace top with long sleeves, a gold pendant necklace, and large gold hoop earrings. they are seated in a living room with warm toned decor, featuring a brown leather armchair in the bottom left, patterned pillows, a grandfather clock, and a framed painting on the wall behind them.
 ```
 
-- **Autor original:** [@bri_guy_ai](https://x.com/bri_guy_ai/status/2132895125827092833) · Me gusta: 31 · Vistas: 1,352
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-058-vintage-flash-four-women-living-room)**
+</details>
+</td>
+<td width="50%" valign="top"></td>
+</tr>
+</table>
 
 ### Juegos, Anime y Live2D (8)
 
-#### 1. Hoja de sprites píxel 3×3 transparente + espectrograma de audio sincronizado
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-025-transparent-pixel-cardinal-sprite-spectrogram"><img src="assets/cases/nb3-025-transparent-pixel-cardinal-sprite-spectrogram.webp" alt="Hoja de sprites píxel 3×3 transparente + espectrograma de audio sincronizado" width="100%"></a><br>
+<strong>1. Hoja de sprites píxel 3×3 transparente + espectrograma de audio sincronizado</strong><br>
+<sub><a href="https://x.com/fofrAI/status/2130742061485711704">@fofrAI</a> · Me gusta: 4,931 · Vistas: 486,530 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-025-transparent-pixel-cardinal-sprite-spectrogram"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-![Hoja de sprites píxel 3×3 transparente + espectrograma de audio sincronizado](assets/cases/nb3-025-transparent-pixel-cardinal-sprite-spectrogram.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 Isolated on a transparent background with a true transparent alpha channel (no white background, no checkerboard pattern, no solid backdrop behind the sprites). Create a single 3:4 vertical composite image containing two tightly synchronized zones:
@@ -1659,14 +1845,14 @@ STRICT PROHIBITIONS FOR THE SPECTROGRAM AND SEAM:
 NO axes, NO L-shaped border lines, NO tick marks, NO gridlines, NO baseline bar, NO horizontal border or divider line between the sprite zone and the spectrogram, NO panel dividers, NO text labels, NO frequency or time captions, NO colorbar, NO waveform line, and NO musical note icons anywhere inside the spectrogram.
 ```
 
-- **Autor original:** [@fofrAI](https://x.com/fofrAI/status/2130742061485711704) · Me gusta: 4,931 · Vistas: 486,530
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-025-transparent-pixel-cardinal-sprite-spectrogram)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-026-sleeping-stone-tortoise-overhead-rpg-map"><img src="assets/cases/nb3-026-sleeping-stone-tortoise-overhead-rpg-map.webp" alt="Mapa RPG 2D pixel-art cenital a 90° sobre una tortuga de piedra gigante" width="100%"></a><br>
+<strong>2. Mapa RPG 2D pixel-art cenital a 90° sobre una tortuga de piedra gigante</strong><br>
+<sub><a href="https://x.com/javilopen/status/2130688817254355291">@javilopen</a> · Me gusta: 144 · Vistas: 10,750 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-026-sleeping-stone-tortoise-overhead-rpg-map"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 2. Mapa RPG 2D pixel-art cenital a 90° sobre una tortuga de piedra gigante
-
-![Mapa RPG 2D pixel-art cenital a 90° sobre una tortuga de piedra gigante](assets/cases/nb3-026-sleeping-stone-tortoise-overhead-rpg-map.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 Epic RPG hero in wonder world adventure. The map is super complex: an entire hand-crafted fantasy town built across the back of a colossal sleeping stone tortoise, seen **directly from above in a true 90-degree overhead view**. Its moss-covered head emerges from the northern wall, its four feet form rocky headlands, and its tail carries the southern road across a narrow sea channel. The cracks between the plates of its shell have become canals, stairways, cellar entrances, and garden paths. At first glance, the image reads as a playable RPG map. Look closer and you can follow a stolen pie, find the key to a locked observatory, and work out why the water in one canal is running uphill.
@@ -1697,53 +1883,57 @@ Epic RPG hero in wonder world adventure. The map is super complex: an entire han
 **The southwestern inn and orchard.** Build **“THE SLEEPING GIANT”** around an open courtyard, with burgundy roof tiles, cream plaster, dark oak beams, and a circular sign showing a tortoise asleep under a crescent moon. Cut away one section of roof to reveal a common room: a long scarred table, mismatched stools, a tiled hearth, a kettle on a hook, a spilled tankard, and a traveler asleep over a half-finished game of cards. In the courtyard, place a copper bath steaming gently beside a stack of split logs. Behind the inn, plant crooked apple trees in uneven rows. Give each tree a different silhouette.
 ```
 
-- **Autor original:** [@javilopen](https://x.com/javilopen/status/2130688817254355291) · Me gusta: 144 · Vistas: 10,750
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-026-sleeping-stone-tortoise-overhead-rpg-map)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-027-point-and-click-adventure-pixel-background"><img src="assets/cases/nb3-027-point-and-click-adventure-pixel-background.webp" alt="Fondo pixel-art retro de juego clásico de aventura gráfica" width="100%"></a><br>
+<strong>3. Fondo pixel-art retro de juego clásico de aventura gráfica</strong><br>
+<sub><a href="https://x.com/javilopen/status/2130805762167644368">@javilopen</a> · Me gusta: 207 · Vistas: 12,570 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-027-point-and-click-adventure-pixel-background"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 3. Fondo pixel-art retro de juego clásico de aventura gráfica
-
-![Fondo pixel-art retro de juego clásico de aventura gráfica](assets/cases/nb3-027-point-and-click-adventure-pixel-background.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 A background in the style of a classic point-and-click adventure game like Indiana Jones and the Fate of Atlantis. Background only, no people or text. Pixel-perfect retro pixel art.
 ```
 
-- **Autor original:** [@javilopen](https://x.com/javilopen/status/2130805762167644368) · Me gusta: 207 · Vistas: 12,570
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-027-point-and-click-adventure-pixel-background)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-028-vintage-cel-animation-moth-tailor"><img src="assets/cases/nb3-028-vintage-cel-animation-moth-tailor.webp" alt="Fotograma de animación cel vintage: sastre polilla y novia escarabajo" width="100%"></a><br>
+<strong>4. Fotograma de animación cel vintage: sastre polilla y novia escarabajo</strong><br>
+<sub><a href="https://x.com/Diplomeme/status/2131321772717006900">@Diplomeme</a> · Me gusta: 125 · Vistas: 5,787 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-028-vintage-cel-animation-moth-tailor"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 4. Fotograma de animación cel vintage: sastre polilla y novia escarabajo
-
-![Fotograma de animación cel vintage: sastre polilla y novia escarabajo](assets/cases/nb3-028-vintage-cel-animation-moth-tailor.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 Retro cel animation style, a bespectacled moth tailor caught nibbling the crescent-shaped hem of a velvet cape in a moonlit fitting room with a beetle bride waiting on a pincushion, hand-painted background, visible cel lines, muted plum and sage green palette, soft grain, gentle lighting, expressive character design, vintage animation frame aesthetic
 ```
 
-- **Autor original:** [@Diplomeme](https://x.com/Diplomeme/status/2131321772717006900) · Me gusta: 125 · Vistas: 5,787
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-028-vintage-cel-animation-moth-tailor)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-029-vintage-cmyk-screenprint-lighthouse"><img src="assets/cases/nb3-029-vintage-cmyk-screenprint-lighthouse.webp" alt="Ilustración serigráfica CMYK vintage de los años 70 de un faro" width="100%"></a><br>
+<strong>5. Ilustración serigráfica CMYK vintage de los años 70 de un faro</strong><br>
+<sub><a href="https://x.com/hakmgpt/status/2130184563087347898">@hakmgpt</a> · Me gusta: 139 · Vistas: 9,348 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-029-vintage-cmyk-screenprint-lighthouse"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 5. Ilustración serigráfica CMYK vintage de los años 70 de un faro
-
-![Ilustración serigráfica CMYK vintage de los años 70 de un faro](assets/cases/nb3-029-vintage-cmyk-screenprint-lighthouse.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 A spectacular vintage screen-print illustration of a tall colorful lighthouse standing alone on a dark rocky island in a vast nighttime ocean. The lighthouse has geometric blocks of cream, hot pink, yellow and cobalt blue, with a dark blue roof. Its powerful yellow beam sweeps across the sky in a huge curved arc. Deep blue ocean with stylized white waves fills the bottom of the image. Dense halftone dots cover every surface, with rough paper texture and imperfect ink registration. Limited retro CMYK palette, flat graphic shapes, 1970s children's storybook screen-print aesthetic, mysterious and magical atmosphere, no text, 16:9.
 ```
 
-- **Autor original:** [@hakmgpt](https://x.com/hakmgpt/status/2130184563087347898) · Me gusta: 139 · Vistas: 9,348
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-029-vintage-cmyk-screenprint-lighthouse)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-030-collectors-guide-character-breakdown-poster"><img src="assets/cases/nb3-030-collectors-guide-character-breakdown-poster.webp" alt="Póster guía de coleccionista con desglose de personaje y equipo" width="100%"></a><br>
+<strong>6. Póster guía de coleccionista con desglose de personaje y equipo</strong><br>
+<sub><a href="https://x.com/craftian_keskin/status/2130381902729331107">@craftian_keskin</a> · Me gusta: 18 · Vistas: 4,634 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-030-collectors-guide-character-breakdown-poster"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 6. Póster guía de coleccionista con desglose de personaje y equipo
-
-![Póster guía de coleccionista con desglose de personaje y equipo](assets/cases/nb3-030-collectors-guide-character-breakdown-poster.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 {
@@ -1771,14 +1961,18 @@ A spectacular vintage screen-print illustration of a tall colorful lighthouse st
 }
 ```
 
-- **Autor original:** [@craftian_keskin](https://x.com/craftian_keskin/status/2130381902729331107) · Me gusta: 18 · Vistas: 4,634
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-030-collectors-guide-character-breakdown-poster)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-031-boutique-3d-collectible-manga-sculptures"><img src="assets/cases/nb3-031-boutique-3d-collectible-manga-sculptures.webp" alt="Serie 2×2 de esculturas 3D coleccionables de calidad museo" width="100%"></a><br>
+<strong>7. Serie 2×2 de esculturas 3D coleccionables de calidad museo</strong><br>
+<sub><a href="https://x.com/Gdgtify/status/2131230493089694150">@Gdgtify</a> · Me gusta: 8 · Vistas: 464 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-031-boutique-3d-collectible-manga-sculptures"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 7. Serie 2×2 de esculturas 3D coleccionables de calidad museo
+<details><summary>Prompt</summary>
 
-![Serie 2×2 de esculturas 3D coleccionables de calidad museo](assets/cases/nb3-031-boutique-3d-collectible-manga-sculptures.webp)
-
-**Prompt:**
+**Variables:** `{{TOPIC / DOMAIN / CATEGORY / CONCEPT}}`
 
 ```text
 2x2 grid, 16:9, do this for 4 shinigami mangas: BOUTIQUE_OBJECT_SOLVE:
@@ -1816,30 +2010,34 @@ OUTPUT:
 Solve for the most inevitable boutique 3D collectible series for the input topic.
 ```
 
-- **Variables:** `{{TOPIC / DOMAIN / CATEGORY / CONCEPT}}`
-- **Autor original:** [@Gdgtify](https://x.com/Gdgtify/status/2131230493089694150) · Me gusta: 8 · Vistas: 464
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-031-boutique-3d-collectible-manga-sculptures)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-032-2d-concept-painting-to-3d-animal-totem"><img src="assets/cases/nb3-032-2d-concept-painting-to-3d-animal-totem.webp" alt="De pintura conceptual 2D a tótem animal 3D hiperrealista" width="100%"></a><br>
+<strong>8. De pintura conceptual 2D a tótem animal 3D hiperrealista</strong><br>
+<sub><a href="https://x.com/NateGio/status/2131187482423107717">@NateGio</a> · Me gusta: 4 · Vistas: 191 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-032-2d-concept-painting-to-3d-animal-totem"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 8. De pintura conceptual 2D a tótem animal 3D hiperrealista
-
-![De pintura conceptual 2D a tótem animal 3D hiperrealista](assets/cases/nb3-032-2d-concept-painting-to-3d-animal-totem.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 Generate these animals in 3D render hyper realistic. From bottom to top: bee and whale / monkey, leopard, cow / turtle / orca, pig / chicken, squirrel, tiger, salmon / head: rhino, dolphin, elephant.
 ```
 
-- **Autor original:** [@NateGio](https://x.com/NateGio/status/2131187482423107717) · Me gusta: 4 · Vistas: 191
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-032-2d-concept-painting-to-3d-animal-totem)**
+</details>
+</td>
+</tr>
+</table>
 
 ### UI, Infografía y Diagramas (4)
 
-#### 1. Infografía matemática visual sobre la derivada como tasa instantánea
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-033-calculus-derivative-math-infographic"><img src="assets/cases/nb3-033-calculus-derivative-math-infographic.webp" alt="Infografía matemática visual sobre la derivada como tasa instantánea" width="100%"></a><br>
+<strong>1. Infografía matemática visual sobre la derivada como tasa instantánea</strong><br>
+<sub><a href="https://x.com/hqmank/status/2130494154224570380">@hqmank</a> · Me gusta: 22 · Vistas: 2,481 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-033-calculus-derivative-math-infographic"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-![Infografía matemática visual sobre la derivada como tasa instantánea](assets/cases/nb3-033-calculus-derivative-math-infographic.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 Please create a mathematical visualization infographic about "The Derivative as the Instantaneous Rate of Change."
@@ -1855,28 +2053,31 @@ Incorporate rounded-corner cards, thin borders, numbered labels, hand-drawn arro
 The overall design should be aesthetically pleasing, balanced, and academic, allowing the viewer to grasp the structure of the concept and why it works at a glance.
 ```
 
-- **Autor original:** [@hqmank](https://x.com/hqmank/status/2130494154224570380) · Me gusta: 22 · Vistas: 2,481
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-033-calculus-derivative-math-infographic)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-034-ar-culinary-spatial-ui-flavor-radar"><img src="assets/cases/nb3-034-ar-culinary-spatial-ui-flavor-radar.webp" alt="Deconstrucción culinaria AR con tarjetas UI espaciales de sabor" width="100%"></a><br>
+<strong>2. Deconstrucción culinaria AR con tarjetas UI espaciales de sabor</strong><br>
+<sub><a href="https://x.com/Gdgtify/status/2131405647035990087">@Gdgtify</a> · Me gusta: 7 · Vistas: 378 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-034-ar-culinary-spatial-ui-flavor-radar"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 2. Deconstrucción culinaria AR con tarjetas UI espaciales de sabor
+<details><summary>Prompt</summary>
 
-![Deconstrucción culinaria AR con tarjetas UI espaciales de sabor](assets/cases/nb3-034-ar-culinary-spatial-ui-flavor-radar.webp)
-
-**Prompt:**
+**Variables:** `{{DISH_NAME}}`
 
 ```text
 2x2 grid, do this for 4 famous asian meals  scene: "AR Culinary Deconstruction" target_variable: "$DISH_NAME" environment: "Clean white studio, soft overhead softbox" physical_layer:   base: "Textured dark slate + clean white plate"   food: "Semantic inference: Separate primary ingredients of $ DISH_NAME"   actor: "1/12 scale plastic country of origin chef action figure posing with tools"   prop: "Background Menu box displaying completed $ DISH_NAME" digital_layer:   ui_type: "Frosted glass spatial UI cards"   ui_content: "Semantic inference: Flavor radar chart for $ DISH_NAME"   fx: "Floating flat graphic steam and herbs"
 ```
 
-- **Variables:** `{{DISH_NAME}}`
-- **Autor original:** [@Gdgtify](https://x.com/Gdgtify/status/2131405647035990087) · Me gusta: 7 · Vistas: 378
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-034-ar-culinary-spatial-ui-flavor-radar)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-035-radial-editorial-atlas-infographic"><img src="assets/cases/nb3-035-radial-editorial-atlas-infographic.webp" alt="Infografía atlas editorial radial con tarjetas sin solapamiento" width="100%"></a><br>
+<strong>3. Infografía atlas editorial radial con tarjetas sin solapamiento</strong><br>
+<sub><a href="https://x.com/Gdgtify/status/2131140398840234369">@Gdgtify</a> · Me gusta: 3 · Vistas: 250 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-035-radial-editorial-atlas-infographic"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 3. Infografía atlas editorial radial con tarjetas sin solapamiento
-
-![Infografía atlas editorial radial con tarjetas sin solapamiento](assets/cases/nb3-035-radial-editorial-atlas-infographic.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 AI picks a hot button issue about AI: INPUT ::=
@@ -1911,29 +2112,34 @@ OUTPUT ::
 clean radial editorial atlas with readable callout routing
 ```
 
-- **Autor original:** [@Gdgtify](https://x.com/Gdgtify/status/2131140398840234369) · Me gusta: 3 · Vistas: 250
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-035-radial-editorial-atlas-infographic)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-036-medical-neuroscience-nociceptive-diagram"><img src="assets/cases/nb3-036-medical-neuroscience-nociceptive-diagram.webp" alt="Ilustración médica de neurociencia: modulación de señales nociceptivas" width="100%"></a><br>
+<strong>4. Ilustración médica de neurociencia: modulación de señales nociceptivas</strong><br>
+<sub><a href="https://x.com/yourdoc99/status/2131665357404512641">@yourdoc99</a> · Me gusta: 3 · Vistas: 99 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-036-medical-neuroscience-nociceptive-diagram"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 4. Ilustración médica de neurociencia: modulación de señales nociceptivas
-
-![Ilustración médica de neurociencia: modulación de señales nociceptivas](assets/cases/nb3-036-medical-neuroscience-nociceptive-diagram.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 I want you to wow me by creating an image with a realistic portrayal of nociceptive information from the tissues being modified by central signaling
 ```
 
-- **Autor original:** [@yourdoc99](https://x.com/yourdoc99/status/2131665357404512641) · Me gusta: 3 · Vistas: 99
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-036-medical-neuroscience-nociceptive-diagram)**
+</details>
+</td>
+</tr>
+</table>
 
 ### Consistencia de Personajes y Multivista (5)
 
-#### 1. Hoja de personaje UGC en 6 vistas con estilo bloqueado por JSON
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-037-ugc-character-6view-turnaround-json"><img src="assets/cases/nb3-037-ugc-character-6view-turnaround-json.webp" alt="Hoja de personaje UGC en 6 vistas con estilo bloqueado por JSON" width="100%"></a><br>
+<strong>1. Hoja de personaje UGC en 6 vistas con estilo bloqueado por JSON</strong><br>
+<sub><a href="https://x.com/DeRonin_/status/2130638571602116904">@DeRonin_</a> · Me gusta: 291 · Vistas: 20,595 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-037-ugc-character-6view-turnaround-json"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-![Hoja de personaje UGC en 6 vistas con estilo bloqueado por JSON](assets/cases/nb3-037-ugc-character-6view-turnaround-json.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 Read the attached character.json and use new_character only. Create a character turnaround sheet as ONE image, 4:3, two rows, three columns, equal spacing, nothing else in the frame.
@@ -1949,14 +2155,14 @@ Camera: 85mm, eye level for the top row, slightly above chest level for the bott
 Apply the style object's palette and wardrobe hex codes exactly. No text, no labels, no watermark, no props.
 ```
 
-- **Autor original:** [@DeRonin_](https://x.com/DeRonin_/status/2130638571602116904) · Me gusta: 291 · Vistas: 20,595
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-037-ugc-character-6view-turnaround-json)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-038-five-frame-sunset-storyboard-series"><img src="assets/cases/nb3-038-five-frame-sunset-storyboard-series.webp" alt="Storyboard vertical cinematográfico de 5 fotogramas al atardecer" width="100%"></a><br>
+<strong>2. Storyboard vertical cinematográfico de 5 fotogramas al atardecer</strong><br>
+<sub><a href="https://x.com/harboriis/status/2130532836033851774">@harboriis</a> · Me gusta: 50 · Vistas: 1,775 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-038-five-frame-sunset-storyboard-series"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 2. Storyboard vertical cinematográfico de 5 fotogramas al atardecer
-
-![Storyboard vertical cinematográfico de 5 fotogramas al atardecer](assets/cases/nb3-038-five-frame-sunset-storyboard-series.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 CINEMATIC SUNSET PORTRAIT PHOTO SERIES | 9:16 VERTICAL
@@ -1984,14 +2190,16 @@ Overall Mood: Nostalgic, melancholic, intimate, youthful, and poetic. A quiet co
 Ultra-photorealistic, cinematic color grading, natural imperfections, realistic photography, 9:16 vertical aspect ratio, high detail.
 ```
 
-- **Autor original:** [@harboriis](https://x.com/harboriis/status/2130532836033851774) · Me gusta: 50 · Vistas: 1,775
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-038-five-frame-sunset-storyboard-series)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-039-everyday-adventures-4x4-doodle-collage"><img src="assets/cases/nb3-039-everyday-adventures-4x4-doodle-collage.webp" alt="Collage 4×4 de identidad consistente con garabatos dibujados a mano" width="100%"></a><br>
+<strong>3. Collage 4×4 de identidad consistente con garabatos dibujados a mano</strong><br>
+<sub><a href="https://x.com/MrDasCreates/status/2131420104349102398">@MrDasCreates</a> · Me gusta: 27 · Vistas: 890 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-039-everyday-adventures-4x4-doodle-collage"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 3. Collage 4×4 de identidad consistente con garabatos dibujados a mano
-
-![Collage 4×4 de identidad consistente con garabatos dibujados a mano](assets/cases/nb3-039-everyday-adventures-4x4-doodle-collage.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 Create a photorealistic 4×4 collage featuring the same woman from the reference image, preserving her exact facial features, hairstyle, skin tone, and identity in every panel. Use a top-down flat-lay perspective on a soft white textured background, with playful hand-drawn black doodles interacting with her poses.
@@ -2016,42 +2224,52 @@ Overall Style: Ultra-realistic lifestyle photography, minimalist white aesthetic
 Important: Keep the exact same woman and facial identity across all sixteen panels. Each scene must have a different outfit and pose, with realistic anatomy, natural skin texture, and photorealistic details. No cartoon or anime styling.
 ```
 
-- **Autor original:** [@MrDasCreates](https://x.com/MrDasCreates/status/2131420104349102398) · Me gusta: 27 · Vistas: 890
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-039-everyday-adventures-4x4-doodle-collage)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-040-behind-the-scenes-photoshoot-reconstruction"><img src="assets/cases/nb3-040-behind-the-scenes-photoshoot-reconstruction.webp" alt="Reconstrucción detrás de cámaras (BTS) de sesión fotográfica" width="100%"></a><br>
+<strong>4. Reconstrucción detrás de cámaras (BTS) de sesión fotográfica</strong><br>
+<sub><a href="https://x.com/icreatelife/status/2131437284725530798">@icreatelife</a> · Me gusta: 156 · Vistas: 5,396 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-040-behind-the-scenes-photoshoot-reconstruction"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 4. Reconstrucción detrás de cámaras (BTS) de sesión fotográfica
-
-![Reconstrucción detrás de cámaras (BTS) de sesión fotográfica](assets/cases/nb3-040-behind-the-scenes-photoshoot-reconstruction.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 I'd like to see a behind the scenes of a photoshoot showing how this photograph was created, preserving the exact subject, wardrobe, and lighting setup in a realistic wide-angle studio environment.
 ```
 
-- **Autor original:** [@icreatelife](https://x.com/icreatelife/status/2131437284725530798) · Me gusta: 156 · Vistas: 5,396
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-040-behind-the-scenes-photoshoot-reconstruction)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-041-six-view-reference-sheet-pose-transfer"><img src="assets/cases/nb3-041-six-view-reference-sheet-pose-transfer.webp" alt="Transferencia de poses y diseño de hoja de referencia en 6 vistas" width="100%"></a><br>
+<strong>5. Transferencia de poses y diseño de hoja de referencia en 6 vistas</strong><br>
+<sub><a href="https://x.com/brestho/status/2131395665515151542">@brestho</a> · Me gusta: 6 · Vistas: 635 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-041-six-view-reference-sheet-pose-transfer"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 5. Transferencia de poses y diseño de hoja de referencia en 6 vistas
-
-![Transferencia de poses y diseño de hoja de referencia en 6 vistas](assets/cases/nb3-041-six-view-reference-sheet-pose-transfer.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 Generate @image2 as a character reference sheet, matching the exact layout, poses, and angles of @image1 while preserving identity and appearance across all six views.
 ```
 
-- **Autor original:** [@brestho](https://x.com/brestho/status/2131395665515151542) · Me gusta: 6 · Vistas: 635
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-041-six-view-reference-sheet-pose-transfer)**
+</details>
+</td>
+<td width="50%" valign="top"></td>
+</tr>
+</table>
 
 ### Detalle 8K y Restauración (8)
 
-#### 1. Fotografía de museo en 8K de objeto en vidrio transparente minimalista
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-042-8k-crystal-clear-glass-object-museum"><img src="assets/cases/nb3-042-8k-crystal-clear-glass-object-museum.webp" alt="Fotografía de museo en 8K de objeto en vidrio transparente minimalista" width="100%"></a><br>
+<strong>1. Fotografía de museo en 8K de objeto en vidrio transparente minimalista</strong><br>
+<sub><a href="https://x.com/egeberkina/status/2130610035050901701">@egeberkina</a> · Me gusta: 189 · Vistas: 9,669 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-042-8k-crystal-clear-glass-object-museum"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-![Fotografía de museo en 8K de objeto en vidrio transparente minimalista](assets/cases/nb3-042-8k-crystal-clear-glass-object-museum.webp)
+<details><summary>Prompt</summary>
 
-**Prompt:**
+**Variables:** `{{OBJECT}}`
 
 ```text
 {
@@ -2219,15 +2437,16 @@ Generate @image2 as a character reference sheet, matching the exact layout, pose
 }
 ```
 
-- **Variables:** `{{OBJECT}}`
-- **Autor original:** [@egeberkina](https://x.com/egeberkina/status/2130610035050901701) · Me gusta: 189 · Vistas: 9,669
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-042-8k-crystal-clear-glass-object-museum)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-043-macro-vintage-camera-lens-landmark"><img src="assets/cases/nb3-043-macro-vintage-camera-lens-landmark.webp" alt="Fotografía macro 8K: monumento icónico reflejado en lente vintage" width="100%"></a><br>
+<strong>2. Fotografía macro 8K: monumento icónico reflejado en lente vintage</strong><br>
+<sub><a href="https://x.com/Naiknelofar788/status/2130528977622311152">@Naiknelofar788</a> · Me gusta: 74 · Vistas: 4,046 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-043-macro-vintage-camera-lens-landmark"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 2. Fotografía macro 8K: monumento icónico reflejado en lente vintage
+<details><summary>Prompt</summary>
 
-![Fotografía macro 8K: monumento icónico reflejado en lente vintage](assets/cases/nb3-043-macro-vintage-camera-lens-landmark.webp)
-
-**Prompt:**
+**Variables:** `{{PLACE NAME}}`
 
 ```text
 Create a breathtaking, hyper-realistic cinematic travel photograph featuring a beautiful vintage professional camera with a large detailed black lens as the central subject.
@@ -2267,15 +2486,16 @@ The overall image should feel like a timeless photograph celebrating the beauty 
 Vertical 9:16 composition, ultra-realistic, 8K detail.
 ```
 
-- **Variables:** `{{PLACE NAME}}`
-- **Autor original:** [@Naiknelofar788](https://x.com/Naiknelofar788/status/2130528977622311152) · Me gusta: 74 · Vistas: 4,046
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-043-macro-vintage-camera-lens-landmark)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-044-8k-miniature-self-tailoring-workbench"><img src="assets/cases/nb3-044-8k-miniature-self-tailoring-workbench.webp" alt="Escena 8K hiperrealista: modista ajustando una versión miniatura de sí misma" width="100%"></a><br>
+<strong>3. Escena 8K hiperrealista: modista ajustando una versión miniatura de sí misma</strong><br>
+<sub><a href="https://x.com/aniyaintel/status/2130526893984403503">@aniyaintel</a> · Me gusta: 76 · Vistas: 14,861 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-044-8k-miniature-self-tailoring-workbench"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 3. Escena 8K hiperrealista: modista ajustando una versión miniatura de sí misma
-
-![Escena 8K hiperrealista: modista ajustando una versión miniatura de sí misma](assets/cases/nb3-044-8k-miniature-self-tailoring-workbench.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 Ultra-realistic cinematic studio scene of a woman adjusting the clothing on a miniature version of herself using tiny tailoring tools in it ..
@@ -2287,14 +2507,14 @@ Shallow depth of field, cinematic editorial framing, ultra-photoreal textures, m
 Style: cinematic miniature fashion realism, professional photography, no cartoon, no CGI look. 1: 1.
 ```
 
-- **Autor original:** [@aniyaintel](https://x.com/aniyaintel/status/2130526893984403503) · Me gusta: 76 · Vistas: 14,861
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-044-8k-miniature-self-tailoring-workbench)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-045-unretouched-elderly-documentary-portrait"><img src="assets/cases/nb3-045-unretouched-elderly-documentary-portrait.webp" alt="Retrato documental sin retoques en primerísimo plano (Hasselblad 90mm)" width="100%"></a><br>
+<strong>4. Retrato documental sin retoques en primerísimo plano (Hasselblad 90mm)</strong><br>
+<sub><a href="https://x.com/ShamsAmin56/status/2130975816670687258">@ShamsAmin56</a> · Me gusta: 58 · Vistas: 1,607 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-045-unretouched-elderly-documentary-portrait"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 4. Retrato documental sin retoques en primerísimo plano (Hasselblad 90mm)
-
-![Retrato documental sin retoques en primerísimo plano (Hasselblad 90mm)](assets/cases/nb3-045-unretouched-elderly-documentary-portrait.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 An extreme close-up portrait of an elderly Asian woman, approximately 80 years old, facing directly toward the camera with a calm, deeply expressive gaze. Perfectly frontal composition, intimate eye-level framing.
@@ -2308,40 +2528,44 @@ Camera: Hasselblad X2D 100C Lens: 90mm portrait lens Aperture: f/2.5 ISO: 400 Sh
 Negative prompt: Glossy skin, plastic appearance, waxy texture, artificial skin smoothing, beauty filters, excessive retouching, CGI appearance, artificial symmetry, exaggerated sharpening, excessive HDR, synthetic lighting, doll-like features, oily reflections.
 ```
 
-- **Autor original:** [@ShamsAmin56](https://x.com/ShamsAmin56/status/2130975816670687258) · Me gusta: 58 · Vistas: 1,607
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-045-unretouched-elderly-documentary-portrait)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-046-golden-dew-extreme-macro-skincare-8k"><img src="assets/cases/nb3-046-golden-dew-extreme-macro-skincare-8k.webp" alt="Retrato macro 8K «Golden Dew» con gotas de agua y poros naturales" width="100%"></a><br>
+<strong>5. Retrato macro 8K «Golden Dew» con gotas de agua y poros naturales</strong><br>
+<sub><a href="https://x.com/Ozayrr_irl/status/2131662628673978786">@Ozayrr_irl</a> · Me gusta: 32 · Vistas: 763 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-046-golden-dew-extreme-macro-skincare-8k"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 5. Retrato macro 8K «Golden Dew» con gotas de agua y poros naturales
-
-![Retrato macro 8K «Golden Dew» con gotas de agua y poros naturales](assets/cases/nb3-046-golden-dew-extreme-macro-skincare-8k.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 Extreme macro beauty portrait of a young woman with natural freckles and vivid green eyes looking directly into the camera, wet glowing skin covered in fine crystal water droplets, hyperrealistic skin texture with visible pores and peach fuzz, golden hour sunlight streaming through a window from the side, warm rim light on damp hair strands, shallow depth of field, luxury skincare campaign photography, shot on a 100mm macro lens, ultra detailed, raw and unretouched, 8K.
 ```
 
-- **Autor original:** [@Ozayrr_irl](https://x.com/Ozayrr_irl/status/2131662628673978786) · Me gusta: 32 · Vistas: 763
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-046-golden-dew-extreme-macro-skincare-8k)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-047-watchmaker-workshop-optical-refraction-test"><img src="assets/cases/nb3-047-watchmaker-workshop-optical-refraction-test.webp" alt="Taller de relojero antiguo: prueba de refracción óptica y reflejo en espejo" width="100%"></a><br>
+<strong>6. Taller de relojero antiguo: prueba de refracción óptica y reflejo en espejo</strong><br>
+<sub><a href="https://x.com/Inmerson/status/2130334358170968540">@Inmerson</a> · Me gusta: 88 · Vistas: 31,941 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-047-watchmaker-workshop-optical-refraction-test"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 6. Taller de relojero antiguo: prueba de refracción óptica y reflejo en espejo
-
-![Taller de relojero antiguo: prueba de refracción óptica y reflejo en espejo](assets/cases/nb3-047-watchmaker-workshop-optical-refraction-test.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 A candid, cinematic 35mm photograph taken inside a cramped, dimly lit antique watchmaker's workshop on a snowy winter evening. Shot over the left shoulder of a young woman in the foreground wearing a chunky mustard-yellow knit scarf and round tortoiseshell glasses, resting her chin on her hand as she leans forward over a heavily scarred oak workbench. Facing her across the bench sits an elderly master watchmaker in his late 70s with weathered skin, visible hand veins, unkempt silver hair, and a worn brown tweed vest over a rolled-up linen shirt; a brass jeweler's loupe is fitted tightly over his right eye. Using fine steel tweezers in his right hand, he is delicately lowering a tiny golden cogwheel into an open, intricate mechanical pocket watch resting on a faded green cutting mat. On the workbench to the right stands a small vintage brass desk clock clearly showing 3:15 with crisp Roman numerals, next to a small cream paper repair tag with handwritten fountain-pen text reading "No. 42", and a half-full clear glass of water with a yellow wooden pencil leaning diagonally inside it, visibly refracted and shifted at the waterline. Directly behind the watchmaker on the dark wood-paneled wall hangs a foxed, tarnished antique mirror accurately reflecting the back of the watchmaker's head and the young woman's attentive face in her mustard scarf and glasses, with her hand resting on her chin as she looks down at the watch. Warm golden light from a low-hanging green-glass banker's lamp illuminates floating dust motes, tiny scattered watch screws, and rich natural textures, contrasting with the cold twilight blue of falling snow seen through a condensation-fogged shop window on the left with a blurred red neon sign outside. Natural Kodak Vision3 500T film grain, 50mm lens, shallow depth of field, raw authentic documentary realism, no artificial gloss or CGI smoothness.
 ```
 
-- **Autor original:** [@Inmerson](https://x.com/Inmerson/status/2130334358170968540) · Me gusta: 88 · Vistas: 31,941
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-047-watchmaker-workshop-optical-refraction-test)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-049-candid-35mm-flash-puppy-apartment"><img src="assets/cases/nb3-049-candid-35mm-flash-puppy-apartment.webp" alt="Instantánea 35mm con flash directo de cachorro y placa grabada" width="100%"></a><br>
+<strong>7. Instantánea 35mm con flash directo de cachorro y placa grabada</strong><br>
+<sub><a href="https://x.com/Satori_btc/status/2132432422084243486">@Satori_btc</a> · Me gusta: 108 · Vistas: 22,374 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-049-candid-35mm-flash-puppy-apartment"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 7. Instantánea 35mm con flash directo de cachorro y placa grabada
-
-![Instantánea 35mm con flash directo de cachorro y placa grabada](assets/cases/nb3-049-candid-35mm-flash-puppy-apartment.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 A candid 35mm film direct-flash snapshot taken at very close range with an ultra-wide lens, looking slightly upward in a cozy, lived-in apartment room.
@@ -2358,14 +2582,14 @@ SKIN & FILM TEXTURE: Ultra-realistic bare skin with visible pores, subtle freckl
 no film border, no scan artifacts, no HDR, no AI enhancement, no bokeh, no watermark, no text other than "INU" on the tag.
 ```
 
-- **Autor original:** [@Satori_btc](https://x.com/Satori_btc/status/2132432422084243486) · Me gusta: 108 · Vistas: 22,374
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-049-candid-35mm-flash-puppy-apartment)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-056-christmas-turtle-doves-impasto-relief"><img src="assets/cases/nb3-056-christmas-turtle-doves-impasto-relief.webp" alt="Relieve escultórico al impasto de dos tórtolas navideñas" width="100%"></a><br>
+<strong>8. Relieve escultórico al impasto de dos tórtolas navideñas</strong><br>
+<sub><a href="https://x.com/SethCritchley/status/2132827176395530725">@SethCritchley</a> · Me gusta: 32 · Vistas: 863 · <a href="https://www.nereo.io/es/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-056-christmas-turtle-doves-impasto-relief"><strong>Probar este prompt en Nereo →</strong></a></sub>
 
-#### 8. Relieve escultórico al impasto de dos tórtolas navideñas
-
-![Relieve escultórico al impasto de dos tórtolas navideñas](assets/cases/nb3-056-christmas-turtle-doves-impasto-relief.webp)
-
-**Prompt:**
+<details><summary>Prompt</summary>
 
 ```text
 Create a breathtaking edge-to-edge sculptural impasto relief artwork inspired by the attached reference image. Preserve the overall composition, overlapping circular design, bird placement, branch positioning, reflection area, and general visual balance from the reference image, because that arrangement is ideal. However, the final image must be presented as the artwork itself filling the entire frame, with no visible wall, no empty gallery space, no room background, and no mounted-display look.
@@ -2377,8 +2601,10 @@ Lighting should softly highlight the sculptural paint texture and dimensional re
 Second Day of Christmas theme: Two Turtle Doves. Exactly two birds only. No extra birds. No text, no lettering, no watermark, no gallery wall, no room background, no frame.
 ```
 
-- **Autor original:** [@SethCritchley](https://x.com/SethCritchley/status/2132827176395530725) · Me gusta: 32 · Vistas: 863
-- **[Probar este prompt en Nereo →](https://www.nereo.io/es/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-056-christmas-turtle-doves-impasto-relief)**
+</details>
+</td>
+</tr>
+</table>
 
 ## Contribuir
 

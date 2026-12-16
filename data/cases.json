@@ -2936,6 +2936,314 @@
           "title": "90'lar Vintage Doğrudan Flaş: Oturma Odasında Dört Kadın Grup Portresi"
         }
       }
+    },
+    {
+      "id": "nb3-059-live2d-rigging-physics-prompts",
+      "title": "Live2D Rigging & Physics Prompt Cheatsheet for Part-Decomposed Characters",
+      "category": "Dynamic & Motion Showcases",
+      "prompt": "When animating a Nano Banana 3 part-decomposed character, replace vague instructions ('animate nicely') with exact Live2D rigging directives:\n\n1. Fix flat face on head turns (Warp Deformer):\n\"Apply a warp deformer to the face mesh and shift the eyes and mouth further along the turn axis for natural 2.5D head rotation.\"\n\n2. Fix stiff hair during movement (Physics Delay):\n\"Add secondary physics simulation so hair strands sway with slight inertia and phase delay behind the head rotation.\"\n\n3. Fix pupils overflowing sclera (Clipping Mask):\n\"Apply the sclera layer as a clipping mask to the iris and pupil layers so eye movement stays cleanly inside the whites of the eyes.\"",
+      "placeholders": [],
+      "author_handle": "@videoai_otaku",
+      "tweet_url": "https://x.com/videoai_otaku/status/2131223916412547076",
+      "media_local": "assets/cases/nb3-059-live2d-rigging-physics-prompts.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/cases/nb3-059-live2d-rigging-physics-prompts.gif",
+      "likes": 6638,
+      "views": 755892,
+      "added_at": "2026-12-16",
+      "model": "nano-banana-3",
+      "media_type": "gif",
+      "aspect_ratio": "16:9",
+      "notes": "Viral Live2D prompting cheatsheet showing how warp deformers, physics inertia, and clipping masks elevate Nano Banana 3 part-split character rigs.",
+      "i18n": {
+        "zh-CN": {
+          "title": "Live2D 专业术语动效提示词指南：拆件立绘变形器、物理摆动与遮罩"
+        },
+        "zh-TW": {
+          "title": "Live2D 專業術語動效提示詞指南：拆件立繪變形器、物理擺動與遮罩"
+        },
+        "ja": {
+          "title": "動きで分かるLive2D専門用語プロンプト集：デフォーマ・物理演算・クリッピング"
+        },
+        "ko": {
+          "title": "파츠 분할 캐릭터를 위한 Live2D 리깅·물리 프롬프트 핵심 가이드"
+        },
+        "es": {
+          "title": "Guía de prompts Live2D para personajes por capas: deformadores y físicas"
+        },
+        "pt": {
+          "title": "Guia de prompts Live2D para personagens fatiados: deformadores e física"
+        },
+        "de": {
+          "title": "Live2D-Rigging- & Physik-Prompt-Guide für zerlegte Charakter-Ebenen"
+        },
+        "fr": {
+          "title": "Guide de prompts Live2D : déformateurs, physique des cheveux et masques"
+        },
+        "ru": {
+          "title": "Шпаргалка промптов Live2D: деформеры, физика волос и клиппинг-маски"
+        },
+        "tr": {
+          "title": "Parçalara Ayrılmış Karakterler için Live2D Rigging ve Fizik Prompt Rehberi"
+        }
+      }
+    },
+    {
+      "id": "nb3-060-rgba-game-sprite-sheet-generator",
+      "title": "Native RGBA Transparent Game Sprite Sheet Generator App Prompt",
+      "category": "Dynamic & Motion Showcases",
+      "prompt": "Build a fast, simple, finessed web app showcasing Nano Banana 3 (gemini-nano-banana-3) native 4-channel RGBA transparency (response_format.background: 'transparent', mime_type: 'image/png') and multi-frame character consistency. Let people upload any photo as the basis of the sprite. Tuck a few fresh, non-cliche examples behind an Examples drawer, not the main nav. Allow users to pick a view (platformer, isometric, top-down) and an action (\"jump\"), generate a crisp transparent multi-frame sprite sheet in parallel, test it on a clean interactive canvas (no game graphics or scenery), and export the transparent PNG sheet plus JSON atlas.",
+      "placeholders": [],
+      "author_handle": "@fofrAI",
+      "tweet_url": "https://x.com/fofrAI/status/2130387363301879969",
+      "media_local": "assets/cases/nb3-060-rgba-game-sprite-sheet-generator.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/cases/nb3-060-rgba-game-sprite-sheet-generator.gif",
+      "likes": 5635,
+      "views": 637649,
+      "added_at": "2026-12-16",
+      "model": "nano-banana-3",
+      "media_type": "gif",
+      "aspect_ratio": "16:9",
+      "notes": "Complete app-builder prompt leveraging Nano Banana 3 native 4-channel RGBA transparency to generate, preview, and export animated game sprite sheets.",
+      "i18n": {
+        "zh-CN": {
+          "title": "原生 RGBA 透明游戏精灵图（Sprite Sheet）生成器一键应用提示词"
+        },
+        "zh-TW": {
+          "title": "原生 RGBA 透明遊戲精靈圖（Sprite Sheet）生成器一鍵應用提示詞"
+        },
+        "ja": {
+          "title": "ネイティブRGBA透過ゲームスプライトシート生成アプリ構築プロンプト"
+        },
+        "ko": {
+          "title": "네이티브 RGBA 투명 게임 스프라이트 시트 생성 웹앱 프롬프트"
+        },
+        "es": {
+          "title": "Prompt de app generadora de sprite sheets RGBA transparentes para juegos"
+        },
+        "pt": {
+          "title": "Prompt de app gerador de sprite sheets RGBA transparentes para jogos"
+        },
+        "de": {
+          "title": "Web-App-Prompt: Transparente RGBA-Game-Sprite-Sheets mit Live-Vorschau"
+        },
+        "fr": {
+          "title": "Prompt d'application : générateur de sprite sheets RGBA transparents"
+        },
+        "ru": {
+          "title": "Промпт веб-приложения: генератор прозрачных RGBA спрайт-листов для игр"
+        },
+        "tr": {
+          "title": "Doğal RGBA Şeffaf Oyun Sprite Sheet Oluşturucu Web Uygulama Promptu"
+        }
+      }
+    },
+    {
+      "id": "nb3-061-image-to-3d-pointcloud-relighting",
+      "title": "Single Image to 3D Point-Cloud Mesh & Real-Time Interactive Relighting",
+      "category": "Dynamic & Motion Showcases",
+      "prompt": "Workflow — Image to Relightable 3D Scene with Nano Banana 3:\n1. Start from a single high-detail photograph or generated hero image of [SUBJECT / SCENE].\n2. Prompt Nano Banana 3 in branched turns from the same base image to output:\n   - A pixel-aligned metric depth map (grayscale, near=white, far=black, zero layout drift)\n   - A pixel-aligned tangent-space surface normal map (RGB encoded)\n3. Reconstruct a 3D point-cloud mesh from the RGB color + depth map, bind the normal map to a real-time WebGL/Three.js shader, and orbit a dynamic light source for interactive real-time relighting.",
+      "placeholders": [
+        "SUBJECT / SCENE"
+      ],
+      "author_handle": "@xikhar",
+      "tweet_url": "https://x.com/xikhar/status/2130402094209499223",
+      "media_local": "assets/cases/nb3-061-image-to-3d-pointcloud-relighting.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/cases/nb3-061-image-to-3d-pointcloud-relighting.gif",
+      "likes": 5193,
+      "views": 495927,
+      "added_at": "2026-12-16",
+      "model": "nano-banana-3",
+      "media_type": "gif",
+      "aspect_ratio": "16:9",
+      "notes": "Uses Nano Banana 3 depth and normal map passes to reconstruct a single image into a 3D point-cloud mesh with real-time dynamic relighting.",
+      "i18n": {
+        "zh-CN": {
+          "title": "单图转 3D 点云网格与实时重打光（深度图 + 法线图工作流）"
+        },
+        "zh-TW": {
+          "title": "單圖轉 3D 點雲網格與即時重打光（深度圖 + 法線圖工作流）"
+        },
+        "ja": {
+          "title": "1枚の画像から3D点群メッシュ生成＆リアルタイムリライティング"
+        },
+        "ko": {
+          "title": "단일 이미지에서 3D 포인트 클라우드 메시 및 실시간 리라이팅 구현"
+        },
+        "es": {
+          "title": "De imagen única a malla 3D de nube de puntos con reiluminación en vivo"
+        },
+        "pt": {
+          "title": "De imagem única a malha 3D de nuvem de pontos com reiluminação ao vivo"
+        },
+        "de": {
+          "title": "Einzelbild zu 3D-Punktwolken-Mesh mit Echtzeit-Relighting"
+        },
+        "fr": {
+          "title": "Image unique vers maillage 3D en nuage de points et rééclairage temps réel"
+        },
+        "ru": {
+          "title": "Из одного фото в 3D-облако точек с переосвещением в реальном времени"
+        },
+        "tr": {
+          "title": "Tek Görselden 3D Nokta Bulutu Ağı ve Gerçek Zamanlı Yeniden Aydınlatma"
+        }
+      }
+    },
+    {
+      "id": "nb3-062-transparent-layer-25d-parallax-web",
+      "title": "Transparent Multi-Layer Assets to 2.5D Scroll-Parallax Website",
+      "category": "Dynamic & Motion Showcases",
+      "prompt": "Prompt — Build a 2.5D Parallax Website with Nano Banana 3 Native Transparency:\n1. Generate matching foreground, midground, and sky/background layers for [SITE THEME] using Nano Banana 3 transparent RGBA PNG output (`background: transparent`) so every cutout has clean anti-aliased edges with zero halo.\n2. Composite the PNG layers inside a scroll-driven sticky viewport container with differential depth speeds (sky 0.15x, midground 0.45x, hero foreground 1.0x), subtle hover tilt, and optional click-to-animate or autoplay mode.",
+      "placeholders": [
+        "SITE THEME"
+      ],
+      "author_handle": "@genevieve__h",
+      "tweet_url": "https://x.com/genevieve__h/status/2130348417347948565",
+      "media_local": "assets/cases/nb3-062-transparent-layer-25d-parallax-web.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/cases/nb3-062-transparent-layer-25d-parallax-web.gif",
+      "likes": 4979,
+      "views": 380670,
+      "added_at": "2026-12-16",
+      "model": "nano-banana-3",
+      "media_type": "gif",
+      "aspect_ratio": "16:9",
+      "notes": "Demonstrates one-shot 2.5D parallax storytelling websites built directly from Nano Banana 3 native transparent RGBA PNG layers.",
+      "i18n": {
+        "zh-CN": {
+          "title": "原生透明 PNG 多图层打造 2.5D 滚动视差交互网站"
+        },
+        "zh-TW": {
+          "title": "原生透明 PNG 多圖層打造 2.5D 滾動視差互動網站"
+        },
+        "ja": {
+          "title": "透過PNGレイヤーで作る2.5Dスクロール視差インタラクティブWebサイト"
+        },
+        "ko": {
+          "title": "네이티브 투명 PNG 레이어로 만드는 2.5D 스크롤 패럴랙스 웹사이트"
+        },
+        "es": {
+          "title": "Capas PNG transparentes para sitios web con efecto parallax 2.5D"
+        },
+        "pt": {
+          "title": "Camadas PNG transparentes para sites interativos com parallax 2.5D"
+        },
+        "de": {
+          "title": "Transparente PNG-Ebenen für interaktive 2.5D-Scroll-Parallax-Websites"
+        },
+        "fr": {
+          "title": "Calques PNG transparents pour sites web interactifs en parallaxe 2.5D"
+        },
+        "ru": {
+          "title": "Прозрачные PNG-слои для интерактивных 2.5D parallax-сайтов"
+        },
+        "tr": {
+          "title": "Şeffaf PNG Katmanlarıyla 2.5D Kaydırma Paralakslı Etkileşimli Web Sitesi"
+        }
+      }
+    },
+    {
+      "id": "nb3-063-47-part-live2d-character-rig",
+      "title": "Single Sheet to 47-Part Live2D Character Rig + WebGL2 ARKit Face Tracking",
+      "category": "Dynamic & Motion Showcases",
+      "prompt": "Prompt — Full 47-Part Live2D Rig Decomposition from One Character Sheet:\nFrom a single front-facing anime character sheet of [CHARACTER], use Nano Banana 3 transparent RGBA generation to output pixel-aligned isolated parts on identical canvas coordinates:\n- Head & bangs: front bangs, side locks, back hair segments, ears, base head\n- 7-layer jelly eyes (L/R): upper lash, lower lash, eyelid crease, sclera, iris base, glossy highlight, pupil\n- 5-layer AIUEO mouth rig: inner cavity, tongue, upper teeth, lower lip, upper lip line\n- Torso & clothing layers: neck, collar, jacket, sleeves, ribbons, skirt layers\nAssemble all 47 transparent PNG layers in WebGL2 with Physics3 hair/cloth sway and real-time ARKit 52 blendshape face tracking.",
+      "placeholders": [
+        "CHARACTER"
+      ],
+      "author_handle": "@misakagogogo",
+      "tweet_url": "https://x.com/misakagogogo/status/2130546112713179347",
+      "media_local": "assets/cases/nb3-063-47-part-live2d-character-rig.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/cases/nb3-063-47-part-live2d-character-rig.gif",
+      "likes": 4952,
+      "views": 345937,
+      "added_at": "2026-12-16",
+      "model": "nano-banana-3",
+      "media_type": "gif",
+      "aspect_ratio": "16:9",
+      "notes": "Decomposes a single character sheet into 47 pixel-aligned transparent Live2D parts (7-layer eyes, 5-layer AIUEO mouth, clothing/hair) for real-time ARKit tracking.",
+      "i18n": {
+        "zh-CN": {
+          "title": "单张立绘拆出 47 部件 Live2D 骨骼：7 层果冻眼 + WebGL2 实时面捕"
+        },
+        "zh-TW": {
+          "title": "單張立繪拆出 47 部件 Live2D 骨骼：7 層果凍眼 + WebGL2 即時面捕"
+        },
+        "ja": {
+          "title": "1枚の立ち絵から47パーツLive2D分解＆WebGL2リアルタイムARKit顔追跡"
+        },
+        "ko": {
+          "title": "단일 시트에서 47파츠 Live2D 분해 및 WebGL2 ARKit 실시간 페이셜 트래킹"
+        },
+        "es": {
+          "title": "Rig Live2D de 47 piezas desde una lámina + seguimiento facial ARKit WebGL2"
+        },
+        "pt": {
+          "title": "Rig Live2D de 47 peças a partir de uma folha + rastreamento facial ARKit"
+        },
+        "de": {
+          "title": "47-Teile-Live2D-Rig aus einem Sheet + WebGL2-ARKit-Gesichtstracking"
+        },
+        "fr": {
+          "title": "Rig Live2D en 47 calques depuis une planche + suivi facial ARKit WebGL2"
+        },
+        "ru": {
+          "title": "Разборка персонажа на 47 слоёв Live2D + трекинг лица ARKit в WebGL2"
+        },
+        "tr": {
+          "title": "Tek Sayfadan 47 Parçalı Live2D Karakter Rigi ve WebGL2 ARKit Yüz Takibi"
+        }
+      }
+    },
+    {
+      "id": "nb3-064-webgpu-rainy-alley-realtime-relighting",
+      "title": "Single Rainy Alley Photo to Multi-Light WebGPU Real-Time Relighting & Rain",
+      "category": "Dynamic & Motion Showcases",
+      "prompt": "Multi-Light Decomposition & WebGPU Real-Time Relighting Recipe:\n1. Generate one master 2720x1530 photo of a rain-soaked Tokyo alley in Nano Banana 3.\n2. Branch a fresh turn from that exact first image for each light fixture (6 lamps total) with:\n   \"Turn off ONLY this single light source and keep everything else completely unchanged.\"\n   Also branch two extra turns for a surface normal map and metric depth map.\n3. Sub-pixel align each pass (`phase_cross_correlation`), normalize the 3-5% global exposure shift via median unlit-pixel ratio, and subtract in linear space to isolate per-lamp light layers L_i.\n4. Render live in Three.js WebGPURenderer + TSL: toggle/dim lamps with `D = max(P + sum(min(k-1, 0) * L_i), 0)`, add GGX wet-road reflections + 18-step depth contact shadows for a movable light orb, 8 depth-layered rain streaks with Henyey-Greenstein backlighting, puddle ripples, and toggleable CCTV mode.",
+      "placeholders": [],
+      "author_handle": "@KanaWorks_AI",
+      "tweet_url": "https://x.com/KanaWorks_AI/status/2130907191117062567",
+      "media_local": "assets/cases/nb3-064-webgpu-rainy-alley-realtime-relighting.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/cases/nb3-064-webgpu-rainy-alley-realtime-relighting.gif",
+      "likes": 4707,
+      "views": 340896,
+      "added_at": "2026-12-16",
+      "model": "nano-banana-3",
+      "media_type": "gif",
+      "aspect_ratio": "16:9",
+      "notes": "Full technical recipe for decomposing a single Nano Banana 3 night photo into 6 independent light layers + depth/normal maps for interactive Three.js WebGPU relighting and rain.",
+      "i18n": {
+        "zh-CN": {
+          "title": "单张雨夜东京小巷图拆解 6 路独立光源：WebGPU 实时开关灯、降雨与监控模式"
+        },
+        "zh-TW": {
+          "title": "單張雨夜東京小巷圖拆解 6 路獨立光源：WebGPU 即時開關燈、降雨與監控模式"
+        },
+        "ja": {
+          "title": "1枚の雨の路地写真から6光源分解：WebGPUリアルタイム再照明＆雨・防犯カメラ演出"
+        },
+        "ko": {
+          "title": "단일 비 오는 골목 사진 6광원 분해: WebGPU 실시간 조명·비·CCTV 렌더링"
+        },
+        "es": {
+          "title": "Callejón lluvioso con 6 luces separadas: reiluminación y lluvia en WebGPU"
+        },
+        "pt": {
+          "title": "Beco chuvoso com 6 luzes isoladas: reiluminação e chuva em tempo real WebGPU"
+        },
+        "de": {
+          "title": "Regengasse in 6 Lichtebenen zerlegt: WebGPU-Echtzeit-Relighting & Regen"
+        },
+        "fr": {
+          "title": "Ruelle pluvieuse décomposée en 6 lumières : rééclairage WebGPU temps réel"
+        },
+        "ru": {
+          "title": "Разложение ночного переулка на 6 источников света + дождь в WebGPU"
+        },
+        "tr": {
+          "title": "Yağmurlu Sokak Fotoğrafından 6 Bağımsız Işık Katmanı: WebGPU Canlı Aydınlatma"
+        }
+      }
     }
-  ]
+  ],
+  "promo_gif_url": "https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/promo/showcase.gif",
+  "promo_mp4_url": "https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/promo/showcase.mp4"
 }

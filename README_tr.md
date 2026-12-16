@@ -6,12 +6,18 @@ X topluluğundan seçilmiş **Nano Banana 3** istemleri, gerçek önizleme görs
 
 **[Nano Banana 3 Modelini Nereo'da Çevrimiçi Dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_nano_banana_3)** · [Nereo Yapay Zeka Görsel Alanını Aç](https://www.nereo.io/tr/image-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_nano_banana_3)
 
-**7** kategoride **58** seçkin örnek · Güncelleme: **2026-12-16** · Lisans: **CC BY 4.0**
+**8** kategoride **64** seçkin örnek · Güncelleme: **2026-12-16** · Lisans: **CC BY 4.0**
+
+<p align="center">
+  <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=readme_hero&amp;utm_campaign=oss_nano_banana_3"><img src="https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/promo/showcase.gif" alt="Nano Banana 3 curated showcase reel" width="760"></a>
+  <br><sub><a href="https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/promo/showcase.mp4">▶ HD Tanıtım Videosunu İzle (MP4)</a></sub>
+</p>
 
 ## İçindekiler
 
 - [Hızlı Başlangıç](#hızlı-başlangıç)
 - [Seçkin İstem Galerisi](#seçkin-i̇stem-galerisi)
+  - [Animasyonlar ve İnteraktif İş Akışları (GIF) (6)](#animasyonlar-ve-i̇nteraktif-i̇ş-akışları-gif-6)
   - [E-ticaret ve Ürün Fotoğrafçılığı (7)](#e-ticaret-ve-ürün-fotoğrafçılığı-7)
   - [Poster ve Tipografi (11)](#poster-ve-tipografi-11)
   - [Portre ve Editoryal (15)](#portre-ve-editoryal-15)
@@ -31,13 +37,141 @@ X topluluğundan seçilmiş **Nano Banana 3** istemleri, gerçek önizleme görs
 
 ## Seçkin İstem Galerisi
 
+### Animasyonlar ve İnteraktif İş Akışları (GIF) (6)
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-059-live2d-rigging-physics-prompts"><img src="https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/cases/nb3-059-live2d-rigging-physics-prompts.gif" alt="Parçalara Ayrılmış Karakterler için Live2D Rigging ve Fizik Prompt Rehberi" width="100%"></a><br>
+<strong>1. Parçalara Ayrılmış Karakterler için Live2D Rigging ve Fizik Prompt Rehberi</strong> <code>GIF</code><br>
+<sub><a href="https://x.com/videoai_otaku/status/2131223916412547076">@videoai_otaku</a> · Beğeni: 6,638 · Görüntülenme: 755,892 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-059-live2d-rigging-physics-prompts"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
+
+<details><summary>İstem (Prompt)</summary>
+
+```text
+When animating a Nano Banana 3 part-decomposed character, replace vague instructions ('animate nicely') with exact Live2D rigging directives:
+
+1. Fix flat face on head turns (Warp Deformer):
+"Apply a warp deformer to the face mesh and shift the eyes and mouth further along the turn axis for natural 2.5D head rotation."
+
+2. Fix stiff hair during movement (Physics Delay):
+"Add secondary physics simulation so hair strands sway with slight inertia and phase delay behind the head rotation."
+
+3. Fix pupils overflowing sclera (Clipping Mask):
+"Apply the sclera layer as a clipping mask to the iris and pupil layers so eye movement stays cleanly inside the whites of the eyes."
+```
+
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-060-rgba-game-sprite-sheet-generator"><img src="https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/cases/nb3-060-rgba-game-sprite-sheet-generator.gif" alt="Doğal RGBA Şeffaf Oyun Sprite Sheet Oluşturucu Web Uygulama Promptu" width="100%"></a><br>
+<strong>2. Doğal RGBA Şeffaf Oyun Sprite Sheet Oluşturucu Web Uygulama Promptu</strong> <code>GIF</code><br>
+<sub><a href="https://x.com/fofrAI/status/2130387363301879969">@fofrAI</a> · Beğeni: 5,635 · Görüntülenme: 637,649 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-060-rgba-game-sprite-sheet-generator"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
+
+<details><summary>İstem (Prompt)</summary>
+
+```text
+Build a fast, simple, finessed web app showcasing Nano Banana 3 (gemini-nano-banana-3) native 4-channel RGBA transparency (response_format.background: 'transparent', mime_type: 'image/png') and multi-frame character consistency. Let people upload any photo as the basis of the sprite. Tuck a few fresh, non-cliche examples behind an Examples drawer, not the main nav. Allow users to pick a view (platformer, isometric, top-down) and an action ("jump"), generate a crisp transparent multi-frame sprite sheet in parallel, test it on a clean interactive canvas (no game graphics or scenery), and export the transparent PNG sheet plus JSON atlas.
+```
+
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-061-image-to-3d-pointcloud-relighting"><img src="https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/cases/nb3-061-image-to-3d-pointcloud-relighting.gif" alt="Tek Görselden 3D Nokta Bulutu Ağı ve Gerçek Zamanlı Yeniden Aydınlatma" width="100%"></a><br>
+<strong>3. Tek Görselden 3D Nokta Bulutu Ağı ve Gerçek Zamanlı Yeniden Aydınlatma</strong> <code>GIF</code><br>
+<sub><a href="https://x.com/xikhar/status/2130402094209499223">@xikhar</a> · Beğeni: 5,193 · Görüntülenme: 495,927 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-061-image-to-3d-pointcloud-relighting"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
+
+<details><summary>İstem (Prompt)</summary>
+
+**Yer Tutucular:** `{{SUBJECT / SCENE}}`
+
+```text
+Workflow — Image to Relightable 3D Scene with Nano Banana 3:
+1. Start from a single high-detail photograph or generated hero image of [SUBJECT / SCENE].
+2. Prompt Nano Banana 3 in branched turns from the same base image to output:
+   - A pixel-aligned metric depth map (grayscale, near=white, far=black, zero layout drift)
+   - A pixel-aligned tangent-space surface normal map (RGB encoded)
+3. Reconstruct a 3D point-cloud mesh from the RGB color + depth map, bind the normal map to a real-time WebGL/Three.js shader, and orbit a dynamic light source for interactive real-time relighting.
+```
+
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-062-transparent-layer-25d-parallax-web"><img src="https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/cases/nb3-062-transparent-layer-25d-parallax-web.gif" alt="Şeffaf PNG Katmanlarıyla 2.5D Kaydırma Paralakslı Etkileşimli Web Sitesi" width="100%"></a><br>
+<strong>4. Şeffaf PNG Katmanlarıyla 2.5D Kaydırma Paralakslı Etkileşimli Web Sitesi</strong> <code>GIF</code><br>
+<sub><a href="https://x.com/genevieve__h/status/2130348417347948565">@genevieve__h</a> · Beğeni: 4,979 · Görüntülenme: 380,670 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-062-transparent-layer-25d-parallax-web"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
+
+<details><summary>İstem (Prompt)</summary>
+
+**Yer Tutucular:** `{{SITE THEME}}`
+
+```text
+Prompt — Build a 2.5D Parallax Website with Nano Banana 3 Native Transparency:
+1. Generate matching foreground, midground, and sky/background layers for [SITE THEME] using Nano Banana 3 transparent RGBA PNG output (`background: transparent`) so every cutout has clean anti-aliased edges with zero halo.
+2. Composite the PNG layers inside a scroll-driven sticky viewport container with differential depth speeds (sky 0.15x, midground 0.45x, hero foreground 1.0x), subtle hover tilt, and optional click-to-animate or autoplay mode.
+```
+
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-063-47-part-live2d-character-rig"><img src="https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/cases/nb3-063-47-part-live2d-character-rig.gif" alt="Tek Sayfadan 47 Parçalı Live2D Karakter Rigi ve WebGL2 ARKit Yüz Takibi" width="100%"></a><br>
+<strong>5. Tek Sayfadan 47 Parçalı Live2D Karakter Rigi ve WebGL2 ARKit Yüz Takibi</strong> <code>GIF</code><br>
+<sub><a href="https://x.com/misakagogogo/status/2130546112713179347">@misakagogogo</a> · Beğeni: 4,952 · Görüntülenme: 345,937 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-063-47-part-live2d-character-rig"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
+
+<details><summary>İstem (Prompt)</summary>
+
+**Yer Tutucular:** `{{CHARACTER}}`
+
+```text
+Prompt — Full 47-Part Live2D Rig Decomposition from One Character Sheet:
+From a single front-facing anime character sheet of [CHARACTER], use Nano Banana 3 transparent RGBA generation to output pixel-aligned isolated parts on identical canvas coordinates:
+- Head & bangs: front bangs, side locks, back hair segments, ears, base head
+- 7-layer jelly eyes (L/R): upper lash, lower lash, eyelid crease, sclera, iris base, glossy highlight, pupil
+- 5-layer AIUEO mouth rig: inner cavity, tongue, upper teeth, lower lip, upper lip line
+- Torso & clothing layers: neck, collar, jacket, sleeves, ribbons, skirt layers
+Assemble all 47 transparent PNG layers in WebGL2 with Physics3 hair/cloth sway and real-time ARKit 52 blendshape face tracking.
+```
+
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-064-webgpu-rainy-alley-realtime-relighting"><img src="https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/cases/nb3-064-webgpu-rainy-alley-realtime-relighting.gif" alt="Yağmurlu Sokak Fotoğrafından 6 Bağımsız Işık Katmanı: WebGPU Canlı Aydınlatma" width="100%"></a><br>
+<strong>6. Yağmurlu Sokak Fotoğrafından 6 Bağımsız Işık Katmanı: WebGPU Canlı Aydınlatma</strong> <code>GIF</code><br>
+<sub><a href="https://x.com/KanaWorks_AI/status/2130907191117062567">@KanaWorks_AI</a> · Beğeni: 4,707 · Görüntülenme: 340,896 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-064-webgpu-rainy-alley-realtime-relighting"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
+
+<details><summary>İstem (Prompt)</summary>
+
+```text
+Multi-Light Decomposition & WebGPU Real-Time Relighting Recipe:
+1. Generate one master 2720x1530 photo of a rain-soaked Tokyo alley in Nano Banana 3.
+2. Branch a fresh turn from that exact first image for each light fixture (6 lamps total) with:
+   "Turn off ONLY this single light source and keep everything else completely unchanged."
+   Also branch two extra turns for a surface normal map and metric depth map.
+3. Sub-pixel align each pass (`phase_cross_correlation`), normalize the 3-5% global exposure shift via median unlit-pixel ratio, and subtract in linear space to isolate per-lamp light layers L_i.
+4. Render live in Three.js WebGPURenderer + TSL: toggle/dim lamps with `D = max(P + sum(min(k-1, 0) * L_i), 0)`, add GGX wet-road reflections + 18-step depth contact shadows for a movable light orb, 8 depth-layered rain streaks with Henyey-Greenstein backlighting, puddle ripples, and toggleable CCTV mode.
+```
+
+</details>
+</td>
+</tr>
+</table>
+
 ### E-ticaret ve Ürün Fotoğrafçılığı (7)
 
-#### 1. Lüks Marka Konsept Ürün Stüdyo Çekimi
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-001-luxury-brand-concept-product"><img src="assets/cases/nb3-001-luxury-brand-concept-product.webp" alt="Lüks Marka Konsept Ürün Stüdyo Çekimi" width="100%"></a><br>
+<strong>1. Lüks Marka Konsept Ürün Stüdyo Çekimi</strong><br>
+<sub><a href="https://x.com/AmirMushich/status/2131158061243105457">@AmirMushich</a> · Beğeni: 234 · Görüntülenme: 11,416 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-001-luxury-brand-concept-product"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-![Lüks Marka Konsept Ürün Stüdyo Çekimi](assets/cases/nb3-001-luxury-brand-concept-product.webp)
+<details><summary>İstem (Prompt)</summary>
 
-**İstem (Prompt):**
+**Yer Tutucular:** `{{BRAND NAME}}`
 
 ```text
 [BRAND NAME]:
@@ -60,15 +194,16 @@ A seamless, impeccably clean studio cyclorama background in a pure, ultra-light 
 **Bottom Left Corner:** Small, minimalist monochrome gray text describing the invented product. The font style looks like Manrope Regular with very tight tracking (kerning) and balanced line spacing. Example format: "CONCEPT STUDY: [AI inserts invented product name]. MATERIAL: [AI inserts main materials]. SS25."
 ```
 
-- **Yer Tutucular:** `{{BRAND NAME}}`
-- **Orijinal Yazar:** [@AmirMushich](https://x.com/AmirMushich/status/2131158061243105457) · Beğeni: 234 · Görüntülenme: 11,416
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-001-luxury-brand-concept-product)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-002-brand-identity-8k-3x3-grid"><img src="assets/cases/nb3-002-brand-identity-8k-3x3-grid.webp" alt="8K 3×3 Tam Marka Kimliği ve Ambalaj Izgarası" width="100%"></a><br>
+<strong>2. 8K 3×3 Tam Marka Kimliği ve Ambalaj Izgarası</strong><br>
+<sub><a href="https://x.com/azed_ai/status/2130711561324945765">@azed_ai</a> · Beğeni: 216 · Görüntülenme: 16,772 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-002-brand-identity-8k-3x3-grid"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 2. 8K 3×3 Tam Marka Kimliği ve Ambalaj Izgarası
+<details><summary>İstem (Prompt)</summary>
 
-![8K 3×3 Tam Marka Kimliği ve Ambalaj Izgarası](assets/cases/nb3-002-brand-identity-8k-3x3-grid.webp)
-
-**İstem (Prompt):**
+**Yer Tutucular:** `{{brand name}}`, `{{color1}}`, `{{color2}}`, `{{color3}}`, `{{product 1}}`, `{{product 2}}`, `{{product 3}}`
 
 ```text
 Create a premium, comprehensive brand identity presentation for [brand name], featuring a perfectly structured 3×3 grid of nine equally sized square tiles, each showcasing a distinct application of the same cohesive visual identity. Art-directed like a high-end Behance branding project by a world-class creative agency.
@@ -102,15 +237,16 @@ Professional graphic design combined with ultra-realistic commercial product pho
 No people, no unrelated brand names, no inconsistent logos, no random typography, no distorted packaging, no overlapping tiles, no tile numbers, no watermarks.
 ```
 
-- **Yer Tutucular:** `{{brand name}}`, `{{color1}}`, `{{color2}}`, `{{color3}}`, `{{product 1}}`, `{{product 2}}`, `{{product 3}}`
-- **Orijinal Yazar:** [@azed_ai](https://x.com/azed_ai/status/2130711561324945765) · Beğeni: 216 · Görüntülenme: 16,772
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-002-brand-identity-8k-3x3-grid)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-003-liquid-chrome-logo-retexture"><img src="assets/cases/nb3-003-liquid-chrome-logo-retexture.webp" alt="Yanardöner Sıvı Krom 3D Logo ve Ürün Doku Dönüşümü" width="100%"></a><br>
+<strong>3. Yanardöner Sıvı Krom 3D Logo ve Ürün Doku Dönüşümü</strong><br>
+<sub><a href="https://x.com/egeberkina/status/2131049777466843541">@egeberkina</a> · Beğeni: 82 · Görüntülenme: 8,222 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-003-liquid-chrome-logo-retexture"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 3. Yanardöner Sıvı Krom 3D Logo ve Ürün Doku Dönüşümü
-
-![Yanardöner Sıvı Krom 3D Logo ve Ürün Doku Dönüşümü](assets/cases/nb3-003-liquid-chrome-logo-retexture.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 {
@@ -236,14 +372,14 @@ No people, no unrelated brand names, no inconsistent logos, no random typography
 }
 ```
 
-- **Orijinal Yazar:** [@egeberkina](https://x.com/egeberkina/status/2131049777466843541) · Beğeni: 82 · Görüntülenme: 8,222
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-003-liquid-chrome-logo-retexture)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-004-luxury-product-3x3-ad-campaign"><img src="assets/cases/nb3-004-luxury-product-3x3-ad-campaign.webp" alt="3×3 Lüks Ticari Ürün Reklam Kampanyası (9 Kamera Konsepti)" width="100%"></a><br>
+<strong>4. 3×3 Lüks Ticari Ürün Reklam Kampanyası (9 Kamera Konsepti)</strong><br>
+<sub><a href="https://x.com/azed_ai/status/2131387535943495824">@azed_ai</a> · Beğeni: 58 · Görüntülenme: 4,141 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-004-luxury-product-3x3-ad-campaign"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 4. 3×3 Lüks Ticari Ürün Reklam Kampanyası (9 Kamera Konsepti)
-
-![3×3 Lüks Ticari Ürün Reklam Kampanyası (9 Kamera Konsepti)](assets/cases/nb3-004-luxury-product-3x3-ad-campaign.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 Create an exceptional high-end commercial advertising campaign presented as a perfectly aligned 3×3 grid of nine equally sized photographic frames within an overall vertical 3:4 aspect ratio.
@@ -321,14 +457,16 @@ Exactly nine distinct photographic frames arranged in three columns and three ro
 No product redesign, no altered branding, no misspelled labels, no distorted geometry, no duplicated compositions, no repeated backgrounds, no identical camera angles, no repeated product placement, no overlapping frames, no additional captions, no frame numbers, no watermarks.
 ```
 
-- **Orijinal Yazar:** [@azed_ai](https://x.com/azed_ai/status/2131387535943495824) · Beğeni: 58 · Görüntülenme: 4,141
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-004-luxury-product-3x3-ad-campaign)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-005-packaging-portfolio-3x3-storyboard"><img src="assets/cases/nb3-005-packaging-portfolio-3x3-storyboard.webp" alt="3×3 Tasarımcı Ürün Ambalaj Portföy Storyboard'u" width="100%"></a><br>
+<strong>5. 3×3 Tasarımcı Ürün Ambalaj Portföy Storyboard'u</strong><br>
+<sub><a href="https://x.com/firatbilal/status/2130675406177026164">@firatbilal</a> · Beğeni: 22 · Görüntülenme: 1,470 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-005-packaging-portfolio-3x3-storyboard"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 5. 3×3 Tasarımcı Ürün Ambalaj Portföy Storyboard'u
-
-![3×3 Tasarımcı Ürün Ambalaj Portföy Storyboard'u](assets/cases/nb3-005-packaging-portfolio-3x3-storyboard.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 A clean 3×3 [ratio] storyboard grid with nine equal [ratio] sized panels on [4:5] ratio. 
@@ -372,55 +510,63 @@ OUTPUT:
 A clean 3×3 grid with no borders, no text, no captions and no watermarks.
 ```
 
-- **Orijinal Yazar:** [@firatbilal](https://x.com/firatbilal/status/2130675406177026164) · Beğeni: 22 · Görüntülenme: 1,470
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-005-packaging-portfolio-3x3-storyboard)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-006-winter-eyewear-knitwear-campaign"><img src="assets/cases/nb3-006-winter-eyewear-knitwear-campaign.webp" alt="Lüks Kış Sporları Gözlük ve Triko Güzellik Kampanyası" width="100%"></a><br>
+<strong>6. Lüks Kış Sporları Gözlük ve Triko Güzellik Kampanyası</strong><br>
+<sub><a href="https://x.com/Ziha_ai/status/2131595199172551026">@Ziha_ai</a> · Beğeni: 33 · Görüntülenme: 841 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-006-winter-eyewear-knitwear-campaign"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 6. Lüks Kış Sporları Gözlük ve Triko Güzellik Kampanyası
-
-![Lüks Kış Sporları Gözlük ve Triko Güzellik Kampanyası](assets/cases/nb3-006-winter-eyewear-knitwear-campaign.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 Create an ultra-realistic luxury winter fashion beauty campaign featuring a young adult woman with fair skin, delicate natural freckles across her cheeks and nose, striking blue eyes, softly defined eyebrows and naturally full pink lips. She wears a light-blue ribbed knitted beanie with the word “Vayen” embroidered prominently in orange cursive lettering across the front. Oversized ski goggles with a sculptural black-and-white frame and reflective purple-tinted lenses rest on top of her beanie. She is dressed in a plush white faux-fur winter jacket with an oversized fluffy collar, partially revealing a matching sky-blue knitted neck warmer. Frame her face in a close-up three-quarter portrait, with her head slightly tilted and her gaze directed straight into the camera. Her lips are gently parted, creating a sophisticated, effortless expression. Soft strands of natural hair peek out around the sides of the beanie. Clean warm-white studio background, soft directional beauty lighting, realistic freckles and skin pores, detailed knitted fibers, premium winter sports fashion advertising, 85mm portrait lens, editorial color grading.
 ```
 
-- **Orijinal Yazar:** [@Ziha_ai](https://x.com/Ziha_ai/status/2131595199172551026) · Beğeni: 33 · Görüntülenme: 841
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-006-winter-eyewear-knitwear-campaign)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-007-transparent-cutout-three-studio-shots"><img src="assets/cases/nb3-007-transparent-cutout-three-studio-shots.webp" alt="Tek Seferde Şeffaf Dekupe + 3 E-Ticaret Stüdyo Çekimi" width="100%"></a><br>
+<strong>7. Tek Seferde Şeffaf Dekupe + 3 E-Ticaret Stüdyo Çekimi</strong><br>
+<sub><a href="https://x.com/TeslaFanNewsX/status/2130353009989234771">@TeslaFanNewsX</a> · Beğeni: 0 · Görüntülenme: 48 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-007-transparent-cutout-three-studio-shots"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 7. Tek Seferde Şeffaf Dekupe + 3 E-Ticaret Stüdyo Çekimi
-
-![Tek Seferde Şeffaf Dekupe + 3 E-Ticaret Stüdyo Çekimi](assets/cases/nb3-007-transparent-cutout-three-studio-shots.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 Cut out my product, transparent background. Then 3 shots: white studio, oak table, window light. Keep the product unchanged.
 ```
 
-- **Orijinal Yazar:** [@TeslaFanNewsX](https://x.com/TeslaFanNewsX/status/2130353009989234771) · Beğeni: 0 · Görüntülenme: 48
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-007-transparent-cutout-three-studio-shots)**
+</details>
+</td>
+<td width="50%" valign="top"></td>
+</tr>
+</table>
 
 ### Poster ve Tipografi (11)
 
-#### 1. Hamlet 3. Perde 1. Sahne Tam Metin Tipografi Posteri
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-008-hamlet-act3-fulltext-poster"><img src="assets/cases/nb3-008-hamlet-act3-fulltext-poster.webp" alt="Hamlet 3. Perde 1. Sahne Tam Metin Tipografi Posteri" width="100%"></a><br>
+<strong>1. Hamlet 3. Perde 1. Sahne Tam Metin Tipografi Posteri</strong><br>
+<sub><a href="https://x.com/emollick/status/2131131371724959961">@emollick</a> · Beğeni: 1,825 · Görüntülenme: 91,793 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-008-hamlet-act3-fulltext-poster"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-![Hamlet 3. Perde 1. Sahne Tam Metin Tipografi Posteri](assets/cases/nb3-008-hamlet-act3-fulltext-poster.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 A stunning poster for Hamlet, made completely out of the text in Act 3 Scene 1, at 4000x6000 resolution.
 ```
 
-- **Orijinal Yazar:** [@emollick](https://x.com/emollick/status/2131131371724959961) · Beğeni: 1,825 · Görüntülenme: 91,793
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-008-hamlet-act3-fulltext-poster)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-009-mini-cooper-small-loud-poster"><img src="assets/cases/nb3-009-mini-cooper-small-loud-poster.webp" alt="Oluklu Cam Tipografili Otomotiv Kampanya Posteri" width="100%"></a><br>
+<strong>2. Oluklu Cam Tipografili Otomotiv Kampanya Posteri</strong><br>
+<sub><a href="https://x.com/Just_sharon7/status/2130750261769773226">@Just_sharon7</a> · Beğeni: 377 · Görüntülenme: 124,835 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-009-mini-cooper-small-loud-poster"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 2. Oluklu Cam Tipografili Otomotiv Kampanya Posteri
-
-![Oluklu Cam Tipografili Otomotiv Kampanya Posteri](assets/cases/nb3-009-mini-cooper-small-loud-poster.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 {
@@ -624,14 +770,16 @@ A stunning poster for Hamlet, made completely out of the text in Act 3 Scene 1, 
 }
 ```
 
-- **Orijinal Yazar:** [@Just_sharon7](https://x.com/Just_sharon7/status/2130750261769773226) · Beğeni: 377 · Görüntülenme: 124,835
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-009-mini-cooper-small-loud-poster)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-010-retro-polaroid-diptych-poster"><img src="assets/cases/nb3-010-retro-polaroid-diptych-poster.webp" alt="Retro El Çizimi Polaroid Diptik ve Çıkartma Posteri" width="100%"></a><br>
+<strong>3. Retro El Çizimi Polaroid Diptik ve Çıkartma Posteri</strong><br>
+<sub><a href="https://x.com/Just_sharon7/status/2131257991374786854">@Just_sharon7</a> · Beğeni: 195 · Görüntülenme: 18,202 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-010-retro-polaroid-diptych-poster"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 3. Retro El Çizimi Polaroid Diptik ve Çıkartma Posteri
-
-![Retro El Çizimi Polaroid Diptik ve Çıkartma Posteri](assets/cases/nb3-010-retro-polaroid-diptych-poster.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 Using the uploaded reference photograph, create a visually captivating retro hand-drawn print edition poster in a vertical 3:4 aspect ratio, combining realistic photography with a nostalgic, colorful, hand-illustrated Polaroid sticker composition.
@@ -772,14 +920,16 @@ Style: Nostalgic, playful, expressive, handcrafted, and collectible.
 Negative prompt: Generic cartoon filters, 3D Pixar rendering, plastic textures, altered facial identity, distorted anatomy, extra fingers, incorrect poses, overcrowded composition, excessive stickers, illegible typography, spelling errors, random text, watermarks, logos, neon backgrounds, heavy gradients, excessive shadows, blurry illustrations, and decorative elements unrelated to the original photograph.
 ```
 
-- **Orijinal Yazar:** [@Just_sharon7](https://x.com/Just_sharon7/status/2131257991374786854) · Beğeni: 195 · Görüntülenme: 18,202
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-010-retro-polaroid-diptych-poster)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-011-midcentury-retro-travel-poster"><img src="assets/cases/nb3-011-midcentury-retro-travel-poster.webp" alt="Mid-Century Retro-Modern Geometrik Seyahat Posteri" width="100%"></a><br>
+<strong>4. Mid-Century Retro-Modern Geometrik Seyahat Posteri</strong><br>
+<sub><a href="https://x.com/Naiknelofar788/status/2131260492417249537">@Naiknelofar788</a> · Beğeni: 84 · Görüntülenme: 6,336 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-011-midcentury-retro-travel-poster"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 4. Mid-Century Retro-Modern Geometrik Seyahat Posteri
+<details><summary>İstem (Prompt)</summary>
 
-![Mid-Century Retro-Modern Geometrik Seyahat Posteri](assets/cases/nb3-011-midcentury-retro-travel-poster.webp)
-
-**İstem (Prompt):**
+**Yer Tutucular:** `{{LANDMARK}}`, `{{CITY}}`, `{{COUNTRY}}`, `{{CITY NAME}}`
 
 ```text
 Create a beautiful vertical 9:16 retro-modern travel poster featuring [LANDMARK] in [CITY], [COUNTRY].
@@ -797,15 +947,18 @@ Beautiful colour harmony, striking contrast, minimalist illustration, timeless g
 No mockup, no frame, no watermark. Ensure all text is correctly spelled.
 ```
 
-- **Yer Tutucular:** `{{LANDMARK}}`, `{{CITY}}`, `{{COUNTRY}}`, `{{CITY NAME}}`
-- **Orijinal Yazar:** [@Naiknelofar788](https://x.com/Naiknelofar788/status/2131260492417249537) · Beğeni: 84 · Görüntülenme: 6,336
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-011-midcentury-retro-travel-poster)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-012-papercut-diorama-luxury-travel-poster"><img src="assets/cases/nb3-012-papercut-diorama-luxury-travel-poster.webp" alt="El Yapımı Kağıt Kesme Minyatür Diorama Seyahat Posteri" width="100%"></a><br>
+<strong>5. El Yapımı Kağıt Kesme Minyatür Diorama Seyahat Posteri</strong><br>
+<sub><a href="https://x.com/Goodmanprotocol/status/2131413068647469110">@Goodmanprotocol</a> · Beğeni: 72 · Görüntülenme: 3,578 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-012-papercut-diorama-luxury-travel-poster"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 5. El Yapımı Kağıt Kesme Minyatür Diorama Seyahat Posteri
+<details><summary>İstem (Prompt)</summary>
 
-![El Yapımı Kağıt Kesme Minyatür Diorama Seyahat Posteri](assets/cases/nb3-012-papercut-diorama-luxury-travel-poster.webp)
-
-**İstem (Prompt):**
+**Yer Tutucular:** `{{DESTINATION}}`, `{{DESTINATION TAGLINE}}`, `{{DESTINATION TOURISM SLOGAN}}`
 
 ```text
 Create a premium luxury travel poster for {DESTINATION}, designed as an elegant collectible tourism advertisement.
@@ -831,28 +984,31 @@ Visual Style: Premium tourism campaign, luxury editorial design, handcrafted pap
 Overall Feel: A sophisticated, immersive and visually rich collectible travel poster that captures the culture, identity, beauty, and spirit of {DESTINATION}.
 ```
 
-- **Yer Tutucular:** `{{DESTINATION}}`, `{{DESTINATION TAGLINE}}`, `{{DESTINATION TOURISM SLOGAN}}`
-- **Orijinal Yazar:** [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2131413068647469110) · Beğeni: 72 · Görüntülenme: 3,578
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-012-papercut-diorama-luxury-travel-poster)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-013-bilingual-swiss-cobalt-scifi-poster"><img src="assets/cases/nb3-013-bilingual-swiss-cobalt-scifi-poster.webp" alt="Çift Dilli İsviçre Izgaralı Kobalt Mavisi Bilim Kurgu Posteri" width="100%"></a><br>
+<strong>6. Çift Dilli İsviçre Izgaralı Kobalt Mavisi Bilim Kurgu Posteri</strong><br>
+<sub><a href="https://x.com/lemomo_ai/status/2130544286194385396">@lemomo_ai</a> · Beğeni: 45 · Görüntülenme: 27,474 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-013-bilingual-swiss-cobalt-scifi-poster"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 6. Çift Dilli İsviçre Izgaralı Kobalt Mavisi Bilim Kurgu Posteri
-
-![Çift Dilli İsviçre Izgaralı Kobalt Mavisi Bilim Kurgu Posteri](assets/cases/nb3-013-bilingual-swiss-cobalt-scifi-poster.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 Minimalist sci-fi art poster in the style of a flat painterly animated short: huge empty swimming pool in pure cobalt blue #1F4FBF, a tiny lone figure at the edge, vast negative space, matte gouache texture, soft grain, no outlines. Typography: large centered Chinese title "回到最初的蓝" in elegant thin Song typeface, English subtitle "RETURN TO THE FIRST BLUE" in widely tracked sans-serif caps beneath. Bottom area: a full two-column credits block, Chinese on the left, English on the right, small crisp legible text, film-poster billing style, date "2026.12.09". Strict grid, Swiss layout, two colors only plus off-white #F2EFE6.
 ```
 
-- **Orijinal Yazar:** [@lemomo_ai](https://x.com/lemomo_ai/status/2130544286194385396) · Beğeni: 45 · Görüntülenme: 27,474
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-013-bilingual-swiss-cobalt-scifi-poster)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-014-japanese-magazine-depth-masked-city-poster"><img src="assets/cases/nb3-014-japanese-magazine-depth-masked-city-poster.webp" alt="Derinlik Maskeli Tipografili Japon Dergisi 35mm Şehir Posteri" width="100%"></a><br>
+<strong>7. Derinlik Maskeli Tipografili Japon Dergisi 35mm Şehir Posteri</strong><br>
+<sub><a href="https://x.com/Goodmanprotocol/status/2130931625492156466">@Goodmanprotocol</a> · Beğeni: 36 · Görüntülenme: 3,388 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-014-japanese-magazine-depth-masked-city-poster"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 7. Derinlik Maskeli Tipografili Japon Dergisi 35mm Şehir Posteri
+<details><summary>İstem (Prompt)</summary>
 
-![Derinlik Maskeli Tipografili Japon Dergisi 35mm Şehir Posteri](assets/cases/nb3-014-japanese-magazine-depth-masked-city-poster.webp)
-
-**İstem (Prompt):**
+**Yer Tutucular:** `{{CITY}}`
 
 ```text
 Create a cinematic vintage editorial travel poster of [CITY], vertical 2:3 aspect ratio, full bleed, no border.
@@ -900,28 +1056,29 @@ Do not use Tokyo-specific elements in other destinations. Never invent landmarks
 Ensure all typography, local-language text and requested lettering are correctly spelled and accurately rendered.
 ```
 
-- **Yer Tutucular:** `{{CITY}}`
-- **Orijinal Yazar:** [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2130931625492156466) · Beğeni: 36 · Görüntülenme: 3,388
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-014-japanese-magazine-depth-masked-city-poster)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-015-optical-illusion-hidden-architecture-word"><img src="assets/cases/nb3-015-optical-illusion-hidden-architecture-word.webp" alt="Mimariye Gizlenmiş Optik İllüzyon Tipografi" width="100%"></a><br>
+<strong>8. Mimariye Gizlenmiş Optik İllüzyon Tipografi</strong><br>
+<sub><a href="https://x.com/nateherk/status/2131085963816251727">@nateherk</a> · Beğeni: 30 · Görüntülenme: 4,513 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-015-optical-illusion-hidden-architecture-word"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 8. Mimariye Gizlenmiş Optik İllüzyon Tipografi
-
-![Mimariye Gizlenmiş Optik İllüzyon Tipografi](assets/cases/nb3-015-optical-illusion-hidden-architecture-word.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 make a photo with a hidden word embedded into it, make the word hard to see until you spot it, then you can't unsee it. use the word "X". Choose different fonts and architecture styles, but it shouldn't be something where you look at the image and you immediately can read the word. You really have to look for it, but then it's very clear.
 ```
 
-- **Orijinal Yazar:** [@nateherk](https://x.com/nateherk/status/2131085963816251727) · Beğeni: 30 · Görüntülenme: 4,513
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-015-optical-illusion-hidden-architecture-word)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-016-bauhaus-constructivist-code-review-poster"><img src="assets/cases/nb3-016-bauhaus-constructivist-code-review-poster.webp" alt="Bauhaus Konstrüktivist Geometrik Tipografi Posteri" width="100%"></a><br>
+<strong>9. Bauhaus Konstrüktivist Geometrik Tipografi Posteri</strong><br>
+<sub><a href="https://x.com/fmontes/status/2130836354535678168">@fmontes</a> · Beğeni: 7 · Görüntülenme: 1,196 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-016-bauhaus-constructivist-code-review-poster"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 9. Bauhaus Konstrüktivist Geometrik Tipografi Posteri
-
-![Bauhaus Konstrüktivist Geometrik Tipografi Posteri](assets/cases/nb3-016-bauhaus-constructivist-code-review-poster.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 A 2:3 vertical Bauhaus typographic illustrated poster on warm cream paper with clean margins, where the exact text "I DID NOT APPROVED THIS CODE REVIEW" forms the geometric illustration.
@@ -929,14 +1086,16 @@ Every letter and word is constructed directly from bold modular geometric shapes
 Dynamic, rhythmic composition in strictly flat color blocks of vermilion red, cadmium yellow, cobalt blue, and black, with zero gradients, no shading, and ample cream negative space.
 ```
 
-- **Orijinal Yazar:** [@fmontes](https://x.com/fmontes/status/2130836354535678168) · Beğeni: 7 · Görüntülenme: 1,196
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-016-bauhaus-constructivist-code-review-poster)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-048-minimal-hand-drawn-memory-split-poster"><img src="assets/cases/nb3-048-minimal-hand-drawn-memory-split-poster.webp" alt="Fotoğraf ve Minimalist El Çizimi Bölünmüş Anı Posteri (JSON)" width="100%"></a><br>
+<strong>10. Fotoğraf ve Minimalist El Çizimi Bölünmüş Anı Posteri (JSON)</strong><br>
+<sub><a href="https://x.com/Just_sharon7/status/2132088972541145300">@Just_sharon7</a> · Beğeni: 239 · Görüntülenme: 28,186 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-048-minimal-hand-drawn-memory-split-poster"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 10. Fotoğraf ve Minimalist El Çizimi Bölünmüş Anı Posteri (JSON)
+<details><summary>İstem (Prompt)</summary>
 
-![Fotoğraf ve Minimalist El Çizimi Bölünmüş Anı Posteri (JSON)](assets/cases/nb3-048-minimal-hand-drawn-memory-split-poster.webp)
-
-**İstem (Prompt):**
+**Yer Tutucular:** `{{UPLOAD YOUR PHOTO}}`, `{{LOCATION}}`, `{{YEAR}}`
 
 ```text
 {
@@ -1156,15 +1315,16 @@ Dynamic, rhythmic composition in strictly flat color blocks of vermilion red, ca
 }
 ```
 
-- **Yer Tutucular:** `{{UPLOAD YOUR PHOTO}}`, `{{LOCATION}}`, `{{YEAR}}`
-- **Orijinal Yazar:** [@Just_sharon7](https://x.com/Just_sharon7/status/2132088972541145300) · Beğeni: 239 · Görüntülenme: 28,186
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-048-minimal-hand-drawn-memory-split-poster)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-051-vintage-christmas-greeting-card-couple"><img src="assets/cases/nb3-051-vintage-christmas-greeting-card-couple.webp" alt="Çift Fotoğrafından Vintage El Çizimi Noel Tebrik Kartı" width="100%"></a><br>
+<strong>11. Çift Fotoğrafından Vintage El Çizimi Noel Tebrik Kartı</strong><br>
+<sub><a href="https://x.com/Goodmanprotocol/status/2132390490477896119">@Goodmanprotocol</a> · Beğeni: 59 · Görüntülenme: 4,522 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-051-vintage-christmas-greeting-card-couple"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 11. Çift Fotoğrafından Vintage El Çizimi Noel Tebrik Kartı
-
-![Çift Fotoğrafından Vintage El Çizimi Noel Tebrik Kartı](assets/cases/nb3-051-vintage-christmas-greeting-card-couple.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 Transform the uploaded reference photo into a charming, hand-drawn vintage Christmas greeting-card illustration. Preserve both people's exact facial identities, recognizable features, hairstyles, skin tones, and overall likeness from the uploaded photo.
@@ -1178,16 +1338,22 @@ Use a warm cream paper background, rich Christmas red, forest green, golden yell
 Portrait 4:5 composition. Maintain strong facial resemblance to the uploaded reference. No photorealism, no extra people, no watermark.
 ```
 
-- **Orijinal Yazar:** [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2132390490477896119) · Beğeni: 59 · Görüntülenme: 4,522
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-051-vintage-christmas-greeting-card-couple)**
+</details>
+</td>
+<td width="50%" valign="top"></td>
+</tr>
+</table>
 
 ### Portre ve Editoryal (15)
 
-#### 1. Bordo Yarı Şeffaf Gözlüklü Low-Key Lüks Erkek Portresi
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-017-lowkey-luxury-burgundy-sunglasses-portrait"><img src="assets/cases/nb3-017-lowkey-luxury-burgundy-sunglasses-portrait.webp" alt="Bordo Yarı Şeffaf Gözlüklü Low-Key Lüks Erkek Portresi" width="100%"></a><br>
+<strong>1. Bordo Yarı Şeffaf Gözlüklü Low-Key Lüks Erkek Portresi</strong><br>
+<sub><a href="https://x.com/rovvmut_/status/2130514411542696435">@rovvmut_</a> · Beğeni: 150 · Görüntülenme: 9,785 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-017-lowkey-luxury-burgundy-sunglasses-portrait"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-![Bordo Yarı Şeffaf Gözlüklü Low-Key Lüks Erkek Portresi](assets/cases/nb3-017-lowkey-luxury-burgundy-sunglasses-portrait.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 Ultra-realistic cinematic fashion portrait of a handsome young man with thick, messy, wavy dark brown hair, a defined jawline, subtle stubble, and a neatly trimmed mustache. He is wearing oversized rectangular dark burgundy sunglasses with translucent red-orange tinted lenses, casting a warm reddish glow across his cheeks. Dressed in a premium black wool blazer layered over a fitted black turtleneck.
@@ -1199,14 +1365,14 @@ Dramatic low-key studio lighting with a soft, warm overhead key light illuminati
 Luxury fashion editorial photography, mysterious and sophisticated aesthetic, cinematic color grading, rich blacks, warm skin tones, high contrast, photorealistic details, sharp facial focus, natural skin imperfections, professional studio photography, 85mm portrait lens, f/2.8, 8K resolution, vertical 3:4 aspect ratio. No text, no watermark, no distracting elements.
 ```
 
-- **Orijinal Yazar:** [@rovvmut_](https://x.com/rovvmut_/status/2130514411542696435) · Beğeni: 150 · Görüntülenme: 9,785
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-017-lowkey-luxury-burgundy-sunglasses-portrait)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-018-selective-color-monochrome-eyewear-editorial"><img src="assets/cases/nb3-018-selective-color-monochrome-eyewear-editorial.webp" alt="Altın Lensli Seçici Renkli Monokrom Gözlük Editoryali" width="100%"></a><br>
+<strong>2. Altın Lensli Seçici Renkli Monokrom Gözlük Editoryali</strong><br>
+<sub><a href="https://x.com/rovvmut_/status/2131224394257305760">@rovvmut_</a> · Beğeni: 149 · Görüntülenme: 7,792 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-018-selective-color-monochrome-eyewear-editorial"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 2. Altın Lensli Seçici Renkli Monokrom Gözlük Editoryali
-
-![Altın Lensli Seçici Renkli Monokrom Gözlük Editoryali](assets/cases/nb3-018-selective-color-monochrome-eyewear-editorial.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 Create an ultra-realistic, high-end editorial portrait of a young man with dark messy hair, and a well-groomed beard. He is wearing bold, rectangular black acetate sunglasses with thick angular frames and translucent golden-yellow lenses, allowing his eyes to remain faintly visible through the tinted glass.
@@ -1219,14 +1385,16 @@ Apply a selective-color monochrome effect, rendering the entire photograph in bl
 Negative prompt: Plastic skin, excessive retouching, artificial skin texture, CGI, oversharpening, distorted sunglasses, opaque lenses, exaggerated muscles, smiling, colored skin, colored background, harsh shadows, text, logos, watermark.
 ```
 
-- **Orijinal Yazar:** [@rovvmut_](https://x.com/rovvmut_/status/2131224394257305760) · Beğeni: 149 · Görüntülenme: 7,792
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-018-selective-color-monochrome-eyewear-editorial)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-019-monochrome-sports-editorial-typography"><img src="assets/cases/nb3-019-monochrome-sports-editorial-typography.webp" alt="Negatif Alan Tipografili Monokrom Spor Editoryali" width="100%"></a><br>
+<strong>3. Negatif Alan Tipografili Monokrom Spor Editoryali</strong><br>
+<sub><a href="https://x.com/RizwanAly07/status/2131362343640830214">@RizwanAly07</a> · Beğeni: 109 · Görüntülenme: 1,133 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-019-monochrome-sports-editorial-typography"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 3. Negatif Alan Tipografili Monokrom Spor Editoryali
-
-![Negatif Alan Tipografili Monokrom Spor Editoryali](assets/cases/nb3-019-monochrome-sports-editorial-typography.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 Create an ultra-photorealistic, premium black-and-white editorial portrait of Cristiano Ronaldo, with an extremely realistic human appearance and authentic facial details.
@@ -1262,27 +1430,29 @@ STRICT NEGATIVE PROMPT:
 No color, no cartoon, no CGI, no 3D render, no illustration, no painting, no artificial skin, no face distortion, no asymmetrical eyes, no extra facial features, no excessive sharpening, no motion blur, no overexposure, no busy background, no additional people, no watermark, no extra text, no misspelled typography
 ```
 
-- **Orijinal Yazar:** [@RizwanAly07](https://x.com/RizwanAly07/status/2131362343640830214) · Beğeni: 109 · Görüntülenme: 1,133
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-019-monochrome-sports-editorial-typography)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-020-vogue-sports-oversized-tennis-racket"><img src="assets/cases/nb3-020-vogue-sports-oversized-tennis-racket.webp" alt="Dev Tenis Raketli Yüksek Moda Spor Editoryali" width="100%"></a><br>
+<strong>4. Dev Tenis Raketli Yüksek Moda Spor Editoryali</strong><br>
+<sub><a href="https://x.com/AIwithkhan/status/2130676690930262091">@AIwithkhan</a> · Beğeni: 80 · Görüntülenme: 9,836 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-020-vogue-sports-oversized-tennis-racket"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 4. Dev Tenis Raketli Yüksek Moda Spor Editoryali
-
-![Dev Tenis Raketli Yüksek Moda Spor Editoryali](assets/cases/nb3-020-vogue-sports-oversized-tennis-racket.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 A clean high-fashion sports editorial featuring a confident female tennis athlete in an all-white luxury tennis outfit posing with an oversized tennis racket that towers above her like a modern art sculpture. She rests one foot casually on the racket while striking a powerful fashion pose against a seamless white studio backdrop. Behind her, giant bold black typography reading "PASSION" spans the entire background, creating a striking graphic composition. Glossy reflective floor with scattered tennis balls, minimalist luxury aesthetic, cinematic softbox lighting, ultra-sharp details, premium athletic campaign, Vogue-style editorial photography, balanced composition, high contrast, photorealistic
 ```
 
-- **Orijinal Yazar:** [@AIwithkhan](https://x.com/AIwithkhan/status/2130676690930262091) · Beğeni: 80 · Görüntülenme: 9,836
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-020-vogue-sports-oversized-tennis-racket)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-021-chocolate-leather-menswear-mocha-studio"><img src="assets/cases/nb3-021-chocolate-leather-menswear-mocha-studio.webp" alt="Moka Mimari Stüdyoda Çikolata Deri Erkek Moda Kampanyası" width="100%"></a><br>
+<strong>5. Moka Mimari Stüdyoda Çikolata Deri Erkek Moda Kampanyası</strong><br>
+<sub><a href="https://x.com/AaqibVx/status/2131287150834676043">@AaqibVx</a> · Beğeni: 56 · Görüntülenme: 1,376 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-021-chocolate-leather-menswear-mocha-studio"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 5. Moka Mimari Stüdyoda Çikolata Deri Erkek Moda Kampanyası
-
-![Moka Mimari Stüdyoda Çikolata Deri Erkek Moda Kampanyası](assets/cases/nb3-021-chocolate-leather-menswear-mocha-studio.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 Create an ICONIC, WORLD-CLASS, ultra-photorealistic 8K luxury menswear campaign featuring the EXACT SAME MAN from the reference photograph.
@@ -1365,14 +1535,14 @@ Think of an exclusive international fashion-house campaign rather than an ordina
 FINAL RESULT: An unforgettable, editorial-level luxury menswear photograph that looks like a real international fashion campaign.
 ```
 
-- **Orijinal Yazar:** [@AaqibVx](https://x.com/AaqibVx/status/2131287150834676043) · Beğeni: 56 · Görüntülenme: 1,376
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-021-chocolate-leather-menswear-mocha-studio)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-022-1990s-european-street-fashion-vintage-bmw"><img src="assets/cases/nb3-022-1990s-european-street-fashion-vintage-bmw.webp" alt="1990'lar Avrupa 35mm Vintage Otomobil Sokak Modası Editoryali" width="100%"></a><br>
+<strong>6. 1990'lar Avrupa 35mm Vintage Otomobil Sokak Modası Editoryali</strong><br>
+<sub><a href="https://x.com/saniaspeaks_/status/2131605273102127389">@saniaspeaks_</a> · Beğeni: 46 · Görüntülenme: 971 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-022-1990s-european-street-fashion-vintage-bmw"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 6. 1990'lar Avrupa 35mm Vintage Otomobil Sokak Modası Editoryali
-
-![1990'lar Avrupa 35mm Vintage Otomobil Sokak Modası Editoryali](assets/cases/nb3-022-1990s-european-street-fashion-vintage-bmw.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 Realistic vintage editorial fashion photograph of a beautiful young European woman casually posing on the front of an old dusty vintage BMW sedan parked on a quiet urban street.
@@ -1394,14 +1564,16 @@ Important: Preserve realistic anatomy, natural hands and feet, accurate leg prop
 Vertical 3:4 portrait composition.
 ```
 
-- **Orijinal Yazar:** [@saniaspeaks_](https://x.com/saniaspeaks_/status/2131605273102127389) · Beğeni: 46 · Görüntülenme: 971
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-022-1990s-european-street-fashion-vintage-bmw)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-023-impasto-acrylic-paint-splash-portrait"><img src="assets/cases/nb3-023-impasto-acrylic-paint-splash-portrait.webp" alt="İmpasto Akrilik Boya Sıçramalı Fotogerçekçi Portre" width="100%"></a><br>
+<strong>7. İmpasto Akrilik Boya Sıçramalı Fotogerçekçi Portre</strong><br>
+<sub><a href="https://x.com/Goodmanprotocol/status/2131656905739186543">@Goodmanprotocol</a> · Beğeni: 39 · Görüntülenme: 2,860 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-023-impasto-acrylic-paint-splash-portrait"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 7. İmpasto Akrilik Boya Sıçramalı Fotogerçekçi Portre
-
-![İmpasto Akrilik Boya Sıçramalı Fotogerçekçi Portre](assets/cases/nb3-023-impasto-acrylic-paint-splash-portrait.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 Create a hyper-realistic artistic portrait of a beautiful young woman with delicate facial features, natural freckles, glossy lips, and messy voluminous black hair. She wears an oversized outfit covered in thick, vibrant acrylic paint strokes in hot pink, electric blue, yellow, orange, and lime green, with paint dripping naturally across her shoulders and neck. Her hair is also splattered with colorful paint.
@@ -1415,14 +1587,14 @@ Art Style: Fusion of photorealistic fashion photography and bold impasto paintin
 Composition: Vertical 3:4 portrait, close-up to medium framing, subject centered, professional editorial photography, 8K detail, no text, no watermark.
 ```
 
-- **Orijinal Yazar:** [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2131656905739186543) · Beğeni: 39 · Görüntülenme: 2,860
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-023-impasto-acrylic-paint-splash-portrait)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-024-rainstorm-fantasy-warrior-black-umbrella"><img src="assets/cases/nb3-024-rainstorm-fantasy-warrior-black-umbrella.webp" alt="Sağanak Yağmurda Siyah Şemsiyeli Sinematik Fantastik Savaşçı Portresi" width="100%"></a><br>
+<strong>8. Sağanak Yağmurda Siyah Şemsiyeli Sinematik Fantastik Savaşçı Portresi</strong><br>
+<sub><a href="https://x.com/Goodmanprotocol/status/2130639669029413253">@Goodmanprotocol</a> · Beğeni: 39 · Görüntülenme: 3,597 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-024-rainstorm-fantasy-warrior-black-umbrella"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 8. Sağanak Yağmurda Siyah Şemsiyeli Sinematik Fantastik Savaşçı Portresi
-
-![Sağanak Yağmurda Siyah Şemsiyeli Sinematik Fantastik Savaşçı Portresi](assets/cases/nb3-024-rainstorm-fantasy-warrior-black-umbrella.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 Create an ultra-realistic, cinematic fantasy portrait of a beautiful young East Asian woman dressed in traditional historical warrior-inspired clothing, standing beneath a large traditional black umbrella during a heavy nighttime rainstorm.
@@ -1457,14 +1629,16 @@ Anime, illustration, cartoon, painting, plastic skin, excessive beauty filters, 
 ASPECT RATIO: 3:4
 ```
 
-- **Orijinal Yazar:** [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2130639669029413253) · Beğeni: 39 · Görüntülenme: 3,597
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-024-rainstorm-fantasy-warrior-black-umbrella)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-050-paparazzi-night-flash-bridge-portrait"><img src="assets/cases/nb3-050-paparazzi-night-flash-bridge-portrait.webp" alt="35mm Gece Doğrudan Flaş Paparazzi Tarzı Nehir Köprüsü Portresi" width="100%"></a><br>
+<strong>9. 35mm Gece Doğrudan Flaş Paparazzi Tarzı Nehir Köprüsü Portresi</strong><br>
+<sub><a href="https://x.com/weiinberg/status/2131745185940083115">@weiinberg</a> · Beğeni: 106 · Görüntülenme: 3,643 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-050-paparazzi-night-flash-bridge-portrait"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 9. 35mm Gece Doğrudan Flaş Paparazzi Tarzı Nehir Köprüsü Portresi
-
-![35mm Gece Doğrudan Flaş Paparazzi Tarzı Nehir Köprüsü Portresi](assets/cases/nb3-050-paparazzi-night-flash-bridge-portrait.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 Use my uploaded photo as the person. Keep my exact face, facial features, skin tone, hairstyle, hair colour and body type. Do not change my identity, age or ethnicity, and do not beautify or reshape my face.
@@ -1477,14 +1651,14 @@ Mood: relaxed, confident and caught in the moment, looking into the lens, like a
 Outfit, pose and location: Long black wool coat over a cream knit. On a river bridge at night beside an ornate lamp post, back mostly to the camera, turning to look at the lens with one hand lifting the collar. City lights reflected in the water.
 ```
 
-- **Orijinal Yazar:** [@weiinberg](https://x.com/weiinberg/status/2131745185940083115) · Beğeni: 106 · Görüntülenme: 3,643
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-050-paparazzi-night-flash-bridge-portrait)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-052-crimson-shirt-teal-wall-editorial"><img src="assets/cases/nb3-052-crimson-shirt-teal-wall-editorial.webp" alt="Kızıl Gömlek ve Petrol Yeşili Duvar Altın Saat Editoryal Portre" width="100%"></a><br>
+<strong>10. Kızıl Gömlek ve Petrol Yeşili Duvar Altın Saat Editoryal Portre</strong><br>
+<sub><a href="https://x.com/Fujimoto_hina/status/2132402041624687005">@Fujimoto_hina</a> · Beğeni: 59 · Görüntülenme: 1,597 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-052-crimson-shirt-teal-wall-editorial"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 10. Kızıl Gömlek ve Petrol Yeşili Duvar Altın Saat Editoryal Portre
-
-![Kızıl Gömlek ve Petrol Yeşili Duvar Altın Saat Editoryal Portre](assets/cases/nb3-052-crimson-shirt-teal-wall-editorial.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 Create an ultra-realistic, vibrant editorial portrait of a handsome young man with dark messy hair, a well-groomed beard and glasses. He is wearing a saturated crimson red button-up shirt with a mandarin collar, slightly unbuttoned at the neckline, and a classic Casio rectangular digital wristwatch with an electric cobalt blue resin strap.
@@ -1500,14 +1674,16 @@ Use the uploaded reference image to preserve the exact facial identity, facial p
 Negative prompt: Plastic skin, excessive retouching, artificial facial features, CGI, glossy skin, exaggerated muscles, distorted hands, extra fingers, black and white, desaturated colors, dull colors, flat lighting, excessive sharpness, oversaturated skin tone, watermark.
 ```
 
-- **Orijinal Yazar:** [@Fujimoto_hina](https://x.com/Fujimoto_hina/status/2132402041624687005) · Beğeni: 59 · Görüntülenme: 1,597
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-052-crimson-shirt-teal-wall-editorial)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-053-midnight-blue-studio-fashion-editorial"><img src="assets/cases/nb3-053-midnight-blue-studio-fashion-editorial.webp" alt="Gece Mavisi Stüdyoda Lüks Denim Moda Editoryal Çekimi" width="100%"></a><br>
+<strong>11. Gece Mavisi Stüdyoda Lüks Denim Moda Editoryal Çekimi</strong><br>
+<sub><a href="https://x.com/AaqibVx/status/2132476973004042334">@AaqibVx</a> · Beğeni: 56 · Görüntülenme: 1,392 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-053-midnight-blue-studio-fashion-editorial"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 11. Gece Mavisi Stüdyoda Lüks Denim Moda Editoryal Çekimi
-
-![Gece Mavisi Stüdyoda Lüks Denim Moda Editoryal Çekimi](assets/cases/nb3-053-midnight-blue-studio-fashion-editorial.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 Create an extraordinary, ultra-photorealistic luxury fashion editorial photograph featuring a beautiful adult female fashion model. The image should look like a genuine photograph captured for an internationally renowned fashion magazine, not AI-generated artwork.
@@ -1548,40 +1724,42 @@ Ultra-photorealistic 8K editorial photography, premium international fashion adv
 **FORMAT:** Vertical 9:16 luxury fashion wallpaper. The final result must look like an actual high-budget professional fashion photoshoot.
 ```
 
-- **Orijinal Yazar:** [@AaqibVx](https://x.com/AaqibVx/status/2132476973004042334) · Beğeni: 56 · Görüntülenme: 1,392
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-053-midnight-blue-studio-fashion-editorial)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-054-white-studio-windblown-fashion-portrait"><img src="assets/cases/nb3-054-white-studio-windblown-fashion-portrait.webp" alt="Beyaz Stüdyoda Rüzgarlı Saç ve Siyah Parlak Moda Portresi" width="100%"></a><br>
+<strong>12. Beyaz Stüdyoda Rüzgarlı Saç ve Siyah Parlak Moda Portresi</strong><br>
+<sub><a href="https://x.com/oye_samia/status/2132422852947349514">@oye_samia</a> · Beğeni: 56 · Görüntülenme: 1,145 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-054-white-studio-windblown-fashion-portrait"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 12. Beyaz Stüdyoda Rüzgarlı Saç ve Siyah Parlak Moda Portresi
-
-![Beyaz Stüdyoda Rüzgarlı Saç ve Siyah Parlak Moda Portresi](assets/cases/nb3-054-white-studio-windblown-fashion-portrait.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 Strictly preserve appearance 1:1 — face, features, proportions, skin texture. Cinematic effect. Straight long hair, makeup: glowing skin, contouring, lips in a dusty rose shade. Camera almost close to the face, 85mm, shallow depth of field. Hair styled in a multi-layered cascade, ends turned inward, hair chaotically flying across the face and partially covering one eye. She stands in profile, hands hidden behind her back, looking at the camera. She is wearing a shortened black woolen jacket with accent shoulders and a black sequined pencil skirt. Gaze tender, lively, not posing. Cute half-smile. Focus only on the eyes and lip line, the rest dissolves in soft grain. Background white studio. Atmosphere strange, intimate and cinematic. Hard directional light, glossy fashion photography. Canon EOS R5, 85mm, F/2.0, ISO 100, Ultra HD, editorial retouch, realistic skin, no AI artifacts. Aspect ratio 4:5.
 ```
 
-- **Orijinal Yazar:** [@oye_samia](https://x.com/oye_samia/status/2132422852947349514) · Beğeni: 56 · Görüntülenme: 1,145
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-054-white-studio-windblown-fashion-portrait)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-055-dark-academia-burgundy-door-portrait"><img src="assets/cases/nb3-055-dark-academia-burgundy-door-portrait.webp" alt="Dark Academia Deri Ceket ve Bordo Oymalı Kapı Erkek Portresi" width="100%"></a><br>
+<strong>13. Dark Academia Deri Ceket ve Bordo Oymalı Kapı Erkek Portresi</strong><br>
+<sub><a href="https://x.com/pictsbyai/status/2132389630251270152">@pictsbyai</a> · Beğeni: 56 · Görüntülenme: 1,088 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-055-dark-academia-burgundy-door-portrait"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 13. Dark Academia Deri Ceket ve Bordo Oymalı Kapı Erkek Portresi
-
-![Dark Academia Deri Ceket ve Bordo Oymalı Kapı Erkek Portresi](assets/cases/nb3-055-dark-academia-burgundy-door-portrait.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 A medium editorial portrait of a young adult male centered and angled at a 45-degree turn, wearing an all-black outfit of an oversized jet-black leather bomber jacket, chunky ribbed turtleneck, leather gloves, pleated trousers, and thin dark-rimmed glasses. His medium-short dark brown hair reaches mid-ear and nape in a textured swept-back side-part cut slightly left of center, showing natural waves, a satin finish, and minor flyaways. With a serious, posed expression, neutral closed lips, and eyes gazing off-camera to the right, he raises his gloved left hand to lightly grip the turtleneck collar while tucking his gloved right hand into his trouser pocket. He stands outdoors against a pristine, ornate deep burgundy wooden double door with warm crimson undertones, smooth satin-painted vertical paneling, carved architectural moldings, and vintage antique brass handles along the lower edges. Soft, moderately directional daylight from the front-left illuminates the scene with medium contrast and ambient fill, casting short, soft-edged deep black shadows into the clothing folds and door moldings while catching subtle highlights on the leather sleeves, right cheek, glasses, and brass hardware. The warm, moody, high-contrast palette of jet black, deep burgundy, warm beige skin, and antique brass evokes a sophisticated dark academia and European street-style aesthetic. Captured straight-on as a tack-sharp digital photograph on an 85mm lens at f/2.8 with shallow depth of field, subtle warm film grain, and a faint vintage cursive watermark angled along the lower jacket edge, framed in a 3:4 vertical portrait aspect ratio.
 ```
 
-- **Orijinal Yazar:** [@pictsbyai](https://x.com/pictsbyai/status/2132389630251270152) · Beğeni: 56 · Görüntülenme: 1,088
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-055-dark-academia-burgundy-door-portrait)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-057-siheyuan-courtyard-floral-cheongsam-portrait"><img src="assets/cases/nb3-057-siheyuan-courtyard-floral-cheongsam-portrait.webp" alt="Geleneksel Siheyuan Avlusunda Sarı Çiçekli Çipao 35mm Portre" width="100%"></a><br>
+<strong>14. Geleneksel Siheyuan Avlusunda Sarı Çiçekli Çipao 35mm Portre</strong><br>
+<sub><a href="https://x.com/tealdog2/status/2132879190844465492">@tealdog2</a> · Beğeni: 32 · Görüntülenme: 881 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-057-siheyuan-courtyard-floral-cheongsam-portrait"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 14. Geleneksel Siheyuan Avlusunda Sarı Çiçekli Çipao 35mm Portre
-
-![Geleneksel Siheyuan Avlusunda Sarı Çiçekli Çipao 35mm Portre](assets/cases/nb3-057-siheyuan-courtyard-floral-cheongsam-portrait.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 A professional studio photograph of a young woman with long brown hair, pale skin tone, standing gracefully,  three quarters body shot against a traditional Siheyuan courtyard veranda, raised wooden deck edge.
@@ -1602,29 +1780,37 @@ sharp focus, natural skin texture,
 not illustration, not anime, not 3D rendering, no AI skin. No distorted anatomy
 ```
 
-- **Orijinal Yazar:** [@tealdog2](https://x.com/tealdog2/status/2132879190844465492) · Beğeni: 32 · Görüntülenme: 881
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-057-siheyuan-courtyard-floral-cheongsam-portrait)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-058-vintage-flash-four-women-living-room"><img src="assets/cases/nb3-058-vintage-flash-four-women-living-room.webp" alt="90'lar Vintage Doğrudan Flaş: Oturma Odasında Dört Kadın Grup Portresi" width="100%"></a><br>
+<strong>15. 90'lar Vintage Doğrudan Flaş: Oturma Odasında Dört Kadın Grup Portresi</strong><br>
+<sub><a href="https://x.com/bri_guy_ai/status/2132895125827092833">@bri_guy_ai</a> · Beğeni: 31 · Görüntülenme: 1,352 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-058-vintage-flash-four-women-living-room"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 15. 90'lar Vintage Doğrudan Flaş: Oturma Odasında Dört Kadın Grup Portresi
-
-![90'lar Vintage Doğrudan Flaş: Oturma Odasında Dört Kadın Grup Portresi](assets/cases/nb3-058-vintage-flash-four-women-living-room.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 a medium shot of four women in an indoor setting with a vintage style, captured in a flash photograph with noticeable grain. in the foreground, a young woman with curly brown hair rests her cheek on her hand, looking directly at the camera. she wears a thick, brown faux fur coat over a dark green turtleneck sweater, with a gold chain necklace visible. behind her, three older women pose solemnly. to the left, a woman wearing thin, rectangular glasses, a high collared off white knit sweater, and subtle earrings leans slightly forward. in the center, a woman with short, dark brown hair stands tall, wearing a black turtleneck under a dark vest with ornate, colorful floral embroidery and gold jewelry. to the right, a woman with blonde hair, styled in a bob, wears a black lace top with long sleeves, a gold pendant necklace, and large gold hoop earrings. they are seated in a living room with warm toned decor, featuring a brown leather armchair in the bottom left, patterned pillows, a grandfather clock, and a framed painting on the wall behind them.
 ```
 
-- **Orijinal Yazar:** [@bri_guy_ai](https://x.com/bri_guy_ai/status/2132895125827092833) · Beğeni: 31 · Görüntülenme: 1,352
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-058-vintage-flash-four-women-living-room)**
+</details>
+</td>
+<td width="50%" valign="top"></td>
+</tr>
+</table>
 
 ### Oyun, Anime ve Live2D (8)
 
-#### 1. Şeffaf 3×3 Piksel Sprite Sayfası + Senkronize Ses Spektrogramı
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-025-transparent-pixel-cardinal-sprite-spectrogram"><img src="assets/cases/nb3-025-transparent-pixel-cardinal-sprite-spectrogram.webp" alt="Şeffaf 3×3 Piksel Sprite Sayfası + Senkronize Ses Spektrogramı" width="100%"></a><br>
+<strong>1. Şeffaf 3×3 Piksel Sprite Sayfası + Senkronize Ses Spektrogramı</strong><br>
+<sub><a href="https://x.com/fofrAI/status/2130742061485711704">@fofrAI</a> · Beğeni: 4,931 · Görüntülenme: 486,530 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-025-transparent-pixel-cardinal-sprite-spectrogram"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-![Şeffaf 3×3 Piksel Sprite Sayfası + Senkronize Ses Spektrogramı](assets/cases/nb3-025-transparent-pixel-cardinal-sprite-spectrogram.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 Isolated on a transparent background with a true transparent alpha channel (no white background, no checkerboard pattern, no solid backdrop behind the sprites). Create a single 3:4 vertical composite image containing two tightly synchronized zones:
@@ -1659,14 +1845,14 @@ STRICT PROHIBITIONS FOR THE SPECTROGRAM AND SEAM:
 NO axes, NO L-shaped border lines, NO tick marks, NO gridlines, NO baseline bar, NO horizontal border or divider line between the sprite zone and the spectrogram, NO panel dividers, NO text labels, NO frequency or time captions, NO colorbar, NO waveform line, and NO musical note icons anywhere inside the spectrogram.
 ```
 
-- **Orijinal Yazar:** [@fofrAI](https://x.com/fofrAI/status/2130742061485711704) · Beğeni: 4,931 · Görüntülenme: 486,530
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-025-transparent-pixel-cardinal-sprite-spectrogram)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-026-sleeping-stone-tortoise-overhead-rpg-map"><img src="assets/cases/nb3-026-sleeping-stone-tortoise-overhead-rpg-map.webp" alt="Uyuyan Dev Taş Kaplumbağa Üzerinde 90° Kuşbakışı 2D RPG Haritası" width="100%"></a><br>
+<strong>2. Uyuyan Dev Taş Kaplumbağa Üzerinde 90° Kuşbakışı 2D RPG Haritası</strong><br>
+<sub><a href="https://x.com/javilopen/status/2130688817254355291">@javilopen</a> · Beğeni: 144 · Görüntülenme: 10,750 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-026-sleeping-stone-tortoise-overhead-rpg-map"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 2. Uyuyan Dev Taş Kaplumbağa Üzerinde 90° Kuşbakışı 2D RPG Haritası
-
-![Uyuyan Dev Taş Kaplumbağa Üzerinde 90° Kuşbakışı 2D RPG Haritası](assets/cases/nb3-026-sleeping-stone-tortoise-overhead-rpg-map.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 Epic RPG hero in wonder world adventure. The map is super complex: an entire hand-crafted fantasy town built across the back of a colossal sleeping stone tortoise, seen **directly from above in a true 90-degree overhead view**. Its moss-covered head emerges from the northern wall, its four feet form rocky headlands, and its tail carries the southern road across a narrow sea channel. The cracks between the plates of its shell have become canals, stairways, cellar entrances, and garden paths. At first glance, the image reads as a playable RPG map. Look closer and you can follow a stolen pie, find the key to a locked observatory, and work out why the water in one canal is running uphill.
@@ -1697,53 +1883,57 @@ Epic RPG hero in wonder world adventure. The map is super complex: an entire han
 **The southwestern inn and orchard.** Build **“THE SLEEPING GIANT”** around an open courtyard, with burgundy roof tiles, cream plaster, dark oak beams, and a circular sign showing a tortoise asleep under a crescent moon. Cut away one section of roof to reveal a common room: a long scarred table, mismatched stools, a tiled hearth, a kettle on a hook, a spilled tankard, and a traveler asleep over a half-finished game of cards. In the courtyard, place a copper bath steaming gently beside a stack of split logs. Behind the inn, plant crooked apple trees in uneven rows. Give each tree a different silhouette.
 ```
 
-- **Orijinal Yazar:** [@javilopen](https://x.com/javilopen/status/2130688817254355291) · Beğeni: 144 · Görüntülenme: 10,750
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-026-sleeping-stone-tortoise-overhead-rpg-map)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-027-point-and-click-adventure-pixel-background"><img src="assets/cases/nb3-027-point-and-click-adventure-pixel-background.webp" alt="Klasik Point-and-Click Macera Oyunu Retro Piksel Arka Planı" width="100%"></a><br>
+<strong>3. Klasik Point-and-Click Macera Oyunu Retro Piksel Arka Planı</strong><br>
+<sub><a href="https://x.com/javilopen/status/2130805762167644368">@javilopen</a> · Beğeni: 207 · Görüntülenme: 12,570 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-027-point-and-click-adventure-pixel-background"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 3. Klasik Point-and-Click Macera Oyunu Retro Piksel Arka Planı
-
-![Klasik Point-and-Click Macera Oyunu Retro Piksel Arka Planı](assets/cases/nb3-027-point-and-click-adventure-pixel-background.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 A background in the style of a classic point-and-click adventure game like Indiana Jones and the Fate of Atlantis. Background only, no people or text. Pixel-perfect retro pixel art.
 ```
 
-- **Orijinal Yazar:** [@javilopen](https://x.com/javilopen/status/2130805762167644368) · Beğeni: 207 · Görüntülenme: 12,570
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-027-point-and-click-adventure-pixel-background)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-028-vintage-cel-animation-moth-tailor"><img src="assets/cases/nb3-028-vintage-cel-animation-moth-tailor.webp" alt="Vintage Sel Animasyon Karesi: Gözlüklü Güve Terzi ve Böcek Gelin" width="100%"></a><br>
+<strong>4. Vintage Sel Animasyon Karesi: Gözlüklü Güve Terzi ve Böcek Gelin</strong><br>
+<sub><a href="https://x.com/Diplomeme/status/2131321772717006900">@Diplomeme</a> · Beğeni: 125 · Görüntülenme: 5,787 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-028-vintage-cel-animation-moth-tailor"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 4. Vintage Sel Animasyon Karesi: Gözlüklü Güve Terzi ve Böcek Gelin
-
-![Vintage Sel Animasyon Karesi: Gözlüklü Güve Terzi ve Böcek Gelin](assets/cases/nb3-028-vintage-cel-animation-moth-tailor.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 Retro cel animation style, a bespectacled moth tailor caught nibbling the crescent-shaped hem of a velvet cape in a moonlit fitting room with a beetle bride waiting on a pincushion, hand-painted background, visible cel lines, muted plum and sage green palette, soft grain, gentle lighting, expressive character design, vintage animation frame aesthetic
 ```
 
-- **Orijinal Yazar:** [@Diplomeme](https://x.com/Diplomeme/status/2131321772717006900) · Beğeni: 125 · Görüntülenme: 5,787
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-028-vintage-cel-animation-moth-tailor)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-029-vintage-cmyk-screenprint-lighthouse"><img src="assets/cases/nb3-029-vintage-cmyk-screenprint-lighthouse.webp" alt="1970'ler CMYK Serigrafi Baskı Deniz Feneri İllüstrasyonu" width="100%"></a><br>
+<strong>5. 1970'ler CMYK Serigrafi Baskı Deniz Feneri İllüstrasyonu</strong><br>
+<sub><a href="https://x.com/hakmgpt/status/2130184563087347898">@hakmgpt</a> · Beğeni: 139 · Görüntülenme: 9,348 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-029-vintage-cmyk-screenprint-lighthouse"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 5. 1970'ler CMYK Serigrafi Baskı Deniz Feneri İllüstrasyonu
-
-![1970'ler CMYK Serigrafi Baskı Deniz Feneri İllüstrasyonu](assets/cases/nb3-029-vintage-cmyk-screenprint-lighthouse.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 A spectacular vintage screen-print illustration of a tall colorful lighthouse standing alone on a dark rocky island in a vast nighttime ocean. The lighthouse has geometric blocks of cream, hot pink, yellow and cobalt blue, with a dark blue roof. Its powerful yellow beam sweeps across the sky in a huge curved arc. Deep blue ocean with stylized white waves fills the bottom of the image. Dense halftone dots cover every surface, with rough paper texture and imperfect ink registration. Limited retro CMYK palette, flat graphic shapes, 1970s children's storybook screen-print aesthetic, mysterious and magical atmosphere, no text, 16:9.
 ```
 
-- **Orijinal Yazar:** [@hakmgpt](https://x.com/hakmgpt/status/2130184563087347898) · Beğeni: 139 · Görüntülenme: 9,348
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-029-vintage-cmyk-screenprint-lighthouse)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-030-collectors-guide-character-breakdown-poster"><img src="assets/cases/nb3-030-collectors-guide-character-breakdown-poster.webp" alt="Koleksiyoncu Rehberi Karakter ve Ekipman Analiz Posteri" width="100%"></a><br>
+<strong>6. Koleksiyoncu Rehberi Karakter ve Ekipman Analiz Posteri</strong><br>
+<sub><a href="https://x.com/craftian_keskin/status/2130381902729331107">@craftian_keskin</a> · Beğeni: 18 · Görüntülenme: 4,634 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-030-collectors-guide-character-breakdown-poster"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 6. Koleksiyoncu Rehberi Karakter ve Ekipman Analiz Posteri
-
-![Koleksiyoncu Rehberi Karakter ve Ekipman Analiz Posteri](assets/cases/nb3-030-collectors-guide-character-breakdown-poster.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 {
@@ -1771,14 +1961,18 @@ A spectacular vintage screen-print illustration of a tall colorful lighthouse st
 }
 ```
 
-- **Orijinal Yazar:** [@craftian_keskin](https://x.com/craftian_keskin/status/2130381902729331107) · Beğeni: 18 · Görüntülenme: 4,634
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-030-collectors-guide-character-breakdown-poster)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-031-boutique-3d-collectible-manga-sculptures"><img src="assets/cases/nb3-031-boutique-3d-collectible-manga-sculptures.webp" alt="2×2 Müze Kalitesinde 3D Koleksiyon Heykel Serisi" width="100%"></a><br>
+<strong>7. 2×2 Müze Kalitesinde 3D Koleksiyon Heykel Serisi</strong><br>
+<sub><a href="https://x.com/Gdgtify/status/2131230493089694150">@Gdgtify</a> · Beğeni: 8 · Görüntülenme: 464 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-031-boutique-3d-collectible-manga-sculptures"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 7. 2×2 Müze Kalitesinde 3D Koleksiyon Heykel Serisi
+<details><summary>İstem (Prompt)</summary>
 
-![2×2 Müze Kalitesinde 3D Koleksiyon Heykel Serisi](assets/cases/nb3-031-boutique-3d-collectible-manga-sculptures.webp)
-
-**İstem (Prompt):**
+**Yer Tutucular:** `{{TOPIC / DOMAIN / CATEGORY / CONCEPT}}`
 
 ```text
 2x2 grid, 16:9, do this for 4 shinigami mangas: BOUTIQUE_OBJECT_SOLVE:
@@ -1816,30 +2010,34 @@ OUTPUT:
 Solve for the most inevitable boutique 3D collectible series for the input topic.
 ```
 
-- **Yer Tutucular:** `{{TOPIC / DOMAIN / CATEGORY / CONCEPT}}`
-- **Orijinal Yazar:** [@Gdgtify](https://x.com/Gdgtify/status/2131230493089694150) · Beğeni: 8 · Görüntülenme: 464
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-031-boutique-3d-collectible-manga-sculptures)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-032-2d-concept-painting-to-3d-animal-totem"><img src="assets/cases/nb3-032-2d-concept-painting-to-3d-animal-totem.webp" alt="2D Konsept Çizimden Fotogerçekçi 3D Hayvan Totemi Render'ı" width="100%"></a><br>
+<strong>8. 2D Konsept Çizimden Fotogerçekçi 3D Hayvan Totemi Render'ı</strong><br>
+<sub><a href="https://x.com/NateGio/status/2131187482423107717">@NateGio</a> · Beğeni: 4 · Görüntülenme: 191 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-032-2d-concept-painting-to-3d-animal-totem"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 8. 2D Konsept Çizimden Fotogerçekçi 3D Hayvan Totemi Render'ı
-
-![2D Konsept Çizimden Fotogerçekçi 3D Hayvan Totemi Render'ı](assets/cases/nb3-032-2d-concept-painting-to-3d-animal-totem.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 Generate these animals in 3D render hyper realistic. From bottom to top: bee and whale / monkey, leopard, cow / turtle / orca, pig / chicken, squirrel, tiger, salmon / head: rhino, dolphin, elephant.
 ```
 
-- **Orijinal Yazar:** [@NateGio](https://x.com/NateGio/status/2131187482423107717) · Beğeni: 4 · Görüntülenme: 191
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-032-2d-concept-painting-to-3d-animal-totem)**
+</details>
+</td>
+</tr>
+</table>
 
 ### UI, İnfografik ve Diyagramlar (4)
 
-#### 1. Türev (Anlık Değişim Oranı) Matematiksel İnfografik
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-033-calculus-derivative-math-infographic"><img src="assets/cases/nb3-033-calculus-derivative-math-infographic.webp" alt="Türev (Anlık Değişim Oranı) Matematiksel İnfografik" width="100%"></a><br>
+<strong>1. Türev (Anlık Değişim Oranı) Matematiksel İnfografik</strong><br>
+<sub><a href="https://x.com/hqmank/status/2130494154224570380">@hqmank</a> · Beğeni: 22 · Görüntülenme: 2,481 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-033-calculus-derivative-math-infographic"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-![Türev (Anlık Değişim Oranı) Matematiksel İnfografik](assets/cases/nb3-033-calculus-derivative-math-infographic.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 Please create a mathematical visualization infographic about "The Derivative as the Instantaneous Rate of Change."
@@ -1855,28 +2053,31 @@ Incorporate rounded-corner cards, thin borders, numbered labels, hand-drawn arro
 The overall design should be aesthetically pleasing, balanced, and academic, allowing the viewer to grasp the structure of the concept and why it works at a glance.
 ```
 
-- **Orijinal Yazar:** [@hqmank](https://x.com/hqmank/status/2130494154224570380) · Beğeni: 22 · Görüntülenme: 2,481
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-033-calculus-derivative-math-infographic)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-034-ar-culinary-spatial-ui-flavor-radar"><img src="assets/cases/nb3-034-ar-culinary-spatial-ui-flavor-radar.webp" alt="Mekansal UI Lezzet Radarlı AR Mutfak Dekonstrüksiyonu" width="100%"></a><br>
+<strong>2. Mekansal UI Lezzet Radarlı AR Mutfak Dekonstrüksiyonu</strong><br>
+<sub><a href="https://x.com/Gdgtify/status/2131405647035990087">@Gdgtify</a> · Beğeni: 7 · Görüntülenme: 378 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-034-ar-culinary-spatial-ui-flavor-radar"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 2. Mekansal UI Lezzet Radarlı AR Mutfak Dekonstrüksiyonu
+<details><summary>İstem (Prompt)</summary>
 
-![Mekansal UI Lezzet Radarlı AR Mutfak Dekonstrüksiyonu](assets/cases/nb3-034-ar-culinary-spatial-ui-flavor-radar.webp)
-
-**İstem (Prompt):**
+**Yer Tutucular:** `{{DISH_NAME}}`
 
 ```text
 2x2 grid, do this for 4 famous asian meals  scene: "AR Culinary Deconstruction" target_variable: "$DISH_NAME" environment: "Clean white studio, soft overhead softbox" physical_layer:   base: "Textured dark slate + clean white plate"   food: "Semantic inference: Separate primary ingredients of $ DISH_NAME"   actor: "1/12 scale plastic country of origin chef action figure posing with tools"   prop: "Background Menu box displaying completed $ DISH_NAME" digital_layer:   ui_type: "Frosted glass spatial UI cards"   ui_content: "Semantic inference: Flavor radar chart for $ DISH_NAME"   fx: "Floating flat graphic steam and herbs"
 ```
 
-- **Yer Tutucular:** `{{DISH_NAME}}`
-- **Orijinal Yazar:** [@Gdgtify](https://x.com/Gdgtify/status/2131405647035990087) · Beğeni: 7 · Görüntülenme: 378
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-034-ar-culinary-spatial-ui-flavor-radar)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-035-radial-editorial-atlas-infographic"><img src="assets/cases/nb3-035-radial-editorial-atlas-infographic.webp" alt="Çakışmasız Çizgili Radyal Editoryal Atlas İnfografiği" width="100%"></a><br>
+<strong>3. Çakışmasız Çizgili Radyal Editoryal Atlas İnfografiği</strong><br>
+<sub><a href="https://x.com/Gdgtify/status/2131140398840234369">@Gdgtify</a> · Beğeni: 3 · Görüntülenme: 250 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-035-radial-editorial-atlas-infographic"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 3. Çakışmasız Çizgili Radyal Editoryal Atlas İnfografiği
-
-![Çakışmasız Çizgili Radyal Editoryal Atlas İnfografiği](assets/cases/nb3-035-radial-editorial-atlas-infographic.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 AI picks a hot button issue about AI: INPUT ::=
@@ -1911,29 +2112,34 @@ OUTPUT ::
 clean radial editorial atlas with readable callout routing
 ```
 
-- **Orijinal Yazar:** [@Gdgtify](https://x.com/Gdgtify/status/2131140398840234369) · Beğeni: 3 · Görüntülenme: 250
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-035-radial-editorial-atlas-infographic)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-036-medical-neuroscience-nociceptive-diagram"><img src="assets/cases/nb3-036-medical-neuroscience-nociceptive-diagram.webp" alt="Tıbbi Nörobilim İllüstrasyonu: Nosiseptif Sinyal Yolağı" width="100%"></a><br>
+<strong>4. Tıbbi Nörobilim İllüstrasyonu: Nosiseptif Sinyal Yolağı</strong><br>
+<sub><a href="https://x.com/yourdoc99/status/2131665357404512641">@yourdoc99</a> · Beğeni: 3 · Görüntülenme: 99 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-036-medical-neuroscience-nociceptive-diagram"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 4. Tıbbi Nörobilim İllüstrasyonu: Nosiseptif Sinyal Yolağı
-
-![Tıbbi Nörobilim İllüstrasyonu: Nosiseptif Sinyal Yolağı](assets/cases/nb3-036-medical-neuroscience-nociceptive-diagram.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 I want you to wow me by creating an image with a realistic portrayal of nociceptive information from the tissues being modified by central signaling
 ```
 
-- **Orijinal Yazar:** [@yourdoc99](https://x.com/yourdoc99/status/2131665357404512641) · Beğeni: 3 · Görüntülenme: 99
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-036-medical-neuroscience-nociceptive-diagram)**
+</details>
+</td>
+</tr>
+</table>
 
 ### Karakter Tutarlılığı ve Çoklu Açı (5)
 
-#### 1. JSON Stil Kilidi ile 6 Açılı UGC Karakter Referans Sayfası
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-037-ugc-character-6view-turnaround-json"><img src="assets/cases/nb3-037-ugc-character-6view-turnaround-json.webp" alt="JSON Stil Kilidi ile 6 Açılı UGC Karakter Referans Sayfası" width="100%"></a><br>
+<strong>1. JSON Stil Kilidi ile 6 Açılı UGC Karakter Referans Sayfası</strong><br>
+<sub><a href="https://x.com/DeRonin_/status/2130638571602116904">@DeRonin_</a> · Beğeni: 291 · Görüntülenme: 20,595 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-037-ugc-character-6view-turnaround-json"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-![JSON Stil Kilidi ile 6 Açılı UGC Karakter Referans Sayfası](assets/cases/nb3-037-ugc-character-6view-turnaround-json.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 Read the attached character.json and use new_character only. Create a character turnaround sheet as ONE image, 4:3, two rows, three columns, equal spacing, nothing else in the frame.
@@ -1949,14 +2155,14 @@ Camera: 85mm, eye level for the top row, slightly above chest level for the bott
 Apply the style object's palette and wardrobe hex codes exactly. No text, no labels, no watermark, no props.
 ```
 
-- **Orijinal Yazar:** [@DeRonin_](https://x.com/DeRonin_/status/2130638571602116904) · Beğeni: 291 · Görüntülenme: 20,595
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-037-ugc-character-6view-turnaround-json)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-038-five-frame-sunset-storyboard-series"><img src="assets/cases/nb3-038-five-frame-sunset-storyboard-series.webp" alt="5 Karelik Dikey Gün Batımı Sinematik Storyboard Serisi" width="100%"></a><br>
+<strong>2. 5 Karelik Dikey Gün Batımı Sinematik Storyboard Serisi</strong><br>
+<sub><a href="https://x.com/harboriis/status/2130532836033851774">@harboriis</a> · Beğeni: 50 · Görüntülenme: 1,775 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-038-five-frame-sunset-storyboard-series"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 2. 5 Karelik Dikey Gün Batımı Sinematik Storyboard Serisi
-
-![5 Karelik Dikey Gün Batımı Sinematik Storyboard Serisi](assets/cases/nb3-038-five-frame-sunset-storyboard-series.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 CINEMATIC SUNSET PORTRAIT PHOTO SERIES | 9:16 VERTICAL
@@ -1984,14 +2190,16 @@ Overall Mood: Nostalgic, melancholic, intimate, youthful, and poetic. A quiet co
 Ultra-photorealistic, cinematic color grading, natural imperfections, realistic photography, 9:16 vertical aspect ratio, high detail.
 ```
 
-- **Orijinal Yazar:** [@harboriis](https://x.com/harboriis/status/2130532836033851774) · Beğeni: 50 · Görüntülenme: 1,775
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-038-five-frame-sunset-storyboard-series)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-039-everyday-adventures-4x4-doodle-collage"><img src="assets/cases/nb3-039-everyday-adventures-4x4-doodle-collage.webp" alt="4×4 Tutarlı Kimlikli Günlük Maceralar ve Çizim Kolajı" width="100%"></a><br>
+<strong>3. 4×4 Tutarlı Kimlikli Günlük Maceralar ve Çizim Kolajı</strong><br>
+<sub><a href="https://x.com/MrDasCreates/status/2131420104349102398">@MrDasCreates</a> · Beğeni: 27 · Görüntülenme: 890 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-039-everyday-adventures-4x4-doodle-collage"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 3. 4×4 Tutarlı Kimlikli Günlük Maceralar ve Çizim Kolajı
-
-![4×4 Tutarlı Kimlikli Günlük Maceralar ve Çizim Kolajı](assets/cases/nb3-039-everyday-adventures-4x4-doodle-collage.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 Create a photorealistic 4×4 collage featuring the same woman from the reference image, preserving her exact facial features, hairstyle, skin tone, and identity in every panel. Use a top-down flat-lay perspective on a soft white textured background, with playful hand-drawn black doodles interacting with her poses.
@@ -2016,42 +2224,52 @@ Overall Style: Ultra-realistic lifestyle photography, minimalist white aesthetic
 Important: Keep the exact same woman and facial identity across all sixteen panels. Each scene must have a different outfit and pose, with realistic anatomy, natural skin texture, and photorealistic details. No cartoon or anime styling.
 ```
 
-- **Orijinal Yazar:** [@MrDasCreates](https://x.com/MrDasCreates/status/2131420104349102398) · Beğeni: 27 · Görüntülenme: 890
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-039-everyday-adventures-4x4-doodle-collage)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-040-behind-the-scenes-photoshoot-reconstruction"><img src="assets/cases/nb3-040-behind-the-scenes-photoshoot-reconstruction.webp" alt="Referans Fotoğraftan Stüdyo Çekimi Kamera Arkası (BTS) Yeniden Oluşturma" width="100%"></a><br>
+<strong>4. Referans Fotoğraftan Stüdyo Çekimi Kamera Arkası (BTS) Yeniden Oluşturma</strong><br>
+<sub><a href="https://x.com/icreatelife/status/2131437284725530798">@icreatelife</a> · Beğeni: 156 · Görüntülenme: 5,396 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-040-behind-the-scenes-photoshoot-reconstruction"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 4. Referans Fotoğraftan Stüdyo Çekimi Kamera Arkası (BTS) Yeniden Oluşturma
-
-![Referans Fotoğraftan Stüdyo Çekimi Kamera Arkası (BTS) Yeniden Oluşturma](assets/cases/nb3-040-behind-the-scenes-photoshoot-reconstruction.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 I'd like to see a behind the scenes of a photoshoot showing how this photograph was created, preserving the exact subject, wardrobe, and lighting setup in a realistic wide-angle studio environment.
 ```
 
-- **Orijinal Yazar:** [@icreatelife](https://x.com/icreatelife/status/2131437284725530798) · Beğeni: 156 · Görüntülenme: 5,396
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-040-behind-the-scenes-photoshoot-reconstruction)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-041-six-view-reference-sheet-pose-transfer"><img src="assets/cases/nb3-041-six-view-reference-sheet-pose-transfer.webp" alt="6 Açılı Karakter Referans Sayfası Poz ve Düzen Aktarımı" width="100%"></a><br>
+<strong>5. 6 Açılı Karakter Referans Sayfası Poz ve Düzen Aktarımı</strong><br>
+<sub><a href="https://x.com/brestho/status/2131395665515151542">@brestho</a> · Beğeni: 6 · Görüntülenme: 635 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-041-six-view-reference-sheet-pose-transfer"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 5. 6 Açılı Karakter Referans Sayfası Poz ve Düzen Aktarımı
-
-![6 Açılı Karakter Referans Sayfası Poz ve Düzen Aktarımı](assets/cases/nb3-041-six-view-reference-sheet-pose-transfer.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 Generate @image2 as a character reference sheet, matching the exact layout, poses, and angles of @image1 while preserving identity and appearance across all six views.
 ```
 
-- **Orijinal Yazar:** [@brestho](https://x.com/brestho/status/2131395665515151542) · Beğeni: 6 · Görüntülenme: 635
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-041-six-view-reference-sheet-pose-transfer)**
+</details>
+</td>
+<td width="50%" valign="top"></td>
+</tr>
+</table>
 
 ### 8K Detay ve Restorasyon (8)
 
-#### 1. 8K Ultra Minimal Kristal Cam Obje Müze Fotoğrafçılığı
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-042-8k-crystal-clear-glass-object-museum"><img src="assets/cases/nb3-042-8k-crystal-clear-glass-object-museum.webp" alt="8K Ultra Minimal Kristal Cam Obje Müze Fotoğrafçılığı" width="100%"></a><br>
+<strong>1. 8K Ultra Minimal Kristal Cam Obje Müze Fotoğrafçılığı</strong><br>
+<sub><a href="https://x.com/egeberkina/status/2130610035050901701">@egeberkina</a> · Beğeni: 189 · Görüntülenme: 9,669 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-042-8k-crystal-clear-glass-object-museum"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-![8K Ultra Minimal Kristal Cam Obje Müze Fotoğrafçılığı](assets/cases/nb3-042-8k-crystal-clear-glass-object-museum.webp)
+<details><summary>İstem (Prompt)</summary>
 
-**İstem (Prompt):**
+**Yer Tutucular:** `{{OBJECT}}`
 
 ```text
 {
@@ -2219,15 +2437,16 @@ Generate @image2 as a character reference sheet, matching the exact layout, pose
 }
 ```
 
-- **Yer Tutucular:** `{{OBJECT}}`
-- **Orijinal Yazar:** [@egeberkina](https://x.com/egeberkina/status/2130610035050901701) · Beğeni: 189 · Görüntülenme: 9,669
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-042-8k-crystal-clear-glass-object-museum)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-043-macro-vintage-camera-lens-landmark"><img src="assets/cases/nb3-043-macro-vintage-camera-lens-landmark.webp" alt="8K Makro Vintage Kamera Lensinde İkonik Şehir Simgesi" width="100%"></a><br>
+<strong>2. 8K Makro Vintage Kamera Lensinde İkonik Şehir Simgesi</strong><br>
+<sub><a href="https://x.com/Naiknelofar788/status/2130528977622311152">@Naiknelofar788</a> · Beğeni: 74 · Görüntülenme: 4,046 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-043-macro-vintage-camera-lens-landmark"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 2. 8K Makro Vintage Kamera Lensinde İkonik Şehir Simgesi
+<details><summary>İstem (Prompt)</summary>
 
-![8K Makro Vintage Kamera Lensinde İkonik Şehir Simgesi](assets/cases/nb3-043-macro-vintage-camera-lens-landmark.webp)
-
-**İstem (Prompt):**
+**Yer Tutucular:** `{{PLACE NAME}}`
 
 ```text
 Create a breathtaking, hyper-realistic cinematic travel photograph featuring a beautiful vintage professional camera with a large detailed black lens as the central subject.
@@ -2267,15 +2486,16 @@ The overall image should feel like a timeless photograph celebrating the beauty 
 Vertical 9:16 composition, ultra-realistic, 8K detail.
 ```
 
-- **Yer Tutucular:** `{{PLACE NAME}}`
-- **Orijinal Yazar:** [@Naiknelofar788](https://x.com/Naiknelofar788/status/2130528977622311152) · Beğeni: 74 · Görüntülenme: 4,046
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-043-macro-vintage-camera-lens-landmark)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-044-8k-miniature-self-tailoring-workbench"><img src="assets/cases/nb3-044-8k-miniature-self-tailoring-workbench.webp" alt="8K Minyatür Kendini Diken Moda Atölyesi Gerçekçi Sahnesi" width="100%"></a><br>
+<strong>3. 8K Minyatür Kendini Diken Moda Atölyesi Gerçekçi Sahnesi</strong><br>
+<sub><a href="https://x.com/aniyaintel/status/2130526893984403503">@aniyaintel</a> · Beğeni: 76 · Görüntülenme: 14,861 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-044-8k-miniature-self-tailoring-workbench"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 3. 8K Minyatür Kendini Diken Moda Atölyesi Gerçekçi Sahnesi
-
-![8K Minyatür Kendini Diken Moda Atölyesi Gerçekçi Sahnesi](assets/cases/nb3-044-8k-miniature-self-tailoring-workbench.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 Ultra-realistic cinematic studio scene of a woman adjusting the clothing on a miniature version of herself using tiny tailoring tools in it ..
@@ -2287,14 +2507,14 @@ Shallow depth of field, cinematic editorial framing, ultra-photoreal textures, m
 Style: cinematic miniature fashion realism, professional photography, no cartoon, no CGI look. 1: 1.
 ```
 
-- **Orijinal Yazar:** [@aniyaintel](https://x.com/aniyaintel/status/2130526893984403503) · Beğeni: 76 · Görüntülenme: 14,861
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-044-8k-miniature-self-tailoring-workbench)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-045-unretouched-elderly-documentary-portrait"><img src="assets/cases/nb3-045-unretouched-elderly-documentary-portrait.webp" alt="Rötuşsuz Belgesel Aşırı Yakın Plan Portre (Hasselblad 90mm)" width="100%"></a><br>
+<strong>4. Rötuşsuz Belgesel Aşırı Yakın Plan Portre (Hasselblad 90mm)</strong><br>
+<sub><a href="https://x.com/ShamsAmin56/status/2130975816670687258">@ShamsAmin56</a> · Beğeni: 58 · Görüntülenme: 1,607 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-045-unretouched-elderly-documentary-portrait"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 4. Rötuşsuz Belgesel Aşırı Yakın Plan Portre (Hasselblad 90mm)
-
-![Rötuşsuz Belgesel Aşırı Yakın Plan Portre (Hasselblad 90mm)](assets/cases/nb3-045-unretouched-elderly-documentary-portrait.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 An extreme close-up portrait of an elderly Asian woman, approximately 80 years old, facing directly toward the camera with a calm, deeply expressive gaze. Perfectly frontal composition, intimate eye-level framing.
@@ -2308,40 +2528,44 @@ Camera: Hasselblad X2D 100C Lens: 90mm portrait lens Aperture: f/2.5 ISO: 400 Sh
 Negative prompt: Glossy skin, plastic appearance, waxy texture, artificial skin smoothing, beauty filters, excessive retouching, CGI appearance, artificial symmetry, exaggerated sharpening, excessive HDR, synthetic lighting, doll-like features, oily reflections.
 ```
 
-- **Orijinal Yazar:** [@ShamsAmin56](https://x.com/ShamsAmin56/status/2130975816670687258) · Beğeni: 58 · Görüntülenme: 1,607
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-045-unretouched-elderly-documentary-portrait)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-046-golden-dew-extreme-macro-skincare-8k"><img src="assets/cases/nb3-046-golden-dew-extreme-macro-skincare-8k.webp" alt="Golden Dew 100mm Makro 8K Su Damlacıklı Cilt Bakımı Portresi" width="100%"></a><br>
+<strong>5. Golden Dew 100mm Makro 8K Su Damlacıklı Cilt Bakımı Portresi</strong><br>
+<sub><a href="https://x.com/Ozayrr_irl/status/2131662628673978786">@Ozayrr_irl</a> · Beğeni: 32 · Görüntülenme: 763 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-046-golden-dew-extreme-macro-skincare-8k"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 5. Golden Dew 100mm Makro 8K Su Damlacıklı Cilt Bakımı Portresi
-
-![Golden Dew 100mm Makro 8K Su Damlacıklı Cilt Bakımı Portresi](assets/cases/nb3-046-golden-dew-extreme-macro-skincare-8k.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 Extreme macro beauty portrait of a young woman with natural freckles and vivid green eyes looking directly into the camera, wet glowing skin covered in fine crystal water droplets, hyperrealistic skin texture with visible pores and peach fuzz, golden hour sunlight streaming through a window from the side, warm rim light on damp hair strands, shallow depth of field, luxury skincare campaign photography, shot on a 100mm macro lens, ultra detailed, raw and unretouched, 8K.
 ```
 
-- **Orijinal Yazar:** [@Ozayrr_irl](https://x.com/Ozayrr_irl/status/2131662628673978786) · Beğeni: 32 · Görüntülenme: 763
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-046-golden-dew-extreme-macro-skincare-8k)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-047-watchmaker-workshop-optical-refraction-test"><img src="assets/cases/nb3-047-watchmaker-workshop-optical-refraction-test.webp" alt="Antika Saatçi Atölyesi: Optik Kırılma ve Ayna Yansıması Gerçekçilik Testi" width="100%"></a><br>
+<strong>6. Antika Saatçi Atölyesi: Optik Kırılma ve Ayna Yansıması Gerçekçilik Testi</strong><br>
+<sub><a href="https://x.com/Inmerson/status/2130334358170968540">@Inmerson</a> · Beğeni: 88 · Görüntülenme: 31,941 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-047-watchmaker-workshop-optical-refraction-test"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 6. Antika Saatçi Atölyesi: Optik Kırılma ve Ayna Yansıması Gerçekçilik Testi
-
-![Antika Saatçi Atölyesi: Optik Kırılma ve Ayna Yansıması Gerçekçilik Testi](assets/cases/nb3-047-watchmaker-workshop-optical-refraction-test.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 A candid, cinematic 35mm photograph taken inside a cramped, dimly lit antique watchmaker's workshop on a snowy winter evening. Shot over the left shoulder of a young woman in the foreground wearing a chunky mustard-yellow knit scarf and round tortoiseshell glasses, resting her chin on her hand as she leans forward over a heavily scarred oak workbench. Facing her across the bench sits an elderly master watchmaker in his late 70s with weathered skin, visible hand veins, unkempt silver hair, and a worn brown tweed vest over a rolled-up linen shirt; a brass jeweler's loupe is fitted tightly over his right eye. Using fine steel tweezers in his right hand, he is delicately lowering a tiny golden cogwheel into an open, intricate mechanical pocket watch resting on a faded green cutting mat. On the workbench to the right stands a small vintage brass desk clock clearly showing 3:15 with crisp Roman numerals, next to a small cream paper repair tag with handwritten fountain-pen text reading "No. 42", and a half-full clear glass of water with a yellow wooden pencil leaning diagonally inside it, visibly refracted and shifted at the waterline. Directly behind the watchmaker on the dark wood-paneled wall hangs a foxed, tarnished antique mirror accurately reflecting the back of the watchmaker's head and the young woman's attentive face in her mustard scarf and glasses, with her hand resting on her chin as she looks down at the watch. Warm golden light from a low-hanging green-glass banker's lamp illuminates floating dust motes, tiny scattered watch screws, and rich natural textures, contrasting with the cold twilight blue of falling snow seen through a condensation-fogged shop window on the left with a blurred red neon sign outside. Natural Kodak Vision3 500T film grain, 50mm lens, shallow depth of field, raw authentic documentary realism, no artificial gloss or CGI smoothness.
 ```
 
-- **Orijinal Yazar:** [@Inmerson](https://x.com/Inmerson/status/2130334358170968540) · Beğeni: 88 · Görüntülenme: 31,941
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-047-watchmaker-workshop-optical-refraction-test)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-049-candid-35mm-flash-puppy-apartment"><img src="assets/cases/nb3-049-candid-35mm-flash-puppy-apartment.webp" alt="90'lar 35mm Doğrudan Flaş: Yavru Köpek ve Kazımalı Tasma Gerçekçiliği" width="100%"></a><br>
+<strong>7. 90'lar 35mm Doğrudan Flaş: Yavru Köpek ve Kazımalı Tasma Gerçekçiliği</strong><br>
+<sub><a href="https://x.com/Satori_btc/status/2132432422084243486">@Satori_btc</a> · Beğeni: 108 · Görüntülenme: 22,374 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-049-candid-35mm-flash-puppy-apartment"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 7. 90'lar 35mm Doğrudan Flaş: Yavru Köpek ve Kazımalı Tasma Gerçekçiliği
-
-![90'lar 35mm Doğrudan Flaş: Yavru Köpek ve Kazımalı Tasma Gerçekçiliği](assets/cases/nb3-049-candid-35mm-flash-puppy-apartment.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 A candid 35mm film direct-flash snapshot taken at very close range with an ultra-wide lens, looking slightly upward in a cozy, lived-in apartment room.
@@ -2358,14 +2582,14 @@ SKIN & FILM TEXTURE: Ultra-realistic bare skin with visible pores, subtle freckl
 no film border, no scan artifacts, no HDR, no AI enhancement, no bokeh, no watermark, no text other than "INU" on the tag.
 ```
 
-- **Orijinal Yazar:** [@Satori_btc](https://x.com/Satori_btc/status/2132432422084243486) · Beğeni: 108 · Görüntülenme: 22,374
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-049-candid-35mm-flash-puppy-apartment)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-056-christmas-turtle-doves-impasto-relief"><img src="assets/cases/nb3-056-christmas-turtle-doves-impasto-relief.webp" alt="Noel İki Kumru Heykelsi İmpasto Spatula Yağlı Boya Rölyefi" width="100%"></a><br>
+<strong>8. Noel İki Kumru Heykelsi İmpasto Spatula Yağlı Boya Rölyefi</strong><br>
+<sub><a href="https://x.com/SethCritchley/status/2132827176395530725">@SethCritchley</a> · Beğeni: 32 · Görüntülenme: 863 · <a href="https://www.nereo.io/tr/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-056-christmas-turtle-doves-impasto-relief"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
 
-#### 8. Noel İki Kumru Heykelsi İmpasto Spatula Yağlı Boya Rölyefi
-
-![Noel İki Kumru Heykelsi İmpasto Spatula Yağlı Boya Rölyefi](assets/cases/nb3-056-christmas-turtle-doves-impasto-relief.webp)
-
-**İstem (Prompt):**
+<details><summary>İstem (Prompt)</summary>
 
 ```text
 Create a breathtaking edge-to-edge sculptural impasto relief artwork inspired by the attached reference image. Preserve the overall composition, overlapping circular design, bird placement, branch positioning, reflection area, and general visual balance from the reference image, because that arrangement is ideal. However, the final image must be presented as the artwork itself filling the entire frame, with no visible wall, no empty gallery space, no room background, and no mounted-display look.
@@ -2377,8 +2601,10 @@ Lighting should softly highlight the sculptural paint texture and dimensional re
 Second Day of Christmas theme: Two Turtle Doves. Exactly two birds only. No extra birds. No text, no lettering, no watermark, no gallery wall, no room background, no frame.
 ```
 
-- **Orijinal Yazar:** [@SethCritchley](https://x.com/SethCritchley/status/2132827176395530725) · Beğeni: 32 · Görüntülenme: 863
-- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-056-christmas-turtle-doves-impasto-relief)**
+</details>
+</td>
+</tr>
+</table>
 
 ## Katkıda Bulunma
 

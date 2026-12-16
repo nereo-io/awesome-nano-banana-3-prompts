@@ -6,12 +6,18 @@
 
 **[立即在 Nereo 線上體驗 Nano Banana 3 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_nano_banana_3)** · [開啟 Nereo AI 生圖工作台](https://www.nereo.io/zh/image-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_nano_banana_3)
 
-共收錄 **58** 個精選案例 · 涵蓋 **7** 個分類 · 更新日期：**2026-12-16** · 授權：**CC BY 4.0**
+共收錄 **64** 個精選案例 · 涵蓋 **8** 個分類 · 更新日期：**2026-12-16** · 授權：**CC BY 4.0**
+
+<p align="center">
+  <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=readme_hero&amp;utm_campaign=oss_nano_banana_3"><img src="https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/promo/showcase.gif" alt="Nano Banana 3 curated showcase reel" width="760"></a>
+  <br><sub><a href="https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/promo/showcase.mp4">▶ 觀看高畫質合集影片 (MP4)</a></sub>
+</p>
 
 ## 目錄導覽
 
 - [快速開始](#快速開始)
 - [精選提示詞案例](#精選提示詞案例)
+  - [動態效果與工作流演示 (GIF) (6)](#動態效果與工作流演示-gif-6)
   - [電商主圖與產品攝影 (7)](#電商主圖與產品攝影-7)
   - [海報設計與字體排版 (11)](#海報設計與字體排版-11)
   - [商業人像與雜誌大片 (15)](#商業人像與雜誌大片-15)
@@ -31,13 +37,141 @@
 
 ## 精選提示詞案例
 
+### 動態效果與工作流演示 (GIF) (6)
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-059-live2d-rigging-physics-prompts"><img src="https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/cases/nb3-059-live2d-rigging-physics-prompts.gif" alt="Live2D 專業術語動效提示詞指南：拆件立繪變形器、物理擺動與遮罩" width="100%"></a><br>
+<strong>1. Live2D 專業術語動效提示詞指南：拆件立繪變形器、物理擺動與遮罩</strong> <code>GIF</code><br>
+<sub><a href="https://x.com/videoai_otaku/status/2131223916412547076">@videoai_otaku</a> · 按讚：6,638 · 瀏覽：755,892 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-059-live2d-rigging-physics-prompts"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
+
+<details><summary>提示詞</summary>
+
+```text
+When animating a Nano Banana 3 part-decomposed character, replace vague instructions ('animate nicely') with exact Live2D rigging directives:
+
+1. Fix flat face on head turns (Warp Deformer):
+"Apply a warp deformer to the face mesh and shift the eyes and mouth further along the turn axis for natural 2.5D head rotation."
+
+2. Fix stiff hair during movement (Physics Delay):
+"Add secondary physics simulation so hair strands sway with slight inertia and phase delay behind the head rotation."
+
+3. Fix pupils overflowing sclera (Clipping Mask):
+"Apply the sclera layer as a clipping mask to the iris and pupil layers so eye movement stays cleanly inside the whites of the eyes."
+```
+
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-060-rgba-game-sprite-sheet-generator"><img src="https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/cases/nb3-060-rgba-game-sprite-sheet-generator.gif" alt="原生 RGBA 透明遊戲精靈圖（Sprite Sheet）生成器一鍵應用提示詞" width="100%"></a><br>
+<strong>2. 原生 RGBA 透明遊戲精靈圖（Sprite Sheet）生成器一鍵應用提示詞</strong> <code>GIF</code><br>
+<sub><a href="https://x.com/fofrAI/status/2130387363301879969">@fofrAI</a> · 按讚：5,635 · 瀏覽：637,649 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-060-rgba-game-sprite-sheet-generator"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
+
+<details><summary>提示詞</summary>
+
+```text
+Build a fast, simple, finessed web app showcasing Nano Banana 3 (gemini-nano-banana-3) native 4-channel RGBA transparency (response_format.background: 'transparent', mime_type: 'image/png') and multi-frame character consistency. Let people upload any photo as the basis of the sprite. Tuck a few fresh, non-cliche examples behind an Examples drawer, not the main nav. Allow users to pick a view (platformer, isometric, top-down) and an action ("jump"), generate a crisp transparent multi-frame sprite sheet in parallel, test it on a clean interactive canvas (no game graphics or scenery), and export the transparent PNG sheet plus JSON atlas.
+```
+
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-061-image-to-3d-pointcloud-relighting"><img src="https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/cases/nb3-061-image-to-3d-pointcloud-relighting.gif" alt="單圖轉 3D 點雲網格與即時重打光（深度圖 + 法線圖工作流）" width="100%"></a><br>
+<strong>3. 單圖轉 3D 點雲網格與即時重打光（深度圖 + 法線圖工作流）</strong> <code>GIF</code><br>
+<sub><a href="https://x.com/xikhar/status/2130402094209499223">@xikhar</a> · 按讚：5,193 · 瀏覽：495,927 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-061-image-to-3d-pointcloud-relighting"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
+
+<details><summary>提示詞</summary>
+
+**可替換變數:** `{{SUBJECT / SCENE}}`
+
+```text
+Workflow — Image to Relightable 3D Scene with Nano Banana 3:
+1. Start from a single high-detail photograph or generated hero image of [SUBJECT / SCENE].
+2. Prompt Nano Banana 3 in branched turns from the same base image to output:
+   - A pixel-aligned metric depth map (grayscale, near=white, far=black, zero layout drift)
+   - A pixel-aligned tangent-space surface normal map (RGB encoded)
+3. Reconstruct a 3D point-cloud mesh from the RGB color + depth map, bind the normal map to a real-time WebGL/Three.js shader, and orbit a dynamic light source for interactive real-time relighting.
+```
+
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-062-transparent-layer-25d-parallax-web"><img src="https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/cases/nb3-062-transparent-layer-25d-parallax-web.gif" alt="原生透明 PNG 多圖層打造 2.5D 滾動視差互動網站" width="100%"></a><br>
+<strong>4. 原生透明 PNG 多圖層打造 2.5D 滾動視差互動網站</strong> <code>GIF</code><br>
+<sub><a href="https://x.com/genevieve__h/status/2130348417347948565">@genevieve__h</a> · 按讚：4,979 · 瀏覽：380,670 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-062-transparent-layer-25d-parallax-web"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
+
+<details><summary>提示詞</summary>
+
+**可替換變數:** `{{SITE THEME}}`
+
+```text
+Prompt — Build a 2.5D Parallax Website with Nano Banana 3 Native Transparency:
+1. Generate matching foreground, midground, and sky/background layers for [SITE THEME] using Nano Banana 3 transparent RGBA PNG output (`background: transparent`) so every cutout has clean anti-aliased edges with zero halo.
+2. Composite the PNG layers inside a scroll-driven sticky viewport container with differential depth speeds (sky 0.15x, midground 0.45x, hero foreground 1.0x), subtle hover tilt, and optional click-to-animate or autoplay mode.
+```
+
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-063-47-part-live2d-character-rig"><img src="https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/cases/nb3-063-47-part-live2d-character-rig.gif" alt="單張立繪拆出 47 部件 Live2D 骨骼：7 層果凍眼 + WebGL2 即時面捕" width="100%"></a><br>
+<strong>5. 單張立繪拆出 47 部件 Live2D 骨骼：7 層果凍眼 + WebGL2 即時面捕</strong> <code>GIF</code><br>
+<sub><a href="https://x.com/misakagogogo/status/2130546112713179347">@misakagogogo</a> · 按讚：4,952 · 瀏覽：345,937 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-063-47-part-live2d-character-rig"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
+
+<details><summary>提示詞</summary>
+
+**可替換變數:** `{{CHARACTER}}`
+
+```text
+Prompt — Full 47-Part Live2D Rig Decomposition from One Character Sheet:
+From a single front-facing anime character sheet of [CHARACTER], use Nano Banana 3 transparent RGBA generation to output pixel-aligned isolated parts on identical canvas coordinates:
+- Head & bangs: front bangs, side locks, back hair segments, ears, base head
+- 7-layer jelly eyes (L/R): upper lash, lower lash, eyelid crease, sclera, iris base, glossy highlight, pupil
+- 5-layer AIUEO mouth rig: inner cavity, tongue, upper teeth, lower lip, upper lip line
+- Torso & clothing layers: neck, collar, jacket, sleeves, ribbons, skirt layers
+Assemble all 47 transparent PNG layers in WebGL2 with Physics3 hair/cloth sway and real-time ARKit 52 blendshape face tracking.
+```
+
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-064-webgpu-rainy-alley-realtime-relighting"><img src="https://r2.nereo.io/oss/awesome-nano-banana-3-prompts/cases/nb3-064-webgpu-rainy-alley-realtime-relighting.gif" alt="單張雨夜東京小巷圖拆解 6 路獨立光源：WebGPU 即時開關燈、降雨與監控模式" width="100%"></a><br>
+<strong>6. 單張雨夜東京小巷圖拆解 6 路獨立光源：WebGPU 即時開關燈、降雨與監控模式</strong> <code>GIF</code><br>
+<sub><a href="https://x.com/KanaWorks_AI/status/2130907191117062567">@KanaWorks_AI</a> · 按讚：4,707 · 瀏覽：340,896 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-064-webgpu-rainy-alley-realtime-relighting"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
+
+<details><summary>提示詞</summary>
+
+```text
+Multi-Light Decomposition & WebGPU Real-Time Relighting Recipe:
+1. Generate one master 2720x1530 photo of a rain-soaked Tokyo alley in Nano Banana 3.
+2. Branch a fresh turn from that exact first image for each light fixture (6 lamps total) with:
+   "Turn off ONLY this single light source and keep everything else completely unchanged."
+   Also branch two extra turns for a surface normal map and metric depth map.
+3. Sub-pixel align each pass (`phase_cross_correlation`), normalize the 3-5% global exposure shift via median unlit-pixel ratio, and subtract in linear space to isolate per-lamp light layers L_i.
+4. Render live in Three.js WebGPURenderer + TSL: toggle/dim lamps with `D = max(P + sum(min(k-1, 0) * L_i), 0)`, add GGX wet-road reflections + 18-step depth contact shadows for a movable light orb, 8 depth-layered rain streaks with Henyey-Greenstein backlighting, puddle ripples, and toggleable CCTV mode.
+```
+
+</details>
+</td>
+</tr>
+</table>
+
 ### 電商主圖與產品攝影 (7)
 
-#### 1. 奢華品牌跨界概念單品棚拍大片
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-001-luxury-brand-concept-product"><img src="assets/cases/nb3-001-luxury-brand-concept-product.webp" alt="奢華品牌跨界概念單品棚拍大片" width="100%"></a><br>
+<strong>1. 奢華品牌跨界概念單品棚拍大片</strong><br>
+<sub><a href="https://x.com/AmirMushich/status/2131158061243105457">@AmirMushich</a> · 按讚：234 · 瀏覽：11,416 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-001-luxury-brand-concept-product"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-![奢華品牌跨界概念單品棚拍大片](assets/cases/nb3-001-luxury-brand-concept-product.webp)
+<details><summary>提示詞</summary>
 
-**提示詞:**
+**可替換變數:** `{{BRAND NAME}}`
 
 ```text
 [BRAND NAME]:
@@ -60,15 +194,16 @@ A seamless, impeccably clean studio cyclorama background in a pure, ultra-light 
 **Bottom Left Corner:** Small, minimalist monochrome gray text describing the invented product. The font style looks like Manrope Regular with very tight tracking (kerning) and balanced line spacing. Example format: "CONCEPT STUDY: [AI inserts invented product name]. MATERIAL: [AI inserts main materials]. SS25."
 ```
 
-- **可替換變數:** `{{BRAND NAME}}`
-- **原作者:** [@AmirMushich](https://x.com/AmirMushich/status/2131158061243105457) · 按讚：234 · 瀏覽：11,416
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-001-luxury-brand-concept-product)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-002-brand-identity-8k-3x3-grid"><img src="assets/cases/nb3-002-brand-identity-8k-3x3-grid.webp" alt="8K 3×3 完整品牌視覺識別與包裝矩陣" width="100%"></a><br>
+<strong>2. 8K 3×3 完整品牌視覺識別與包裝矩陣</strong><br>
+<sub><a href="https://x.com/azed_ai/status/2130711561324945765">@azed_ai</a> · 按讚：216 · 瀏覽：16,772 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-002-brand-identity-8k-3x3-grid"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 2. 8K 3×3 完整品牌視覺識別與包裝矩陣
+<details><summary>提示詞</summary>
 
-![8K 3×3 完整品牌視覺識別與包裝矩陣](assets/cases/nb3-002-brand-identity-8k-3x3-grid.webp)
-
-**提示詞:**
+**可替換變數:** `{{brand name}}`, `{{color1}}`, `{{color2}}`, `{{color3}}`, `{{product 1}}`, `{{product 2}}`, `{{product 3}}`
 
 ```text
 Create a premium, comprehensive brand identity presentation for [brand name], featuring a perfectly structured 3×3 grid of nine equally sized square tiles, each showcasing a distinct application of the same cohesive visual identity. Art-directed like a high-end Behance branding project by a world-class creative agency.
@@ -102,15 +237,16 @@ Professional graphic design combined with ultra-realistic commercial product pho
 No people, no unrelated brand names, no inconsistent logos, no random typography, no distorted packaging, no overlapping tiles, no tile numbers, no watermarks.
 ```
 
-- **可替換變數:** `{{brand name}}`, `{{color1}}`, `{{color2}}`, `{{color3}}`, `{{product 1}}`, `{{product 2}}`, `{{product 3}}`
-- **原作者:** [@azed_ai](https://x.com/azed_ai/status/2130711561324945765) · 按讚：216 · 瀏覽：16,772
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-002-brand-identity-8k-3x3-grid)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-003-liquid-chrome-logo-retexture"><img src="assets/cases/nb3-003-liquid-chrome-logo-retexture.webp" alt="虹彩液態鉻金屬 3D Logo 與物體重塑（JSON）" width="100%"></a><br>
+<strong>3. 虹彩液態鉻金屬 3D Logo 與物體重塑（JSON）</strong><br>
+<sub><a href="https://x.com/egeberkina/status/2131049777466843541">@egeberkina</a> · 按讚：82 · 瀏覽：8,222 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-003-liquid-chrome-logo-retexture"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 3. 虹彩液態鉻金屬 3D Logo 與物體重塑（JSON）
-
-![虹彩液態鉻金屬 3D Logo 與物體重塑（JSON）](assets/cases/nb3-003-liquid-chrome-logo-retexture.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 {
@@ -236,14 +372,14 @@ No people, no unrelated brand names, no inconsistent logos, no random typography
 }
 ```
 
-- **原作者:** [@egeberkina](https://x.com/egeberkina/status/2131049777466843541) · 按讚：82 · 瀏覽：8,222
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-003-liquid-chrome-logo-retexture)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-004-luxury-product-3x3-ad-campaign"><img src="assets/cases/nb3-004-luxury-product-3x3-ad-campaign.webp" alt="3×3 奢華商業產品廣告九宮格（9 種機位創意）" width="100%"></a><br>
+<strong>4. 3×3 奢華商業產品廣告九宮格（9 種機位創意）</strong><br>
+<sub><a href="https://x.com/azed_ai/status/2131387535943495824">@azed_ai</a> · 按讚：58 · 瀏覽：4,141 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-004-luxury-product-3x3-ad-campaign"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 4. 3×3 奢華商業產品廣告九宮格（9 種機位創意）
-
-![3×3 奢華商業產品廣告九宮格（9 種機位創意）](assets/cases/nb3-004-luxury-product-3x3-ad-campaign.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 Create an exceptional high-end commercial advertising campaign presented as a perfectly aligned 3×3 grid of nine equally sized photographic frames within an overall vertical 3:4 aspect ratio.
@@ -321,14 +457,16 @@ Exactly nine distinct photographic frames arranged in three columns and three ro
 No product redesign, no altered branding, no misspelled labels, no distorted geometry, no duplicated compositions, no repeated backgrounds, no identical camera angles, no repeated product placement, no overlapping frames, no additional captions, no frame numbers, no watermarks.
 ```
 
-- **原作者:** [@azed_ai](https://x.com/azed_ai/status/2131387535943495824) · 按讚：58 · 瀏覽：4,141
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-004-luxury-product-3x3-ad-campaign)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-005-packaging-portfolio-3x3-storyboard"><img src="assets/cases/nb3-005-packaging-portfolio-3x3-storyboard.webp" alt="3×3 設計師產品包裝作品集分鏡網格" width="100%"></a><br>
+<strong>5. 3×3 設計師產品包裝作品集分鏡網格</strong><br>
+<sub><a href="https://x.com/firatbilal/status/2130675406177026164">@firatbilal</a> · 按讚：22 · 瀏覽：1,470 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-005-packaging-portfolio-3x3-storyboard"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 5. 3×3 設計師產品包裝作品集分鏡網格
-
-![3×3 設計師產品包裝作品集分鏡網格](assets/cases/nb3-005-packaging-portfolio-3x3-storyboard.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 A clean 3×3 [ratio] storyboard grid with nine equal [ratio] sized panels on [4:5] ratio. 
@@ -372,55 +510,63 @@ OUTPUT:
 A clean 3×3 grid with no borders, no text, no captions and no watermarks.
 ```
 
-- **原作者:** [@firatbilal](https://x.com/firatbilal/status/2130675406177026164) · 按讚：22 · 瀏覽：1,470
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-005-packaging-portfolio-3x3-storyboard)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-006-winter-eyewear-knitwear-campaign"><img src="assets/cases/nb3-006-winter-eyewear-knitwear-campaign.webp" alt="奢華冬季滑雪鏡與針織服飾美妝廣告大片" width="100%"></a><br>
+<strong>6. 奢華冬季滑雪鏡與針織服飾美妝廣告大片</strong><br>
+<sub><a href="https://x.com/Ziha_ai/status/2131595199172551026">@Ziha_ai</a> · 按讚：33 · 瀏覽：841 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-006-winter-eyewear-knitwear-campaign"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 6. 奢華冬季滑雪鏡與針織服飾美妝廣告大片
-
-![奢華冬季滑雪鏡與針織服飾美妝廣告大片](assets/cases/nb3-006-winter-eyewear-knitwear-campaign.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 Create an ultra-realistic luxury winter fashion beauty campaign featuring a young adult woman with fair skin, delicate natural freckles across her cheeks and nose, striking blue eyes, softly defined eyebrows and naturally full pink lips. She wears a light-blue ribbed knitted beanie with the word “Vayen” embroidered prominently in orange cursive lettering across the front. Oversized ski goggles with a sculptural black-and-white frame and reflective purple-tinted lenses rest on top of her beanie. She is dressed in a plush white faux-fur winter jacket with an oversized fluffy collar, partially revealing a matching sky-blue knitted neck warmer. Frame her face in a close-up three-quarter portrait, with her head slightly tilted and her gaze directed straight into the camera. Her lips are gently parted, creating a sophisticated, effortless expression. Soft strands of natural hair peek out around the sides of the beanie. Clean warm-white studio background, soft directional beauty lighting, realistic freckles and skin pores, detailed knitted fibers, premium winter sports fashion advertising, 85mm portrait lens, editorial color grading.
 ```
 
-- **原作者:** [@Ziha_ai](https://x.com/Ziha_ai/status/2131595199172551026) · 按讚：33 · 瀏覽：841
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-006-winter-eyewear-knitwear-campaign)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-007-transparent-cutout-three-studio-shots"><img src="assets/cases/nb3-007-transparent-cutout-three-studio-shots.webp" alt="一鍵透明底去背 + 3 種電商棚拍場景圖" width="100%"></a><br>
+<strong>7. 一鍵透明底去背 + 3 種電商棚拍場景圖</strong><br>
+<sub><a href="https://x.com/TeslaFanNewsX/status/2130353009989234771">@TeslaFanNewsX</a> · 按讚：0 · 瀏覽：48 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-007-transparent-cutout-three-studio-shots"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 7. 一鍵透明底去背 + 3 種電商棚拍場景圖
-
-![一鍵透明底去背 + 3 種電商棚拍場景圖](assets/cases/nb3-007-transparent-cutout-three-studio-shots.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 Cut out my product, transparent background. Then 3 shots: white studio, oak table, window light. Keep the product unchanged.
 ```
 
-- **原作者:** [@TeslaFanNewsX](https://x.com/TeslaFanNewsX/status/2130353009989234771) · 按讚：0 · 瀏覽：48
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-007-transparent-cutout-three-studio-shots)**
+</details>
+</td>
+<td width="50%" valign="top"></td>
+</tr>
+</table>
 
 ### 海報設計與字體排版 (11)
 
-#### 1. 《哈姆雷特》第三幕第一場全文排版海報（4000×6000）
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-008-hamlet-act3-fulltext-poster"><img src="assets/cases/nb3-008-hamlet-act3-fulltext-poster.webp" alt="《哈姆雷特》第三幕第一場全文排版海報（4000×6000）" width="100%"></a><br>
+<strong>1. 《哈姆雷特》第三幕第一場全文排版海報（4000×6000）</strong><br>
+<sub><a href="https://x.com/emollick/status/2131131371724959961">@emollick</a> · 按讚：1,825 · 瀏覽：91,793 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-008-hamlet-act3-fulltext-poster"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-![《哈姆雷特》第三幕第一場全文排版海報（4000×6000）](assets/cases/nb3-008-hamlet-act3-fulltext-poster.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 A stunning poster for Hamlet, made completely out of the text in Act 3 Scene 1, at 4000x6000 resolution.
 ```
 
-- **原作者:** [@emollick](https://x.com/emollick/status/2131131371724959961) · 按讚：1,825 · 瀏覽：91,793
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-008-hamlet-act3-fulltext-poster)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-009-mini-cooper-small-loud-poster"><img src="assets/cases/nb3-009-mini-cooper-small-loud-poster.webp" alt="MINI 汽車廣告海報：長虹玻璃折射 + 巨幅字形遮罩" width="100%"></a><br>
+<strong>2. MINI 汽車廣告海報：長虹玻璃折射 + 巨幅字形遮罩</strong><br>
+<sub><a href="https://x.com/Just_sharon7/status/2130750261769773226">@Just_sharon7</a> · 按讚：377 · 瀏覽：124,835 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-009-mini-cooper-small-loud-poster"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 2. MINI 汽車廣告海報：長虹玻璃折射 + 巨幅字形遮罩
-
-![MINI 汽車廣告海報：長虹玻璃折射 + 巨幅字形遮罩](assets/cases/nb3-009-mini-cooper-small-loud-poster.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 {
@@ -624,14 +770,16 @@ A stunning poster for Hamlet, made completely out of the text in Act 3 Scene 1, 
 }
 ```
 
-- **原作者:** [@Just_sharon7](https://x.com/Just_sharon7/status/2130750261769773226) · 按讚：377 · 瀏覽：124,835
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-009-mini-cooper-small-loud-poster)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-010-retro-polaroid-diptych-poster"><img src="assets/cases/nb3-010-retro-polaroid-diptych-poster.webp" alt="復古手繪拍立得雙聯海報 + 模切貼紙拼貼" width="100%"></a><br>
+<strong>3. 復古手繪拍立得雙聯海報 + 模切貼紙拼貼</strong><br>
+<sub><a href="https://x.com/Just_sharon7/status/2131257991374786854">@Just_sharon7</a> · 按讚：195 · 瀏覽：18,202 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-010-retro-polaroid-diptych-poster"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 3. 復古手繪拍立得雙聯海報 + 模切貼紙拼貼
-
-![復古手繪拍立得雙聯海報 + 模切貼紙拼貼](assets/cases/nb3-010-retro-polaroid-diptych-poster.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 Using the uploaded reference photograph, create a visually captivating retro hand-drawn print edition poster in a vertical 3:4 aspect ratio, combining realistic photography with a nostalgic, colorful, hand-illustrated Polaroid sticker composition.
@@ -772,14 +920,16 @@ Style: Nostalgic, playful, expressive, handcrafted, and collectible.
 Negative prompt: Generic cartoon filters, 3D Pixar rendering, plastic textures, altered facial identity, distorted anatomy, extra fingers, incorrect poses, overcrowded composition, excessive stickers, illegible typography, spelling errors, random text, watermarks, logos, neon backgrounds, heavy gradients, excessive shadows, blurry illustrations, and decorative elements unrelated to the original photograph.
 ```
 
-- **原作者:** [@Just_sharon7](https://x.com/Just_sharon7/status/2131257991374786854) · 按讚：195 · 瀏覽：18,202
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-010-retro-polaroid-diptych-poster)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-011-midcentury-retro-travel-poster"><img src="assets/cases/nb3-011-midcentury-retro-travel-poster.webp" alt="中世紀復古現代幾何日落旅行海報模板" width="100%"></a><br>
+<strong>4. 中世紀復古現代幾何日落旅行海報模板</strong><br>
+<sub><a href="https://x.com/Naiknelofar788/status/2131260492417249537">@Naiknelofar788</a> · 按讚：84 · 瀏覽：6,336 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-011-midcentury-retro-travel-poster"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 4. 中世紀復古現代幾何日落旅行海報模板
+<details><summary>提示詞</summary>
 
-![中世紀復古現代幾何日落旅行海報模板](assets/cases/nb3-011-midcentury-retro-travel-poster.webp)
-
-**提示詞:**
+**可替換變數:** `{{LANDMARK}}`, `{{CITY}}`, `{{COUNTRY}}`, `{{CITY NAME}}`
 
 ```text
 Create a beautiful vertical 9:16 retro-modern travel poster featuring [LANDMARK] in [CITY], [COUNTRY].
@@ -797,15 +947,18 @@ Beautiful colour harmony, striking contrast, minimalist illustration, timeless g
 No mockup, no frame, no watermark. Ensure all text is correctly spelled.
 ```
 
-- **可替換變數:** `{{LANDMARK}}`, `{{CITY}}`, `{{COUNTRY}}`, `{{CITY NAME}}`
-- **原作者:** [@Naiknelofar788](https://x.com/Naiknelofar788/status/2131260492417249537) · 按讚：84 · 瀏覽：6,336
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-011-midcentury-retro-travel-poster)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-012-papercut-diorama-luxury-travel-poster"><img src="assets/cases/nb3-012-papercut-diorama-luxury-travel-poster.webp" alt="手工剪紙微縮地球奢華旅遊海報" width="100%"></a><br>
+<strong>5. 手工剪紙微縮地球奢華旅遊海報</strong><br>
+<sub><a href="https://x.com/Goodmanprotocol/status/2131413068647469110">@Goodmanprotocol</a> · 按讚：72 · 瀏覽：3,578 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-012-papercut-diorama-luxury-travel-poster"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 5. 手工剪紙微縮地球奢華旅遊海報
+<details><summary>提示詞</summary>
 
-![手工剪紙微縮地球奢華旅遊海報](assets/cases/nb3-012-papercut-diorama-luxury-travel-poster.webp)
-
-**提示詞:**
+**可替換變數:** `{{DESTINATION}}`, `{{DESTINATION TAGLINE}}`, `{{DESTINATION TOURISM SLOGAN}}`
 
 ```text
 Create a premium luxury travel poster for {DESTINATION}, designed as an elegant collectible tourism advertisement.
@@ -831,28 +984,31 @@ Visual Style: Premium tourism campaign, luxury editorial design, handcrafted pap
 Overall Feel: A sophisticated, immersive and visually rich collectible travel poster that captures the culture, identity, beauty, and spirit of {DESTINATION}.
 ```
 
-- **可替換變數:** `{{DESTINATION}}`, `{{DESTINATION TAGLINE}}`, `{{DESTINATION TOURISM SLOGAN}}`
-- **原作者:** [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2131413068647469110) · 按讚：72 · 瀏覽：3,578
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-012-papercut-diorama-luxury-travel-poster)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-013-bilingual-swiss-cobalt-scifi-poster"><img src="assets/cases/nb3-013-bilingual-swiss-cobalt-scifi-poster.webp" alt="中英雙語瑞士網格鈷藍科幻藝術海報（精準色碼控制）" width="100%"></a><br>
+<strong>6. 中英雙語瑞士網格鈷藍科幻藝術海報（精準色碼控制）</strong><br>
+<sub><a href="https://x.com/lemomo_ai/status/2130544286194385396">@lemomo_ai</a> · 按讚：45 · 瀏覽：27,474 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-013-bilingual-swiss-cobalt-scifi-poster"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 6. 中英雙語瑞士網格鈷藍科幻藝術海報（精準色碼控制）
-
-![中英雙語瑞士網格鈷藍科幻藝術海報（精準色碼控制）](assets/cases/nb3-013-bilingual-swiss-cobalt-scifi-poster.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 Minimalist sci-fi art poster in the style of a flat painterly animated short: huge empty swimming pool in pure cobalt blue #1F4FBF, a tiny lone figure at the edge, vast negative space, matte gouache texture, soft grain, no outlines. Typography: large centered Chinese title "回到最初的蓝" in elegant thin Song typeface, English subtitle "RETURN TO THE FIRST BLUE" in widely tracked sans-serif caps beneath. Bottom area: a full two-column credits block, Chinese on the left, English on the right, small crisp legible text, film-poster billing style, date "2026.12.09". Strict grid, Swiss layout, two colors only plus off-white #F2EFE6.
 ```
 
-- **原作者:** [@lemomo_ai](https://x.com/lemomo_ai/status/2130544286194385396) · 按讚：45 · 瀏覽：27,474
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-013-bilingual-swiss-cobalt-scifi-poster)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-014-japanese-magazine-depth-masked-city-poster"><img src="assets/cases/nb3-014-japanese-magazine-depth-masked-city-poster.webp" alt="日系旅行雜誌 35mm 街拍 + 景深遮罩巨幅標題海報" width="100%"></a><br>
+<strong>7. 日系旅行雜誌 35mm 街拍 + 景深遮罩巨幅標題海報</strong><br>
+<sub><a href="https://x.com/Goodmanprotocol/status/2130931625492156466">@Goodmanprotocol</a> · 按讚：36 · 瀏覽：3,388 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-014-japanese-magazine-depth-masked-city-poster"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 7. 日系旅行雜誌 35mm 街拍 + 景深遮罩巨幅標題海報
+<details><summary>提示詞</summary>
 
-![日系旅行雜誌 35mm 街拍 + 景深遮罩巨幅標題海報](assets/cases/nb3-014-japanese-magazine-depth-masked-city-poster.webp)
-
-**提示詞:**
+**可替換變數:** `{{CITY}}`
 
 ```text
 Create a cinematic vintage editorial travel poster of [CITY], vertical 2:3 aspect ratio, full bleed, no border.
@@ -900,28 +1056,29 @@ Do not use Tokyo-specific elements in other destinations. Never invent landmarks
 Ensure all typography, local-language text and requested lettering are correctly spelled and accurately rendered.
 ```
 
-- **可替換變數:** `{{CITY}}`
-- **原作者:** [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2130931625492156466) · 按讚：36 · 瀏覽：3,388
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-014-japanese-magazine-depth-masked-city-poster)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-015-optical-illusion-hidden-architecture-word"><img src="assets/cases/nb3-015-optical-illusion-hidden-architecture-word.webp" alt="建築場景視錯覺隱藏文字創意海報" width="100%"></a><br>
+<strong>8. 建築場景視錯覺隱藏文字創意海報</strong><br>
+<sub><a href="https://x.com/nateherk/status/2131085963816251727">@nateherk</a> · 按讚：30 · 瀏覽：4,513 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-015-optical-illusion-hidden-architecture-word"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 8. 建築場景視錯覺隱藏文字創意海報
-
-![建築場景視錯覺隱藏文字創意海報](assets/cases/nb3-015-optical-illusion-hidden-architecture-word.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 make a photo with a hidden word embedded into it, make the word hard to see until you spot it, then you can't unsee it. use the word "X". Choose different fonts and architecture styles, but it shouldn't be something where you look at the image and you immediately can read the word. You really have to look for it, but then it's very clear.
 ```
 
-- **原作者:** [@nateherk](https://x.com/nateherk/status/2131085963816251727) · 按讚：30 · 瀏覽：4,513
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-015-optical-illusion-hidden-architecture-word)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-016-bauhaus-constructivist-code-review-poster"><img src="assets/cases/nb3-016-bauhaus-constructivist-code-review-poster.webp" alt="包浩斯構成主義模組化幾何字體海報" width="100%"></a><br>
+<strong>9. 包浩斯構成主義模組化幾何字體海報</strong><br>
+<sub><a href="https://x.com/fmontes/status/2130836354535678168">@fmontes</a> · 按讚：7 · 瀏覽：1,196 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-016-bauhaus-constructivist-code-review-poster"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 9. 包浩斯構成主義模組化幾何字體海報
-
-![包浩斯構成主義模組化幾何字體海報](assets/cases/nb3-016-bauhaus-constructivist-code-review-poster.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 A 2:3 vertical Bauhaus typographic illustrated poster on warm cream paper with clean margins, where the exact text "I DID NOT APPROVED THIS CODE REVIEW" forms the geometric illustration.
@@ -929,14 +1086,16 @@ Every letter and word is constructed directly from bold modular geometric shapes
 Dynamic, rhythmic composition in strictly flat color blocks of vermilion red, cadmium yellow, cobalt blue, and black, with zero gradients, no shading, and ample cream negative space.
 ```
 
-- **原作者:** [@fmontes](https://x.com/fmontes/status/2130836354535678168) · 按讚：7 · 瀏覽：1,196
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-016-bauhaus-constructivist-code-review-poster)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-048-minimal-hand-drawn-memory-split-poster"><img src="assets/cases/nb3-048-minimal-hand-drawn-memory-split-poster.webp" alt="照片轉極簡手繪記憶上下分屏海報（完整 JSON 提示詞）" width="100%"></a><br>
+<strong>10. 照片轉極簡手繪記憶上下分屏海報（完整 JSON 提示詞）</strong><br>
+<sub><a href="https://x.com/Just_sharon7/status/2132088972541145300">@Just_sharon7</a> · 按讚：239 · 瀏覽：28,186 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-048-minimal-hand-drawn-memory-split-poster"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 10. 照片轉極簡手繪記憶上下分屏海報（完整 JSON 提示詞）
+<details><summary>提示詞</summary>
 
-![照片轉極簡手繪記憶上下分屏海報（完整 JSON 提示詞）](assets/cases/nb3-048-minimal-hand-drawn-memory-split-poster.webp)
-
-**提示詞:**
+**可替換變數:** `{{UPLOAD YOUR PHOTO}}`, `{{LOCATION}}`, `{{YEAR}}`
 
 ```text
 {
@@ -1156,15 +1315,16 @@ Dynamic, rhythmic composition in strictly flat color blocks of vermilion red, ca
 }
 ```
 
-- **可替換變數:** `{{UPLOAD YOUR PHOTO}}`, `{{LOCATION}}`, `{{YEAR}}`
-- **原作者:** [@Just_sharon7](https://x.com/Just_sharon7/status/2132088972541145300) · 按讚：239 · 瀏覽：28,186
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-048-minimal-hand-drawn-memory-split-poster)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-051-vintage-christmas-greeting-card-couple"><img src="assets/cases/nb3-051-vintage-christmas-greeting-card-couple.webp" alt="復古水粉彩鉛手繪聖誕賀卡：雙人照片轉節日插畫海報" width="100%"></a><br>
+<strong>11. 復古水粉彩鉛手繪聖誕賀卡：雙人照片轉節日插畫海報</strong><br>
+<sub><a href="https://x.com/Goodmanprotocol/status/2132390490477896119">@Goodmanprotocol</a> · 按讚：59 · 瀏覽：4,522 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-051-vintage-christmas-greeting-card-couple"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 11. 復古水粉彩鉛手繪聖誕賀卡：雙人照片轉節日插畫海報
-
-![復古水粉彩鉛手繪聖誕賀卡：雙人照片轉節日插畫海報](assets/cases/nb3-051-vintage-christmas-greeting-card-couple.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 Transform the uploaded reference photo into a charming, hand-drawn vintage Christmas greeting-card illustration. Preserve both people's exact facial identities, recognizable features, hairstyles, skin tones, and overall likeness from the uploaded photo.
@@ -1178,16 +1338,22 @@ Use a warm cream paper background, rich Christmas red, forest green, golden yell
 Portrait 4:5 composition. Maintain strong facial resemblance to the uploaded reference. No photorealism, no extra people, no watermark.
 ```
 
-- **原作者:** [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2132390490477896119) · 按讚：59 · 瀏覽：4,522
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-051-vintage-christmas-greeting-card-couple)**
+</details>
+</td>
+<td width="50%" valign="top"></td>
+</tr>
+</table>
 
 ### 商業人像與雜誌大片 (15)
 
-#### 1. 暗調奢華男裝人像大片（酒紅半透明墨鏡 8K）
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-017-lowkey-luxury-burgundy-sunglasses-portrait"><img src="assets/cases/nb3-017-lowkey-luxury-burgundy-sunglasses-portrait.webp" alt="暗調奢華男裝人像大片（酒紅半透明墨鏡 8K）" width="100%"></a><br>
+<strong>1. 暗調奢華男裝人像大片（酒紅半透明墨鏡 8K）</strong><br>
+<sub><a href="https://x.com/rovvmut_/status/2130514411542696435">@rovvmut_</a> · 按讚：150 · 瀏覽：9,785 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-017-lowkey-luxury-burgundy-sunglasses-portrait"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-![暗調奢華男裝人像大片（酒紅半透明墨鏡 8K）](assets/cases/nb3-017-lowkey-luxury-burgundy-sunglasses-portrait.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 Ultra-realistic cinematic fashion portrait of a handsome young man with thick, messy, wavy dark brown hair, a defined jawline, subtle stubble, and a neatly trimmed mustache. He is wearing oversized rectangular dark burgundy sunglasses with translucent red-orange tinted lenses, casting a warm reddish glow across his cheeks. Dressed in a premium black wool blazer layered over a fitted black turtleneck.
@@ -1199,14 +1365,14 @@ Dramatic low-key studio lighting with a soft, warm overhead key light illuminati
 Luxury fashion editorial photography, mysterious and sophisticated aesthetic, cinematic color grading, rich blacks, warm skin tones, high contrast, photorealistic details, sharp facial focus, natural skin imperfections, professional studio photography, 85mm portrait lens, f/2.8, 8K resolution, vertical 3:4 aspect ratio. No text, no watermark, no distracting elements.
 ```
 
-- **原作者:** [@rovvmut_](https://x.com/rovvmut_/status/2130514411542696435) · 按讚：150 · 瀏覽：9,785
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-017-lowkey-luxury-burgundy-sunglasses-portrait)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-018-selective-color-monochrome-eyewear-editorial"><img src="assets/cases/nb3-018-selective-color-monochrome-eyewear-editorial.webp" alt="局部留色黑白眼鏡時尚人像（金黃鏡片）" width="100%"></a><br>
+<strong>2. 局部留色黑白眼鏡時尚人像（金黃鏡片）</strong><br>
+<sub><a href="https://x.com/rovvmut_/status/2131224394257305760">@rovvmut_</a> · 按讚：149 · 瀏覽：7,792 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-018-selective-color-monochrome-eyewear-editorial"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 2. 局部留色黑白眼鏡時尚人像（金黃鏡片）
-
-![局部留色黑白眼鏡時尚人像（金黃鏡片）](assets/cases/nb3-018-selective-color-monochrome-eyewear-editorial.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 Create an ultra-realistic, high-end editorial portrait of a young man with dark messy hair, and a well-groomed beard. He is wearing bold, rectangular black acetate sunglasses with thick angular frames and translucent golden-yellow lenses, allowing his eyes to remain faintly visible through the tinted glass.
@@ -1219,14 +1385,16 @@ Apply a selective-color monochrome effect, rendering the entire photograph in bl
 Negative prompt: Plastic skin, excessive retouching, artificial skin texture, CGI, oversharpening, distorted sunglasses, opaque lenses, exaggerated muscles, smiling, colored skin, colored background, harsh shadows, text, logos, watermark.
 ```
 
-- **原作者:** [@rovvmut_](https://x.com/rovvmut_/status/2131224394257305760) · 按讚：149 · 瀏覽：7,792
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-018-selective-color-monochrome-eyewear-editorial)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-019-monochrome-sports-editorial-typography"><img src="assets/cases/nb3-019-monochrome-sports-editorial-typography.webp" alt="極簡留白黑白運動雜誌人像排版" width="100%"></a><br>
+<strong>3. 極簡留白黑白運動雜誌人像排版</strong><br>
+<sub><a href="https://x.com/RizwanAly07/status/2131362343640830214">@RizwanAly07</a> · 按讚：109 · 瀏覽：1,133 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-019-monochrome-sports-editorial-typography"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 3. 極簡留白黑白運動雜誌人像排版
-
-![極簡留白黑白運動雜誌人像排版](assets/cases/nb3-019-monochrome-sports-editorial-typography.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 Create an ultra-photorealistic, premium black-and-white editorial portrait of Cristiano Ronaldo, with an extremely realistic human appearance and authentic facial details.
@@ -1262,27 +1430,29 @@ STRICT NEGATIVE PROMPT:
 No color, no cartoon, no CGI, no 3D render, no illustration, no painting, no artificial skin, no face distortion, no asymmetrical eyes, no extra facial features, no excessive sharpening, no motion blur, no overexposure, no busy background, no additional people, no watermark, no extra text, no misspelled typography
 ```
 
-- **原作者:** [@RizwanAly07](https://x.com/RizwanAly07/status/2131362343640830214) · 按讚：109 · 瀏覽：1,133
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-019-monochrome-sports-editorial-typography)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-020-vogue-sports-oversized-tennis-racket"><img src="assets/cases/nb3-020-vogue-sports-oversized-tennis-racket.webp" alt="巨型雕塑網球拍高奢運動時尚大片" width="100%"></a><br>
+<strong>4. 巨型雕塑網球拍高奢運動時尚大片</strong><br>
+<sub><a href="https://x.com/AIwithkhan/status/2130676690930262091">@AIwithkhan</a> · 按讚：80 · 瀏覽：9,836 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-020-vogue-sports-oversized-tennis-racket"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 4. 巨型雕塑網球拍高奢運動時尚大片
-
-![巨型雕塑網球拍高奢運動時尚大片](assets/cases/nb3-020-vogue-sports-oversized-tennis-racket.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 A clean high-fashion sports editorial featuring a confident female tennis athlete in an all-white luxury tennis outfit posing with an oversized tennis racket that towers above her like a modern art sculpture. She rests one foot casually on the racket while striking a powerful fashion pose against a seamless white studio backdrop. Behind her, giant bold black typography reading "PASSION" spans the entire background, creating a striking graphic composition. Glossy reflective floor with scattered tennis balls, minimalist luxury aesthetic, cinematic softbox lighting, ultra-sharp details, premium athletic campaign, Vogue-style editorial photography, balanced composition, high contrast, photorealistic
 ```
 
-- **原作者:** [@AIwithkhan](https://x.com/AIwithkhan/status/2130676690930262091) · 按讚：80 · 瀏覽：9,836
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-020-vogue-sports-oversized-tennis-racket)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-021-chocolate-leather-menswear-mocha-studio"><img src="assets/cases/nb3-021-chocolate-leather-menswear-mocha-studio.webp" alt="摩卡色建築影棚巧克力皮衣男裝高奢廣告" width="100%"></a><br>
+<strong>5. 摩卡色建築影棚巧克力皮衣男裝高奢廣告</strong><br>
+<sub><a href="https://x.com/AaqibVx/status/2131287150834676043">@AaqibVx</a> · 按讚：56 · 瀏覽：1,376 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-021-chocolate-leather-menswear-mocha-studio"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 5. 摩卡色建築影棚巧克力皮衣男裝高奢廣告
-
-![摩卡色建築影棚巧克力皮衣男裝高奢廣告](assets/cases/nb3-021-chocolate-leather-menswear-mocha-studio.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 Create an ICONIC, WORLD-CLASS, ultra-photorealistic 8K luxury menswear campaign featuring the EXACT SAME MAN from the reference photograph.
@@ -1365,14 +1535,14 @@ Think of an exclusive international fashion-house campaign rather than an ordina
 FINAL RESULT: An unforgettable, editorial-level luxury menswear photograph that looks like a real international fashion campaign.
 ```
 
-- **原作者:** [@AaqibVx](https://x.com/AaqibVx/status/2131287150834676043) · 按讚：56 · 瀏覽：1,376
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-021-chocolate-leather-menswear-mocha-studio)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-022-1990s-european-street-fashion-vintage-bmw"><img src="assets/cases/nb3-022-1990s-european-street-fashion-vintage-bmw.webp" alt="90 年代歐洲 35mm 膠片復古汽車街頭時尚人像" width="100%"></a><br>
+<strong>6. 90 年代歐洲 35mm 膠片復古汽車街頭時尚人像</strong><br>
+<sub><a href="https://x.com/saniaspeaks_/status/2131605273102127389">@saniaspeaks_</a> · 按讚：46 · 瀏覽：971 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-022-1990s-european-street-fashion-vintage-bmw"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 6. 90 年代歐洲 35mm 膠片復古汽車街頭時尚人像
-
-![90 年代歐洲 35mm 膠片復古汽車街頭時尚人像](assets/cases/nb3-022-1990s-european-street-fashion-vintage-bmw.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 Realistic vintage editorial fashion photograph of a beautiful young European woman casually posing on the front of an old dusty vintage BMW sedan parked on a quiet urban street.
@@ -1394,14 +1564,16 @@ Important: Preserve realistic anatomy, natural hands and feet, accurate leg prop
 Vertical 3:4 portrait composition.
 ```
 
-- **原作者:** [@saniaspeaks_](https://x.com/saniaspeaks_/status/2131605273102127389) · 按讚：46 · 瀏覽：971
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-022-1990s-european-street-fashion-vintage-bmw)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-023-impasto-acrylic-paint-splash-portrait"><img src="assets/cases/nb3-023-impasto-acrylic-paint-splash-portrait.webp" alt="厚塗壓克力飛濺與超寫實人像跨界藝術大片" width="100%"></a><br>
+<strong>7. 厚塗壓克力飛濺與超寫實人像跨界藝術大片</strong><br>
+<sub><a href="https://x.com/Goodmanprotocol/status/2131656905739186543">@Goodmanprotocol</a> · 按讚：39 · 瀏覽：2,860 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-023-impasto-acrylic-paint-splash-portrait"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 7. 厚塗壓克力飛濺與超寫實人像跨界藝術大片
-
-![厚塗壓克力飛濺與超寫實人像跨界藝術大片](assets/cases/nb3-023-impasto-acrylic-paint-splash-portrait.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 Create a hyper-realistic artistic portrait of a beautiful young woman with delicate facial features, natural freckles, glossy lips, and messy voluminous black hair. She wears an oversized outfit covered in thick, vibrant acrylic paint strokes in hot pink, electric blue, yellow, orange, and lime green, with paint dripping naturally across her shoulders and neck. Her hair is also splattered with colorful paint.
@@ -1415,14 +1587,14 @@ Art Style: Fusion of photorealistic fashion photography and bold impasto paintin
 Composition: Vertical 3:4 portrait, close-up to medium framing, subject centered, professional editorial photography, 8K detail, no text, no watermark.
 ```
 
-- **原作者:** [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2131656905739186543) · 按讚：39 · 瀏覽：2,860
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-023-impasto-acrylic-paint-splash-portrait)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-024-rainstorm-fantasy-warrior-black-umbrella"><img src="assets/cases/nb3-024-rainstorm-fantasy-warrior-black-umbrella.webp" alt="暴雨黑傘新中式奇幻女俠電影感人像" width="100%"></a><br>
+<strong>8. 暴雨黑傘新中式奇幻女俠電影感人像</strong><br>
+<sub><a href="https://x.com/Goodmanprotocol/status/2130639669029413253">@Goodmanprotocol</a> · 按讚：39 · 瀏覽：3,597 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-024-rainstorm-fantasy-warrior-black-umbrella"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 8. 暴雨黑傘新中式奇幻女俠電影感人像
-
-![暴雨黑傘新中式奇幻女俠電影感人像](assets/cases/nb3-024-rainstorm-fantasy-warrior-black-umbrella.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 Create an ultra-realistic, cinematic fantasy portrait of a beautiful young East Asian woman dressed in traditional historical warrior-inspired clothing, standing beneath a large traditional black umbrella during a heavy nighttime rainstorm.
@@ -1457,14 +1629,16 @@ Anime, illustration, cartoon, painting, plastic skin, excessive beauty filters, 
 ASPECT RATIO: 3:4
 ```
 
-- **原作者:** [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2130639669029413253) · 按讚：39 · 瀏覽：3,597
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-024-rainstorm-fantasy-warrior-black-umbrella)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-050-paparazzi-night-flash-bridge-portrait"><img src="assets/cases/nb3-050-paparazzi-night-flash-bridge-portrait.webp" alt="35mm 夜間機頂直閃狗仔抓拍：河橋回眸身份鎖定人像" width="100%"></a><br>
+<strong>9. 35mm 夜間機頂直閃狗仔抓拍：河橋回眸身份鎖定人像</strong><br>
+<sub><a href="https://x.com/weiinberg/status/2131745185940083115">@weiinberg</a> · 按讚：106 · 瀏覽：3,643 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-050-paparazzi-night-flash-bridge-portrait"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 9. 35mm 夜間機頂直閃狗仔抓拍：河橋回眸身份鎖定人像
-
-![35mm 夜間機頂直閃狗仔抓拍：河橋回眸身份鎖定人像](assets/cases/nb3-050-paparazzi-night-flash-bridge-portrait.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 Use my uploaded photo as the person. Keep my exact face, facial features, skin tone, hairstyle, hair colour and body type. Do not change my identity, age or ethnicity, and do not beautify or reshape my face.
@@ -1477,14 +1651,14 @@ Mood: relaxed, confident and caught in the moment, looking into the lens, like a
 Outfit, pose and location: Long black wool coat over a cream knit. On a river bridge at night beside an ornate lamp post, back mostly to the camera, turning to look at the lens with one hand lifting the collar. City lights reflected in the water.
 ```
 
-- **原作者:** [@weiinberg](https://x.com/weiinberg/status/2131745185940083115) · 按讚：106 · 瀏覽：3,643
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-050-paparazzi-night-flash-bridge-portrait)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-052-crimson-shirt-teal-wall-editorial"><img src="assets/cases/nb3-052-crimson-shirt-teal-wall-editorial.webp" alt="緋紅立領襯衫 × 青綠質感牆面黃金斜陽撞色雜誌肖像" width="100%"></a><br>
+<strong>10. 緋紅立領襯衫 × 青綠質感牆面黃金斜陽撞色雜誌肖像</strong><br>
+<sub><a href="https://x.com/Fujimoto_hina/status/2132402041624687005">@Fujimoto_hina</a> · 按讚：59 · 瀏覽：1,597 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-052-crimson-shirt-teal-wall-editorial"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 10. 緋紅立領襯衫 × 青綠質感牆面黃金斜陽撞色雜誌肖像
-
-![緋紅立領襯衫 × 青綠質感牆面黃金斜陽撞色雜誌肖像](assets/cases/nb3-052-crimson-shirt-teal-wall-editorial.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 Create an ultra-realistic, vibrant editorial portrait of a handsome young man with dark messy hair, a well-groomed beard and glasses. He is wearing a saturated crimson red button-up shirt with a mandarin collar, slightly unbuttoned at the neckline, and a classic Casio rectangular digital wristwatch with an electric cobalt blue resin strap.
@@ -1500,14 +1674,16 @@ Use the uploaded reference image to preserve the exact facial identity, facial p
 Negative prompt: Plastic skin, excessive retouching, artificial facial features, CGI, glossy skin, exaggerated muscles, distorted hands, extra fingers, black and white, desaturated colors, dull colors, flat lighting, excessive sharpness, oversaturated skin tone, watermark.
 ```
 
-- **原作者:** [@Fujimoto_hina](https://x.com/Fujimoto_hina/status/2132402041624687005) · 按讚：59 · 瀏覽：1,597
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-052-crimson-shirt-teal-wall-editorial)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-053-midnight-blue-studio-fashion-editorial"><img src="assets/cases/nb3-053-midnight-blue-studio-fashion-editorial.webp" alt="午夜藍攝影棚奢華丹寧街頭時尚雜誌大片（6段結構化提示詞）" width="100%"></a><br>
+<strong>11. 午夜藍攝影棚奢華丹寧街頭時尚雜誌大片（6段結構化提示詞）</strong><br>
+<sub><a href="https://x.com/AaqibVx/status/2132476973004042334">@AaqibVx</a> · 按讚：56 · 瀏覽：1,392 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-053-midnight-blue-studio-fashion-editorial"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 11. 午夜藍攝影棚奢華丹寧街頭時尚雜誌大片（6段結構化提示詞）
-
-![午夜藍攝影棚奢華丹寧街頭時尚雜誌大片（6段結構化提示詞）](assets/cases/nb3-053-midnight-blue-studio-fashion-editorial.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 Create an extraordinary, ultra-photorealistic luxury fashion editorial photograph featuring a beautiful adult female fashion model. The image should look like a genuine photograph captured for an internationally renowned fashion magazine, not AI-generated artwork.
@@ -1548,40 +1724,42 @@ Ultra-photorealistic 8K editorial photography, premium international fashion adv
 **FORMAT:** Vertical 9:16 luxury fashion wallpaper. The final result must look like an actual high-budget professional fashion photoshoot.
 ```
 
-- **原作者:** [@AaqibVx](https://x.com/AaqibVx/status/2132476973004042334) · 按讚：56 · 瀏覽：1,392
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-053-midnight-blue-studio-fashion-editorial)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-054-white-studio-windblown-fashion-portrait"><img src="assets/cases/nb3-054-white-studio-windblown-fashion-portrait.webp" alt="極簡白棚風吹碎髮全黑亮片時尚肖像（1:1 身份保持）" width="100%"></a><br>
+<strong>12. 極簡白棚風吹碎髮全黑亮片時尚肖像（1:1 身份保持）</strong><br>
+<sub><a href="https://x.com/oye_samia/status/2132422852947349514">@oye_samia</a> · 按讚：56 · 瀏覽：1,145 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-054-white-studio-windblown-fashion-portrait"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 12. 極簡白棚風吹碎髮全黑亮片時尚肖像（1:1 身份保持）
-
-![極簡白棚風吹碎髮全黑亮片時尚肖像（1:1 身份保持）](assets/cases/nb3-054-white-studio-windblown-fashion-portrait.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 Strictly preserve appearance 1:1 — face, features, proportions, skin texture. Cinematic effect. Straight long hair, makeup: glowing skin, contouring, lips in a dusty rose shade. Camera almost close to the face, 85mm, shallow depth of field. Hair styled in a multi-layered cascade, ends turned inward, hair chaotically flying across the face and partially covering one eye. She stands in profile, hands hidden behind her back, looking at the camera. She is wearing a shortened black woolen jacket with accent shoulders and a black sequined pencil skirt. Gaze tender, lively, not posing. Cute half-smile. Focus only on the eyes and lip line, the rest dissolves in soft grain. Background white studio. Atmosphere strange, intimate and cinematic. Hard directional light, glossy fashion photography. Canon EOS R5, 85mm, F/2.0, ISO 100, Ultra HD, editorial retouch, realistic skin, no AI artifacts. Aspect ratio 4:5.
 ```
 
-- **原作者:** [@oye_samia](https://x.com/oye_samia/status/2132422852947349514) · 按讚：56 · 瀏覽：1,145
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-054-white-studio-windblown-fashion-portrait)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-055-dark-academia-burgundy-door-portrait"><img src="assets/cases/nb3-055-dark-academia-burgundy-door-portrait.webp" alt="暗黑學院歐式街拍：黑色皮夾克與深酒紅雕花木門男裝肖像" width="100%"></a><br>
+<strong>13. 暗黑學院歐式街拍：黑色皮夾克與深酒紅雕花木門男裝肖像</strong><br>
+<sub><a href="https://x.com/pictsbyai/status/2132389630251270152">@pictsbyai</a> · 按讚：56 · 瀏覽：1,088 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-055-dark-academia-burgundy-door-portrait"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 13. 暗黑學院歐式街拍：黑色皮夾克與深酒紅雕花木門男裝肖像
-
-![暗黑學院歐式街拍：黑色皮夾克與深酒紅雕花木門男裝肖像](assets/cases/nb3-055-dark-academia-burgundy-door-portrait.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 A medium editorial portrait of a young adult male centered and angled at a 45-degree turn, wearing an all-black outfit of an oversized jet-black leather bomber jacket, chunky ribbed turtleneck, leather gloves, pleated trousers, and thin dark-rimmed glasses. His medium-short dark brown hair reaches mid-ear and nape in a textured swept-back side-part cut slightly left of center, showing natural waves, a satin finish, and minor flyaways. With a serious, posed expression, neutral closed lips, and eyes gazing off-camera to the right, he raises his gloved left hand to lightly grip the turtleneck collar while tucking his gloved right hand into his trouser pocket. He stands outdoors against a pristine, ornate deep burgundy wooden double door with warm crimson undertones, smooth satin-painted vertical paneling, carved architectural moldings, and vintage antique brass handles along the lower edges. Soft, moderately directional daylight from the front-left illuminates the scene with medium contrast and ambient fill, casting short, soft-edged deep black shadows into the clothing folds and door moldings while catching subtle highlights on the leather sleeves, right cheek, glasses, and brass hardware. The warm, moody, high-contrast palette of jet black, deep burgundy, warm beige skin, and antique brass evokes a sophisticated dark academia and European street-style aesthetic. Captured straight-on as a tack-sharp digital photograph on an 85mm lens at f/2.8 with shallow depth of field, subtle warm film grain, and a faint vintage cursive watermark angled along the lower jacket edge, framed in a 3:4 vertical portrait aspect ratio.
 ```
 
-- **原作者:** [@pictsbyai](https://x.com/pictsbyai/status/2132389630251270152) · 按讚：56 · 瀏覽：1,088
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-055-dark-academia-burgundy-door-portrait)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-057-siheyuan-courtyard-floral-cheongsam-portrait"><img src="assets/cases/nb3-057-siheyuan-courtyard-floral-cheongsam-portrait.webp" alt="傳統四合院雕花遊廊淡黃碎花旗袍 35mm 自然光人像" width="100%"></a><br>
+<strong>14. 傳統四合院雕花遊廊淡黃碎花旗袍 35mm 自然光人像</strong><br>
+<sub><a href="https://x.com/tealdog2/status/2132879190844465492">@tealdog2</a> · 按讚：32 · 瀏覽：881 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-057-siheyuan-courtyard-floral-cheongsam-portrait"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 14. 傳統四合院雕花遊廊淡黃碎花旗袍 35mm 自然光人像
-
-![傳統四合院雕花遊廊淡黃碎花旗袍 35mm 自然光人像](assets/cases/nb3-057-siheyuan-courtyard-floral-cheongsam-portrait.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 A professional studio photograph of a young woman with long brown hair, pale skin tone, standing gracefully,  three quarters body shot against a traditional Siheyuan courtyard veranda, raised wooden deck edge.
@@ -1602,29 +1780,37 @@ sharp focus, natural skin texture,
 not illustration, not anime, not 3D rendering, no AI skin. No distorted anatomy
 ```
 
-- **原作者:** [@tealdog2](https://x.com/tealdog2/status/2132879190844465492) · 按讚：32 · 瀏覽：881
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-057-siheyuan-courtyard-floral-cheongsam-portrait)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-058-vintage-flash-four-women-living-room"><img src="assets/cases/nb3-058-vintage-flash-four-women-living-room.webp" alt="90s 復古膠片直閃多人合拍：客廳四位女性精準服飾與表情控制" width="100%"></a><br>
+<strong>15. 90s 復古膠片直閃多人合拍：客廳四位女性精準服飾與表情控制</strong><br>
+<sub><a href="https://x.com/bri_guy_ai/status/2132895125827092833">@bri_guy_ai</a> · 按讚：31 · 瀏覽：1,352 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-058-vintage-flash-four-women-living-room"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 15. 90s 復古膠片直閃多人合拍：客廳四位女性精準服飾與表情控制
-
-![90s 復古膠片直閃多人合拍：客廳四位女性精準服飾與表情控制](assets/cases/nb3-058-vintage-flash-four-women-living-room.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 a medium shot of four women in an indoor setting with a vintage style, captured in a flash photograph with noticeable grain. in the foreground, a young woman with curly brown hair rests her cheek on her hand, looking directly at the camera. she wears a thick, brown faux fur coat over a dark green turtleneck sweater, with a gold chain necklace visible. behind her, three older women pose solemnly. to the left, a woman wearing thin, rectangular glasses, a high collared off white knit sweater, and subtle earrings leans slightly forward. in the center, a woman with short, dark brown hair stands tall, wearing a black turtleneck under a dark vest with ornate, colorful floral embroidery and gold jewelry. to the right, a woman with blonde hair, styled in a bob, wears a black lace top with long sleeves, a gold pendant necklace, and large gold hoop earrings. they are seated in a living room with warm toned decor, featuring a brown leather armchair in the bottom left, patterned pillows, a grandfather clock, and a framed painting on the wall behind them.
 ```
 
-- **原作者:** [@bri_guy_ai](https://x.com/bri_guy_ai/status/2132895125827092833) · 按讚：31 · 瀏覽：1,352
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-058-vintage-flash-four-women-living-room)**
+</details>
+</td>
+<td width="50%" valign="top"></td>
+</tr>
+</table>
 
 ### 遊戲美術、二次元與 Live2D (8)
 
-#### 1. 透明底 3×3 像素鳥動畫精靈表 + 同步音訊頻譜圖
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-025-transparent-pixel-cardinal-sprite-spectrogram"><img src="assets/cases/nb3-025-transparent-pixel-cardinal-sprite-spectrogram.webp" alt="透明底 3×3 像素鳥動畫精靈表 + 同步音訊頻譜圖" width="100%"></a><br>
+<strong>1. 透明底 3×3 像素鳥動畫精靈表 + 同步音訊頻譜圖</strong><br>
+<sub><a href="https://x.com/fofrAI/status/2130742061485711704">@fofrAI</a> · 按讚：4,931 · 瀏覽：486,530 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-025-transparent-pixel-cardinal-sprite-spectrogram"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-![透明底 3×3 像素鳥動畫精靈表 + 同步音訊頻譜圖](assets/cases/nb3-025-transparent-pixel-cardinal-sprite-spectrogram.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 Isolated on a transparent background with a true transparent alpha channel (no white background, no checkerboard pattern, no solid backdrop behind the sprites). Create a single 3:4 vertical composite image containing two tightly synchronized zones:
@@ -1659,14 +1845,14 @@ STRICT PROHIBITIONS FOR THE SPECTROGRAM AND SEAM:
 NO axes, NO L-shaped border lines, NO tick marks, NO gridlines, NO baseline bar, NO horizontal border or divider line between the sprite zone and the spectrogram, NO panel dividers, NO text labels, NO frequency or time captions, NO colorbar, NO waveform line, and NO musical note icons anywhere inside the spectrogram.
 ```
 
-- **原作者:** [@fofrAI](https://x.com/fofrAI/status/2130742061485711704) · 按讚：4,931 · 瀏覽：486,530
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-025-transparent-pixel-cardinal-sprite-spectrogram)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-026-sleeping-stone-tortoise-overhead-rpg-map"><img src="assets/cases/nb3-026-sleeping-stone-tortoise-overhead-rpg-map.webp" alt="沉睡巨龜背上的 90° 俯視角 2D 像素 RPG 城鎮地圖" width="100%"></a><br>
+<strong>2. 沉睡巨龜背上的 90° 俯視角 2D 像素 RPG 城鎮地圖</strong><br>
+<sub><a href="https://x.com/javilopen/status/2130688817254355291">@javilopen</a> · 按讚：144 · 瀏覽：10,750 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-026-sleeping-stone-tortoise-overhead-rpg-map"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 2. 沉睡巨龜背上的 90° 俯視角 2D 像素 RPG 城鎮地圖
-
-![沉睡巨龜背上的 90° 俯視角 2D 像素 RPG 城鎮地圖](assets/cases/nb3-026-sleeping-stone-tortoise-overhead-rpg-map.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 Epic RPG hero in wonder world adventure. The map is super complex: an entire hand-crafted fantasy town built across the back of a colossal sleeping stone tortoise, seen **directly from above in a true 90-degree overhead view**. Its moss-covered head emerges from the northern wall, its four feet form rocky headlands, and its tail carries the southern road across a narrow sea channel. The cracks between the plates of its shell have become canals, stairways, cellar entrances, and garden paths. At first glance, the image reads as a playable RPG map. Look closer and you can follow a stolen pie, find the key to a locked observatory, and work out why the water in one canal is running uphill.
@@ -1697,53 +1883,57 @@ Epic RPG hero in wonder world adventure. The map is super complex: an entire han
 **The southwestern inn and orchard.** Build **“THE SLEEPING GIANT”** around an open courtyard, with burgundy roof tiles, cream plaster, dark oak beams, and a circular sign showing a tortoise asleep under a crescent moon. Cut away one section of roof to reveal a common room: a long scarred table, mismatched stools, a tiled hearth, a kettle on a hook, a spilled tankard, and a traveler asleep over a half-finished game of cards. In the courtyard, place a copper bath steaming gently beside a stack of split logs. Behind the inn, plant crooked apple trees in uneven rows. Give each tree a different silhouette.
 ```
 
-- **原作者:** [@javilopen](https://x.com/javilopen/status/2130688817254355291) · 按讚：144 · 瀏覽：10,750
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-026-sleeping-stone-tortoise-overhead-rpg-map)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-027-point-and-click-adventure-pixel-background"><img src="assets/cases/nb3-027-point-and-click-adventure-pixel-background.webp" alt="經典點擊式冒險遊戲復古像素風場景背景" width="100%"></a><br>
+<strong>3. 經典點擊式冒險遊戲復古像素風場景背景</strong><br>
+<sub><a href="https://x.com/javilopen/status/2130805762167644368">@javilopen</a> · 按讚：207 · 瀏覽：12,570 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-027-point-and-click-adventure-pixel-background"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 3. 經典點擊式冒險遊戲復古像素風場景背景
-
-![經典點擊式冒險遊戲復古像素風場景背景](assets/cases/nb3-027-point-and-click-adventure-pixel-background.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 A background in the style of a classic point-and-click adventure game like Indiana Jones and the Fate of Atlantis. Background only, no people or text. Pixel-perfect retro pixel art.
 ```
 
-- **原作者:** [@javilopen](https://x.com/javilopen/status/2130805762167644368) · 按讚：207 · 瀏覽：12,570
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-027-point-and-click-adventure-pixel-background)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-028-vintage-cel-animation-moth-tailor"><img src="assets/cases/nb3-028-vintage-cel-animation-moth-tailor.webp" alt="復古賽璐珞動畫幀：戴眼鏡的飛蛾裁縫與甲蟲新娘" width="100%"></a><br>
+<strong>4. 復古賽璐珞動畫幀：戴眼鏡的飛蛾裁縫與甲蟲新娘</strong><br>
+<sub><a href="https://x.com/Diplomeme/status/2131321772717006900">@Diplomeme</a> · 按讚：125 · 瀏覽：5,787 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-028-vintage-cel-animation-moth-tailor"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 4. 復古賽璐珞動畫幀：戴眼鏡的飛蛾裁縫與甲蟲新娘
-
-![復古賽璐珞動畫幀：戴眼鏡的飛蛾裁縫與甲蟲新娘](assets/cases/nb3-028-vintage-cel-animation-moth-tailor.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 Retro cel animation style, a bespectacled moth tailor caught nibbling the crescent-shaped hem of a velvet cape in a moonlit fitting room with a beetle bride waiting on a pincushion, hand-painted background, visible cel lines, muted plum and sage green palette, soft grain, gentle lighting, expressive character design, vintage animation frame aesthetic
 ```
 
-- **原作者:** [@Diplomeme](https://x.com/Diplomeme/status/2131321772717006900) · 按讚：125 · 瀏覽：5,787
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-028-vintage-cel-animation-moth-tailor)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-029-vintage-cmyk-screenprint-lighthouse"><img src="assets/cases/nb3-029-vintage-cmyk-screenprint-lighthouse.webp" alt="1970 年代復古 CMYK 網點絲網印刷燈塔插畫" width="100%"></a><br>
+<strong>5. 1970 年代復古 CMYK 網點絲網印刷燈塔插畫</strong><br>
+<sub><a href="https://x.com/hakmgpt/status/2130184563087347898">@hakmgpt</a> · 按讚：139 · 瀏覽：9,348 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-029-vintage-cmyk-screenprint-lighthouse"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 5. 1970 年代復古 CMYK 網點絲網印刷燈塔插畫
-
-![1970 年代復古 CMYK 網點絲網印刷燈塔插畫](assets/cases/nb3-029-vintage-cmyk-screenprint-lighthouse.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 A spectacular vintage screen-print illustration of a tall colorful lighthouse standing alone on a dark rocky island in a vast nighttime ocean. The lighthouse has geometric blocks of cream, hot pink, yellow and cobalt blue, with a dark blue roof. Its powerful yellow beam sweeps across the sky in a huge curved arc. Deep blue ocean with stylized white waves fills the bottom of the image. Dense halftone dots cover every surface, with rough paper texture and imperfect ink registration. Limited retro CMYK palette, flat graphic shapes, 1970s children's storybook screen-print aesthetic, mysterious and magical atmosphere, no text, 16:9.
 ```
 
-- **原作者:** [@hakmgpt](https://x.com/hakmgpt/status/2130184563087347898) · 按讚：139 · 瀏覽：9,348
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-029-vintage-cmyk-screenprint-lighthouse)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-030-collectors-guide-character-breakdown-poster"><img src="assets/cases/nb3-030-collectors-guide-character-breakdown-poster.webp" alt="遊戲典藏指南級角色與戰術裝備拆解設定海報（JSON）" width="100%"></a><br>
+<strong>6. 遊戲典藏指南級角色與戰術裝備拆解設定海報（JSON）</strong><br>
+<sub><a href="https://x.com/craftian_keskin/status/2130381902729331107">@craftian_keskin</a> · 按讚：18 · 瀏覽：4,634 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-030-collectors-guide-character-breakdown-poster"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 6. 遊戲典藏指南級角色與戰術裝備拆解設定海報（JSON）
-
-![遊戲典藏指南級角色與戰術裝備拆解設定海報（JSON）](assets/cases/nb3-030-collectors-guide-character-breakdown-poster.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 {
@@ -1771,14 +1961,18 @@ A spectacular vintage screen-print illustration of a tall colorful lighthouse st
 }
 ```
 
-- **原作者:** [@craftian_keskin](https://x.com/craftian_keskin/status/2130381902729331107) · 按讚：18 · 瀏覽：4,634
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-030-collectors-guide-character-breakdown-poster)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-031-boutique-3d-collectible-manga-sculptures"><img src="assets/cases/nb3-031-boutique-3d-collectible-manga-sculptures.webp" alt="2×2 博物館級限量 3D 動漫潮玩雕塑系列" width="100%"></a><br>
+<strong>7. 2×2 博物館級限量 3D 動漫潮玩雕塑系列</strong><br>
+<sub><a href="https://x.com/Gdgtify/status/2131230493089694150">@Gdgtify</a> · 按讚：8 · 瀏覽：464 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-031-boutique-3d-collectible-manga-sculptures"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 7. 2×2 博物館級限量 3D 動漫潮玩雕塑系列
+<details><summary>提示詞</summary>
 
-![2×2 博物館級限量 3D 動漫潮玩雕塑系列](assets/cases/nb3-031-boutique-3d-collectible-manga-sculptures.webp)
-
-**提示詞:**
+**可替換變數:** `{{TOPIC / DOMAIN / CATEGORY / CONCEPT}}`
 
 ```text
 2x2 grid, 16:9, do this for 4 shinigami mangas: BOUTIQUE_OBJECT_SOLVE:
@@ -1816,30 +2010,34 @@ OUTPUT:
 Solve for the most inevitable boutique 3D collectible series for the input topic.
 ```
 
-- **可替換變數:** `{{TOPIC / DOMAIN / CATEGORY / CONCEPT}}`
-- **原作者:** [@Gdgtify](https://x.com/Gdgtify/status/2131230493089694150) · 按讚：8 · 瀏覽：464
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-031-boutique-3d-collectible-manga-sculptures)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-032-2d-concept-painting-to-3d-animal-totem"><img src="assets/cases/nb3-032-2d-concept-painting-to-3d-animal-totem.webp" alt="2D 概念手繪一鍵轉超寫實 3D 動物圖騰雕塑" width="100%"></a><br>
+<strong>8. 2D 概念手繪一鍵轉超寫實 3D 動物圖騰雕塑</strong><br>
+<sub><a href="https://x.com/NateGio/status/2131187482423107717">@NateGio</a> · 按讚：4 · 瀏覽：191 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-032-2d-concept-painting-to-3d-animal-totem"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 8. 2D 概念手繪一鍵轉超寫實 3D 動物圖騰雕塑
-
-![2D 概念手繪一鍵轉超寫實 3D 動物圖騰雕塑](assets/cases/nb3-032-2d-concept-painting-to-3d-animal-totem.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 Generate these animals in 3D render hyper realistic. From bottom to top: bee and whale / monkey, leopard, cow / turtle / orca, pig / chicken, squirrel, tiger, salmon / head: rhino, dolphin, elephant.
 ```
 
-- **原作者:** [@NateGio](https://x.com/NateGio/status/2131187482423107717) · 按讚：4 · 瀏覽：191
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-032-2d-concept-painting-to-3d-animal-totem)**
+</details>
+</td>
+</tr>
+</table>
 
 ### UI 介面、資訊圖與圖表 (4)
 
-#### 1. 微積分導數（瞬時變化率）數學教學資訊圖
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-033-calculus-derivative-math-infographic"><img src="assets/cases/nb3-033-calculus-derivative-math-infographic.webp" alt="微積分導數（瞬時變化率）數學教學資訊圖" width="100%"></a><br>
+<strong>1. 微積分導數（瞬時變化率）數學教學資訊圖</strong><br>
+<sub><a href="https://x.com/hqmank/status/2130494154224570380">@hqmank</a> · 按讚：22 · 瀏覽：2,481 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-033-calculus-derivative-math-infographic"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-![微積分導數（瞬時變化率）數學教學資訊圖](assets/cases/nb3-033-calculus-derivative-math-infographic.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 Please create a mathematical visualization infographic about "The Derivative as the Instantaneous Rate of Change."
@@ -1855,28 +2053,31 @@ Incorporate rounded-corner cards, thin borders, numbered labels, hand-drawn arro
 The overall design should be aesthetically pleasing, balanced, and academic, allowing the viewer to grasp the structure of the concept and why it works at a glance.
 ```
 
-- **原作者:** [@hqmank](https://x.com/hqmank/status/2130494154224570380) · 按讚：22 · 瀏覽：2,481
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-033-calculus-derivative-math-infographic)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-034-ar-culinary-spatial-ui-flavor-radar"><img src="assets/cases/nb3-034-ar-culinary-spatial-ui-flavor-radar.webp" alt="AR 美食解構 + 毛玻璃空間 UI 風味雷達圖" width="100%"></a><br>
+<strong>2. AR 美食解構 + 毛玻璃空間 UI 風味雷達圖</strong><br>
+<sub><a href="https://x.com/Gdgtify/status/2131405647035990087">@Gdgtify</a> · 按讚：7 · 瀏覽：378 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-034-ar-culinary-spatial-ui-flavor-radar"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 2. AR 美食解構 + 毛玻璃空間 UI 風味雷達圖
+<details><summary>提示詞</summary>
 
-![AR 美食解構 + 毛玻璃空間 UI 風味雷達圖](assets/cases/nb3-034-ar-culinary-spatial-ui-flavor-radar.webp)
-
-**提示詞:**
+**可替換變數:** `{{DISH_NAME}}`
 
 ```text
 2x2 grid, do this for 4 famous asian meals  scene: "AR Culinary Deconstruction" target_variable: "$DISH_NAME" environment: "Clean white studio, soft overhead softbox" physical_layer:   base: "Textured dark slate + clean white plate"   food: "Semantic inference: Separate primary ingredients of $ DISH_NAME"   actor: "1/12 scale plastic country of origin chef action figure posing with tools"   prop: "Background Menu box displaying completed $ DISH_NAME" digital_layer:   ui_type: "Frosted glass spatial UI cards"   ui_content: "Semantic inference: Flavor radar chart for $ DISH_NAME"   fx: "Floating flat graphic steam and herbs"
 ```
 
-- **可替換變數:** `{{DISH_NAME}}`
-- **原作者:** [@Gdgtify](https://x.com/Gdgtify/status/2131405647035990087) · 按讚：7 · 瀏覽：378
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-034-ar-culinary-spatial-ui-flavor-radar)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-035-radial-editorial-atlas-infographic"><img src="assets/cases/nb3-035-radial-editorial-atlas-infographic.webp" alt="無遮擋引線全球議題放射狀編輯地圖資訊圖" width="100%"></a><br>
+<strong>3. 無遮擋引線全球議題放射狀編輯地圖資訊圖</strong><br>
+<sub><a href="https://x.com/Gdgtify/status/2131140398840234369">@Gdgtify</a> · 按讚：3 · 瀏覽：250 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-035-radial-editorial-atlas-infographic"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 3. 無遮擋引線全球議題放射狀編輯地圖資訊圖
-
-![無遮擋引線全球議題放射狀編輯地圖資訊圖](assets/cases/nb3-035-radial-editorial-atlas-infographic.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 AI picks a hot button issue about AI: INPUT ::=
@@ -1911,29 +2112,34 @@ OUTPUT ::
 clean radial editorial atlas with readable callout routing
 ```
 
-- **原作者:** [@Gdgtify](https://x.com/Gdgtify/status/2131140398840234369) · 按讚：3 · 瀏覽：250
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-035-radial-editorial-atlas-infographic)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-036-medical-neuroscience-nociceptive-diagram"><img src="assets/cases/nb3-036-medical-neuroscience-nociceptive-diagram.webp" alt="醫學神經科學教學圖解：痛覺訊號中樞調控通路" width="100%"></a><br>
+<strong>4. 醫學神經科學教學圖解：痛覺訊號中樞調控通路</strong><br>
+<sub><a href="https://x.com/yourdoc99/status/2131665357404512641">@yourdoc99</a> · 按讚：3 · 瀏覽：99 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-036-medical-neuroscience-nociceptive-diagram"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 4. 醫學神經科學教學圖解：痛覺訊號中樞調控通路
-
-![醫學神經科學教學圖解：痛覺訊號中樞調控通路](assets/cases/nb3-036-medical-neuroscience-nociceptive-diagram.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 I want you to wow me by creating an image with a realistic portrayal of nociceptive information from the tissues being modified by central signaling
 ```
 
-- **原作者:** [@yourdoc99](https://x.com/yourdoc99/status/2131665357404512641) · 按讚：3 · 瀏覽：99
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-036-medical-neuroscience-nociceptive-diagram)**
+</details>
+</td>
+</tr>
+</table>
 
 ### 角色一致性與多視角三視圖 (5)
 
-#### 1. JSON 風格鎖定生成 6 視角 UGC 角色三視圖設定卡
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-037-ugc-character-6view-turnaround-json"><img src="assets/cases/nb3-037-ugc-character-6view-turnaround-json.webp" alt="JSON 風格鎖定生成 6 視角 UGC 角色三視圖設定卡" width="100%"></a><br>
+<strong>1. JSON 風格鎖定生成 6 視角 UGC 角色三視圖設定卡</strong><br>
+<sub><a href="https://x.com/DeRonin_/status/2130638571602116904">@DeRonin_</a> · 按讚：291 · 瀏覽：20,595 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-037-ugc-character-6view-turnaround-json"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-![JSON 風格鎖定生成 6 視角 UGC 角色三視圖設定卡](assets/cases/nb3-037-ugc-character-6view-turnaround-json.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 Read the attached character.json and use new_character only. Create a character turnaround sheet as ONE image, 4:3, two rows, three columns, equal spacing, nothing else in the frame.
@@ -1949,14 +2155,14 @@ Camera: 85mm, eye level for the top row, slightly above chest level for the bott
 Apply the style object's palette and wardrobe hex codes exactly. No text, no labels, no watermark, no props.
 ```
 
-- **原作者:** [@DeRonin_](https://x.com/DeRonin_/status/2130638571602116904) · 按讚：291 · 瀏覽：20,595
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-037-ugc-character-6view-turnaround-json)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-038-five-frame-sunset-storyboard-series"><img src="assets/cases/nb3-038-five-frame-sunset-storyboard-series.webp" alt="9:16 豎屏五聯畫日落電影分鏡（同一角色高度一致）" width="100%"></a><br>
+<strong>2. 9:16 豎屏五聯畫日落電影分鏡（同一角色高度一致）</strong><br>
+<sub><a href="https://x.com/harboriis/status/2130532836033851774">@harboriis</a> · 按讚：50 · 瀏覽：1,775 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-038-five-frame-sunset-storyboard-series"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 2. 9:16 豎屏五聯畫日落電影分鏡（同一角色高度一致）
-
-![9:16 豎屏五聯畫日落電影分鏡（同一角色高度一致）](assets/cases/nb3-038-five-frame-sunset-storyboard-series.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 CINEMATIC SUNSET PORTRAIT PHOTO SERIES | 9:16 VERTICAL
@@ -1984,14 +2190,16 @@ Overall Mood: Nostalgic, melancholic, intimate, youthful, and poetic. A quiet co
 Ultra-photorealistic, cinematic color grading, natural imperfections, realistic photography, 9:16 vertical aspect ratio, high detail.
 ```
 
-- **原作者:** [@harboriis](https://x.com/harboriis/status/2130532836033851774) · 按讚：50 · 瀏覽：1,775
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-038-five-frame-sunset-storyboard-series)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-039-everyday-adventures-4x4-doodle-collage"><img src="assets/cases/nb3-039-everyday-adventures-4x4-doodle-collage.webp" alt="4×4 一致人物「日常冒險一年」實拍 + 手繪塗鴉拼圖" width="100%"></a><br>
+<strong>3. 4×4 一致人物「日常冒險一年」實拍 + 手繪塗鴉拼圖</strong><br>
+<sub><a href="https://x.com/MrDasCreates/status/2131420104349102398">@MrDasCreates</a> · 按讚：27 · 瀏覽：890 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-039-everyday-adventures-4x4-doodle-collage"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 3. 4×4 一致人物「日常冒險一年」實拍 + 手繪塗鴉拼圖
-
-![4×4 一致人物「日常冒險一年」實拍 + 手繪塗鴉拼圖](assets/cases/nb3-039-everyday-adventures-4x4-doodle-collage.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 Create a photorealistic 4×4 collage featuring the same woman from the reference image, preserving her exact facial features, hairstyle, skin tone, and identity in every panel. Use a top-down flat-lay perspective on a soft white textured background, with playful hand-drawn black doodles interacting with her poses.
@@ -2016,42 +2224,52 @@ Overall Style: Ultra-realistic lifestyle photography, minimalist white aesthetic
 Important: Keep the exact same woman and facial identity across all sixteen panels. Each scene must have a different outfit and pose, with realistic anatomy, natural skin texture, and photorealistic details. No cartoon or anime styling.
 ```
 
-- **原作者:** [@MrDasCreates](https://x.com/MrDasCreates/status/2131420104349102398) · 按讚：27 · 瀏覽：890
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-039-everyday-adventures-4x4-doodle-collage)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-040-behind-the-scenes-photoshoot-reconstruction"><img src="assets/cases/nb3-040-behind-the-scenes-photoshoot-reconstruction.webp" alt="單張成片反推攝影棚幕後花絮（BTS）全景重建" width="100%"></a><br>
+<strong>4. 單張成片反推攝影棚幕後花絮（BTS）全景重建</strong><br>
+<sub><a href="https://x.com/icreatelife/status/2131437284725530798">@icreatelife</a> · 按讚：156 · 瀏覽：5,396 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-040-behind-the-scenes-photoshoot-reconstruction"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 4. 單張成片反推攝影棚幕後花絮（BTS）全景重建
-
-![單張成片反推攝影棚幕後花絮（BTS）全景重建](assets/cases/nb3-040-behind-the-scenes-photoshoot-reconstruction.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 I'd like to see a behind the scenes of a photoshoot showing how this photograph was created, preserving the exact subject, wardrobe, and lighting setup in a realistic wide-angle studio environment.
 ```
 
-- **原作者:** [@icreatelife](https://x.com/icreatelife/status/2131437284725530798) · 按讚：156 · 瀏覽：5,396
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-040-behind-the-scenes-photoshoot-reconstruction)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-041-six-view-reference-sheet-pose-transfer"><img src="assets/cases/nb3-041-six-view-reference-sheet-pose-transfer.webp" alt="雙圖參考：6 視角角色設定表姿勢與版式精準遷移" width="100%"></a><br>
+<strong>5. 雙圖參考：6 視角角色設定表姿勢與版式精準遷移</strong><br>
+<sub><a href="https://x.com/brestho/status/2131395665515151542">@brestho</a> · 按讚：6 · 瀏覽：635 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-041-six-view-reference-sheet-pose-transfer"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 5. 雙圖參考：6 視角角色設定表姿勢與版式精準遷移
-
-![雙圖參考：6 視角角色設定表姿勢與版式精準遷移](assets/cases/nb3-041-six-view-reference-sheet-pose-transfer.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 Generate @image2 as a character reference sheet, matching the exact layout, poses, and angles of @image1 while preserving identity and appearance across all six views.
 ```
 
-- **原作者:** [@brestho](https://x.com/brestho/status/2131395665515151542) · 按讚：6 · 瀏覽：635
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-041-six-view-reference-sheet-pose-transfer)**
+</details>
+</td>
+<td width="50%" valign="top"></td>
+</tr>
+</table>
 
 ### 8K 細節增強與畫質修復 (8)
 
-#### 1. 8K 極簡透明光學玻璃物體博物館級攝影（JSON）
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-042-8k-crystal-clear-glass-object-museum"><img src="assets/cases/nb3-042-8k-crystal-clear-glass-object-museum.webp" alt="8K 極簡透明光學玻璃物體博物館級攝影（JSON）" width="100%"></a><br>
+<strong>1. 8K 極簡透明光學玻璃物體博物館級攝影（JSON）</strong><br>
+<sub><a href="https://x.com/egeberkina/status/2130610035050901701">@egeberkina</a> · 按讚：189 · 瀏覽：9,669 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-042-8k-crystal-clear-glass-object-museum"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-![8K 極簡透明光學玻璃物體博物館級攝影（JSON）](assets/cases/nb3-042-8k-crystal-clear-glass-object-museum.webp)
+<details><summary>提示詞</summary>
 
-**提示詞:**
+**可替換變數:** `{{OBJECT}}`
 
 ```text
 {
@@ -2219,15 +2437,16 @@ Generate @image2 as a character reference sheet, matching the exact layout, pose
 }
 ```
 
-- **可替換變數:** `{{OBJECT}}`
-- **原作者:** [@egeberkina](https://x.com/egeberkina/status/2130610035050901701) · 按讚：189 · 瀏覽：9,669
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-042-8k-crystal-clear-glass-object-museum)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-043-macro-vintage-camera-lens-landmark"><img src="assets/cases/nb3-043-macro-vintage-camera-lens-landmark.webp" alt="8K 微距復古鏡頭折射世界地標電影級旅行大片" width="100%"></a><br>
+<strong>2. 8K 微距復古鏡頭折射世界地標電影級旅行大片</strong><br>
+<sub><a href="https://x.com/Naiknelofar788/status/2130528977622311152">@Naiknelofar788</a> · 按讚：74 · 瀏覽：4,046 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-043-macro-vintage-camera-lens-landmark"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 2. 8K 微距復古鏡頭折射世界地標電影級旅行大片
+<details><summary>提示詞</summary>
 
-![8K 微距復古鏡頭折射世界地標電影級旅行大片](assets/cases/nb3-043-macro-vintage-camera-lens-landmark.webp)
-
-**提示詞:**
+**可替換變數:** `{{PLACE NAME}}`
 
 ```text
 Create a breathtaking, hyper-realistic cinematic travel photograph featuring a beautiful vintage professional camera with a large detailed black lens as the central subject.
@@ -2267,15 +2486,16 @@ The overall image should feel like a timeless photograph celebrating the beauty 
 Vertical 9:16 composition, ultra-realistic, 8K detail.
 ```
 
-- **可替換變數:** `{{PLACE NAME}}`
-- **原作者:** [@Naiknelofar788](https://x.com/Naiknelofar788/status/2130528977622311152) · 按讚：74 · 瀏覽：4,046
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-043-macro-vintage-camera-lens-landmark)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-044-8k-miniature-self-tailoring-workbench"><img src="assets/cases/nb3-044-8k-miniature-self-tailoring-workbench.webp" alt="8K 微縮版自己裁縫工坊超寫實電影場景" width="100%"></a><br>
+<strong>3. 8K 微縮版自己裁縫工坊超寫實電影場景</strong><br>
+<sub><a href="https://x.com/aniyaintel/status/2130526893984403503">@aniyaintel</a> · 按讚：76 · 瀏覽：14,861 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-044-8k-miniature-self-tailoring-workbench"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 3. 8K 微縮版自己裁縫工坊超寫實電影場景
-
-![8K 微縮版自己裁縫工坊超寫實電影場景](assets/cases/nb3-044-8k-miniature-self-tailoring-workbench.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 Ultra-realistic cinematic studio scene of a woman adjusting the clothing on a miniature version of herself using tiny tailoring tools in it ..
@@ -2287,14 +2507,14 @@ Shallow depth of field, cinematic editorial framing, ultra-photoreal textures, m
 Style: cinematic miniature fashion realism, professional photography, no cartoon, no CGI look. 1: 1.
 ```
 
-- **原作者:** [@aniyaintel](https://x.com/aniyaintel/status/2130526893984403503) · 按讚：76 · 瀏覽：14,861
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-044-8k-miniature-self-tailoring-workbench)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-045-unretouched-elderly-documentary-portrait"><img src="assets/cases/nb3-045-unretouched-elderly-documentary-portrait.webp" alt="零磨皮哈蘇 90mm 紀實極特寫老人人像（微距膚質測試）" width="100%"></a><br>
+<strong>4. 零磨皮哈蘇 90mm 紀實極特寫老人人像（微距膚質測試）</strong><br>
+<sub><a href="https://x.com/ShamsAmin56/status/2130975816670687258">@ShamsAmin56</a> · 按讚：58 · 瀏覽：1,607 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-045-unretouched-elderly-documentary-portrait"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 4. 零磨皮哈蘇 90mm 紀實極特寫老人人像（微距膚質測試）
-
-![零磨皮哈蘇 90mm 紀實極特寫老人人像（微距膚質測試）](assets/cases/nb3-045-unretouched-elderly-documentary-portrait.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 An extreme close-up portrait of an elderly Asian woman, approximately 80 years old, facing directly toward the camera with a calm, deeply expressive gaze. Perfectly frontal composition, intimate eye-level framing.
@@ -2308,40 +2528,44 @@ Camera: Hasselblad X2D 100C Lens: 90mm portrait lens Aperture: f/2.5 ISO: 400 Sh
 Negative prompt: Glossy skin, plastic appearance, waxy texture, artificial skin smoothing, beauty filters, excessive retouching, CGI appearance, artificial symmetry, exaggerated sharpening, excessive HDR, synthetic lighting, doll-like features, oily reflections.
 ```
 
-- **原作者:** [@ShamsAmin56](https://x.com/ShamsAmin56/status/2130975816670687258) · 按讚：58 · 瀏覽：1,607
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-045-unretouched-elderly-documentary-portrait)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-046-golden-dew-extreme-macro-skincare-8k"><img src="assets/cases/nb3-046-golden-dew-extreme-macro-skincare-8k.webp" alt="「金色晨露」100mm 微距 8K 護膚水珠毛孔人像" width="100%"></a><br>
+<strong>5. 「金色晨露」100mm 微距 8K 護膚水珠毛孔人像</strong><br>
+<sub><a href="https://x.com/Ozayrr_irl/status/2131662628673978786">@Ozayrr_irl</a> · 按讚：32 · 瀏覽：763 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-046-golden-dew-extreme-macro-skincare-8k"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 5. 「金色晨露」100mm 微距 8K 護膚水珠毛孔人像
-
-![「金色晨露」100mm 微距 8K 護膚水珠毛孔人像](assets/cases/nb3-046-golden-dew-extreme-macro-skincare-8k.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 Extreme macro beauty portrait of a young woman with natural freckles and vivid green eyes looking directly into the camera, wet glowing skin covered in fine crystal water droplets, hyperrealistic skin texture with visible pores and peach fuzz, golden hour sunlight streaming through a window from the side, warm rim light on damp hair strands, shallow depth of field, luxury skincare campaign photography, shot on a 100mm macro lens, ultra detailed, raw and unretouched, 8K.
 ```
 
-- **原作者:** [@Ozayrr_irl](https://x.com/Ozayrr_irl/status/2131662628673978786) · 按讚：32 · 瀏覽：763
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-046-golden-dew-extreme-macro-skincare-8k)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-047-watchmaker-workshop-optical-refraction-test"><img src="assets/cases/nb3-047-watchmaker-workshop-optical-refraction-test.webp" alt="古董鐘錶匠工坊：水杯折射 + 鏡面反射物理真實度壓測" width="100%"></a><br>
+<strong>6. 古董鐘錶匠工坊：水杯折射 + 鏡面反射物理真實度壓測</strong><br>
+<sub><a href="https://x.com/Inmerson/status/2130334358170968540">@Inmerson</a> · 按讚：88 · 瀏覽：31,941 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-047-watchmaker-workshop-optical-refraction-test"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 6. 古董鐘錶匠工坊：水杯折射 + 鏡面反射物理真實度壓測
-
-![古董鐘錶匠工坊：水杯折射 + 鏡面反射物理真實度壓測](assets/cases/nb3-047-watchmaker-workshop-optical-refraction-test.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 A candid, cinematic 35mm photograph taken inside a cramped, dimly lit antique watchmaker's workshop on a snowy winter evening. Shot over the left shoulder of a young woman in the foreground wearing a chunky mustard-yellow knit scarf and round tortoiseshell glasses, resting her chin on her hand as she leans forward over a heavily scarred oak workbench. Facing her across the bench sits an elderly master watchmaker in his late 70s with weathered skin, visible hand veins, unkempt silver hair, and a worn brown tweed vest over a rolled-up linen shirt; a brass jeweler's loupe is fitted tightly over his right eye. Using fine steel tweezers in his right hand, he is delicately lowering a tiny golden cogwheel into an open, intricate mechanical pocket watch resting on a faded green cutting mat. On the workbench to the right stands a small vintage brass desk clock clearly showing 3:15 with crisp Roman numerals, next to a small cream paper repair tag with handwritten fountain-pen text reading "No. 42", and a half-full clear glass of water with a yellow wooden pencil leaning diagonally inside it, visibly refracted and shifted at the waterline. Directly behind the watchmaker on the dark wood-paneled wall hangs a foxed, tarnished antique mirror accurately reflecting the back of the watchmaker's head and the young woman's attentive face in her mustard scarf and glasses, with her hand resting on her chin as she looks down at the watch. Warm golden light from a low-hanging green-glass banker's lamp illuminates floating dust motes, tiny scattered watch screws, and rich natural textures, contrasting with the cold twilight blue of falling snow seen through a condensation-fogged shop window on the left with a blurred red neon sign outside. Natural Kodak Vision3 500T film grain, 50mm lens, shallow depth of field, raw authentic documentary realism, no artificial gloss or CGI smoothness.
 ```
 
-- **原作者:** [@Inmerson](https://x.com/Inmerson/status/2130334358170968540) · 按讚：88 · 瀏覽：31,941
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-047-watchmaker-workshop-optical-refraction-test)**
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-049-candid-35mm-flash-puppy-apartment"><img src="assets/cases/nb3-049-candid-35mm-flash-puppy-apartment.webp" alt="90s 膠片直閃抓拍：公寓舉起小狗與項圈刻字真實感壓測" width="100%"></a><br>
+<strong>7. 90s 膠片直閃抓拍：公寓舉起小狗與項圈刻字真實感壓測</strong><br>
+<sub><a href="https://x.com/Satori_btc/status/2132432422084243486">@Satori_btc</a> · 按讚：108 · 瀏覽：22,374 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-049-candid-35mm-flash-puppy-apartment"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 7. 90s 膠片直閃抓拍：公寓舉起小狗與項圈刻字真實感壓測
-
-![90s 膠片直閃抓拍：公寓舉起小狗與項圈刻字真實感壓測](assets/cases/nb3-049-candid-35mm-flash-puppy-apartment.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 A candid 35mm film direct-flash snapshot taken at very close range with an ultra-wide lens, looking slightly upward in a cozy, lived-in apartment room.
@@ -2358,14 +2582,14 @@ SKIN & FILM TEXTURE: Ultra-realistic bare skin with visible pores, subtle freckl
 no film border, no scan artifacts, no HDR, no AI enhancement, no bokeh, no watermark, no text other than "INU" on the tag.
 ```
 
-- **原作者:** [@Satori_btc](https://x.com/Satori_btc/status/2132432422084243486) · 按讚：108 · 瀏覽：22,374
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-049-candid-35mm-flash-puppy-apartment)**
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-056-christmas-turtle-doves-impasto-relief"><img src="assets/cases/nb3-056-christmas-turtle-doves-impasto-relief.webp" alt="聖誕雙斑鳩厚塗刮刀浮雕油畫：暖金冬陽 × 靛藍雪松雙環構圖" width="100%"></a><br>
+<strong>8. 聖誕雙斑鳩厚塗刮刀浮雕油畫：暖金冬陽 × 靛藍雪松雙環構圖</strong><br>
+<sub><a href="https://x.com/SethCritchley/status/2132827176395530725">@SethCritchley</a> · 按讚：32 · 瀏覽：863 · <a href="https://www.nereo.io/zh/nano-banana-3?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_nano_banana_3&amp;utm_content=nb3-056-christmas-turtle-doves-impasto-relief"><strong>在 Nereo 試用此提示詞 →</strong></a></sub>
 
-#### 8. 聖誕雙斑鳩厚塗刮刀浮雕油畫：暖金冬陽 × 靛藍雪松雙環構圖
-
-![聖誕雙斑鳩厚塗刮刀浮雕油畫：暖金冬陽 × 靛藍雪松雙環構圖](assets/cases/nb3-056-christmas-turtle-doves-impasto-relief.webp)
-
-**提示詞:**
+<details><summary>提示詞</summary>
 
 ```text
 Create a breathtaking edge-to-edge sculptural impasto relief artwork inspired by the attached reference image. Preserve the overall composition, overlapping circular design, bird placement, branch positioning, reflection area, and general visual balance from the reference image, because that arrangement is ideal. However, the final image must be presented as the artwork itself filling the entire frame, with no visible wall, no empty gallery space, no room background, and no mounted-display look.
@@ -2377,8 +2601,10 @@ Lighting should softly highlight the sculptural paint texture and dimensional re
 Second Day of Christmas theme: Two Turtle Doves. Exactly two birds only. No extra birds. No text, no lettering, no watermark, no gallery wall, no room background, no frame.
 ```
 
-- **原作者:** [@SethCritchley](https://x.com/SethCritchley/status/2132827176395530725) · 按讚：32 · 瀏覽：863
-- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/nano-banana-3?utm_source=github&utm_medium=case_cta&utm_campaign=oss_nano_banana_3&utm_content=nb3-056-christmas-turtle-doves-impasto-relief)**
+</details>
+</td>
+</tr>
+</table>
 
 ## 參與貢獻
 
